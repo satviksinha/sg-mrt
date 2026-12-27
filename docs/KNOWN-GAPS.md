@@ -1,0 +1,49 @@
+# What is missing or guessed
+
+If you know one of these places, an [issue](../../../issues/new/choose) with the answer is all it takes. State of 27 December 2026.
+
+## One look settles it
+
+| Station | Stand here | Question |
+|---|---|---|
+| Marsiling (NS8) | just inside the gates, about to walk out | Do the gates face east, along the building towards Woodlands station? The model's gates face north |
+| HarbourFront (NE1, CC29) | inside the gates on B1, facing VivoCity | Is there a second line of gates: one for Exit C, one for A, B and D? |
+| Marina Bay (NS27, CC33, TE20) | the Thomson-East Coast platform, at the escalators up | Is this the end towards Shenton Way or towards Gardens by the Bay? Which floor is written at the top? |
+| Buona Vista (EW21, CC22) | the East West platform, at the escalators to the Circle Line | Is this the North Buona Vista Road end? Built that way |
+| Orchard (NS22, TE14) | the North South platform, at the escalators down | Is this the Somerset end? Built that way |
+| Stevens (DT10, TE11) | either Downtown platform, at the way to the other line | Is this the Botanic Gardens end? Built that way |
+
+## Which way do the signs point after the gates?
+
+| Station | Exits still open |
+|---|---|
+| City Hall (NS25, EW13) | A and C |
+| Paya Lebar (EW8, CC9) | E and F |
+| MacPherson (CC10, DT26) | A, B and C from the Downtown Line gates |
+| Chinatown (NE4, DT19) | A, F and H from the North East Line gates |
+| Serangoon (NE12, CC13) | E, F and G from the Circle Line gates |
+| Bishan (NS17, CC15) | A, C and E |
+| Yishun (NS13) | A to E, and whether an escalator joins C with Northpoint under the station |
+| Raffles Place (NS26, EW14) | where the ways to F and I part |
+
+Many other stations have at least one exit whose first turn is a guess. `data/audit/walks.json` lists the walk to every exit with how sure we are (`sure`, `likely` or `guess`).
+
+## Stairs, doors and roofs
+
+- **Joo Koon B (EW29):** steps in each part of the stair. Built as 6, 18 and 16. Also where the path to the left of the stairs ends.
+- **Haw Par Villa A (CC25):** the long stair inside.
+- **Botanic Gardens B (CC19, DT9):** which of the two entrances is the main one.
+- **Bedok North (DT29):** the covered hall in front of B (roof height, columns, paving), and the outside of A and C.
+- **Yishun C (NS13):** length and width of the terrace and the ramp to the left of the steps.
+- **Xilin 1 and 2 (DT36):** the entrances are partly guessed.
+- **Bukit Panjang A1 (DT1):** built with stairs only.
+
+## Known, but not built
+
+- The concourse under SMU that joins Bras Basah B and C with Bencoolen C.
+- ICON Link between Chinatown H and Telok Ayer E.
+- The walk from City Hall by Capitol Singapore to Funan.
+- The second footbridge and stair at the west end of Joo Koon.
+- The bicycle park at Sungei Bedok, and the painted posters at Bedok South.
+
+More detail, station by station: "Known gaps" in [notes/stations.md](notes/stations.md) and the end of [notes/exits.md](notes/exits.md).

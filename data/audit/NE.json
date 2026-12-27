@@ -1,0 +1,1710 @@
+{
+ "line": "NE",
+ "stations": {
+  "serangoon": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Serangoon Road (Southbound)",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 27 m, then 11 m up to an entrance on the pavement, style \"cube\"",
+     "verdict": "minor",
+     "fix": "Paint the cube frame blue; the model has it yellow.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/serangoon-station/",
+      "https://commons.wikimedia.org/wiki/File:NE12_CC13_Serangoon_MRT_Exit_A_20211228_154253.jpg",
+      "https://www.openstreetmap.org/node/3106295802"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Serangoon Central",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 34 m, then 10 m up to an entrance on the pavement, style \"cube\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/serangoon-station/",
+      "https://commons.wikimedia.org/wiki/File:NE12_CC13_Serangoon_MRT_Exit_B_20211228_100212.jpg",
+      "https://en.wikipedia.org/wiki/Serangoon_MRT_station"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Serangoon Central",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 70 m, then 7 m up to an entrance on the pavement, style \"cube\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/serangoon-station/",
+      "ref/serangoon/ne-exit3.jpg",
+      "https://en.wikipedia.org/wiki/Serangoon_MRT_station",
+      "https://www.openstreetmap.org/node/2402427020"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Lew Lian Gardens",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 16 m, then 10 m up to an entrance on the pavement, style \"cube\"",
+     "verdict": "minor",
+     "fix": "Paint the cube frame dark green; the model has it yellow. No lift here.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/serangoon-station/",
+      "https://commons.wikimedia.org/wiki/File:NE12_CC13_Serangoon_MRT_Exit_D_20210908_155208.jpg",
+      "https://www.openstreetmap.org/node/2402427017"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "nex forecourt",
+     "street": "NEX",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 6 m, then 12 m up to an entrance on the pavement, style \"tree\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/serangoon-station/",
+      "https://commons.wikimedia.org/wiki/File:NE12_CC13_Serangoon_MRT_Exit_E_20261107_071921.jpg"
+     ]
+    },
+    "F": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "nex (bus interchange corner)",
+     "street": "Serangoon Central / Serangoon Avenue 2",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators",
+     "model": "passage of 26 m, then 8 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "minor",
+     "fix": "Set it in the ground floor corner of nex under the overhead bridge, beside the bus interchange ramp, not as a free-standing box. No lift.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/serangoon-station/",
+      "https://commons.wikimedia.org/wiki/File:NE12_CC13_Serangoon_MRT_station_Exit_F_with_Bus_interchange.jpg",
+      "https://www.openstreetmap.org/node/6592903110"
+     ]
+    },
+    "G": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B2",
+     "into": "nex",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "level passage of 117 m to a door below or beside the hall (built today by another agent; before that it climbed to an entrance on the pavement)",
+     "verdict": "minor",
+     "fix": "Keep the level door into nex Basement 2. G and H come out on the same mall floor; the model has them 7 m apart in height.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/serangoon-station/"
+     ]
+    },
+    "H": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B2",
+     "into": "nex",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "level passage of 52 m to a door below or beside the hall (built today by another agent; before that it climbed to an entrance on the pavement)",
+     "verdict": "minor",
+     "fix": "Keep the level door into nex Basement 2, on the same floor as G, towards the bus interchange. A mapped door inside nex sits at about [5953, 249].",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/serangoon-station/",
+      "https://www.openstreetmap.org/node/2402427019"
+     ]
+    }
+   }
+  },
+  "punggol": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Waterway Point",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "level passage of 34 m to a door below or beside the hall (built today by another agent; before that it climbed to an entrance on the pavement)",
+     "verdict": "wrong-place",
+     "fix": "Put it at the north end of the north hall, about [9208, -5940] in page metres: a row of automatic glass doors onto a covered pavement. Waterway Point is across the drop-off road, so do not open the hall straight into the mall.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/punggol-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE17-PTC.html",
+      "https://commons.wikimedia.org/wiki/File:NE17_Punggol_MRT_Exit_A_(new_signage)_20241130_172219.jpg",
+      "https://www.openstreetmap.org/node/10061759856"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Punggol Central",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "walk of 47 m on the ground from the hall to a plain opening on the pavement",
+     "verdict": "wrong-place",
+     "fix": "Put it on the east side of the north hall, about [9241, -5923] in page metres: a row of glass doors under the metal eaves, facing Punggol Central.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/punggol-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE17-PTC.html",
+      "https://commons.wikimedia.org/wiki/File:NE17_PTC_Punggol_MRT_Exit_B_20201223_130941.jpg",
+      "https://www.openstreetmap.org/node/10061759857"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Punggol Bus Interchange",
+     "street": "Bus Interchange",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "level passage of 62 m to a door below or beside the hall (built today by another agent; before that it climbed to an entrance on the pavement)",
+     "verdict": "minor",
+     "fix": "Glass doors of the south hall onto a covered pavement; the bus interchange stands next to it. Do not go straight into another building. Place: the mapped door is at about [9168, -5791] in page metres, 20 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/punggol-station/",
+      "https://commons.wikimedia.org/wiki/File:NE17_PTC_Punggol_MRT_Exit_C_20201223_130419.jpg",
+      "https://www.openstreetmap.org/node/1712383724"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Punggol Walk",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "walk of 62 m on the ground from the hall to a plain opening on the pavement",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [9134, -5807] in page metres, 21 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/punggol-station/",
+      "https://www.openstreetmap.org/node/10061553754"
+     ]
+    }
+   }
+  },
+  "sengkang": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "L1",
+     "into": "Compass One",
+     "street": "Compass One",
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "walk of 3 m on the ground from the hall to a plain opening on the pavement",
+     "verdict": "wrong-kind",
+     "fix": "Open the hall into the ground floor of Compass One with a mall threshold and shopfronts, instead of a plain opening on the pavement. A corridor on L2 also links the station to the mall.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/sengkang-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE16-STC.html",
+      "https://www.openstreetmap.org/node/13800553310"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "interchange",
+     "level": "L1",
+     "into": "Sengkang Bus Interchange",
+     "street": "Bus Interchanges",
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "walk of 7 m on the ground from the hall to a plain opening on the pavement",
+     "verdict": "wrong-kind",
+     "fix": "Lead it into the bus interchange at street level, under the residential block and beside the bus ramp; a covered bridge crosses the road above.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/sengkang-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE16-STC.html",
+      "ref/exits/Sengkang_Station_Exit_B_09-11-2023(1).jpg",
+      "https://www.openstreetmap.org/node/2402427014"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Sengkang Square",
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "walk of 20 m on the ground from the hall to a plain opening on the pavement",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/sengkang-station/",
+      "https://www.openstreetmap.org/node/13800553309"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Sengkang East Way",
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "walk of 63 m on the ground from the hall to a plain opening on the pavement",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/sengkang-station/",
+      "https://www.openstreetmap.org/node/13800553311"
+     ]
+    }
+   }
+  },
+  "harbourfront": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "HarbourFront Bus Interchange",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 67 m, then 9 m up to an entrance on the pavement, style \"hall\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/harbourfront-station/",
+      "ref/harbourfront/ne-exit.jpg",
+      "https://www.openstreetmap.org/node/1839626472"
+     ]
+    },
+    "A-2": {
+     "exists": "no such exit",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "HarbourFront Bus Interchange",
+     "faces": null,
+     "detached": false,
+     "access": "none",
+     "model": "passage of 45 m, then 12 m up to an entrance on the pavement, style \"hall\"",
+     "verdict": "not-real",
+     "fix": "Remove it. The station has one Exit A, on the west side at the bus interchange. This point comes from a second \"A\" row in the LTA file, 26 m from Exit C and inside VivoCity.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/harbourfront-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE1-CC29.html",
+      "https://www.openstreetmap.org/node/1839626472",
+      "https://www.openstreetmap.org/node/8739626530"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Former HarbourFront Centre",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 72 m, then 6 m up to an entrance on the pavement, style \"hall\"",
+     "verdict": "minor",
+     "fix": "HarbourFront Centre beside it closed on 27 July 2026 for rebuilding. Keep the exit, draw the building shut. No notice was found that the exit itself is closed.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/harbourfront-station/",
+      "https://mothership.sg/2026/07/harbourfront-centre-close/",
+      "https://www.openstreetmap.org/node/1839626458"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "VivoCity, ground floor edge",
+     "street": "Telok Blangah Road",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 24 m, then 12 m up to an entrance on the pavement, style \"hall\"",
+     "verdict": "wrong-kind",
+     "fix": "Not a free-standing pavilion: an opening under the building on the Telok Blangah Road side, with blue walls, escalators and a lift behind it.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/harbourfront-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE1-CC29.html",
+      "https://commons.wikimedia.org/wiki/File:NE1_CC29_HarbourFront_MRT_Exit_C_(new_signage)_20220214_182306.jpg",
+      "https://www.openstreetmap.org/node/8739626530"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Telok Blangah Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 52 m, then 9 m up to an entrance on the pavement, style \"hall\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/harbourfront-station/",
+      "https://commons.wikimedia.org/wiki/File:NE1_CC29_Harbourfront_MRT_Exit_D_20211118_143800.jpg",
+      "https://www.openstreetmap.org/node/1839626469"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B2",
+     "into": "VivoCity",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 7 m, then 11 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the climb and the entrance on the pavement. The concourse opens level into VivoCity Basement 2 through a wide opening with red walls inside the station.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/harbourfront-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE1-CC29.html",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_HarbourFront_MRT_Station_Exit_E_2024-09-14.jpg",
+      "https://en.wikipedia.org/wiki/HarbourFront_MRT_station",
+      "https://www.openstreetmap.org/node/1839626457"
+     ]
+    }
+   }
+  },
+  "dhoby-ghaut": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Handy Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 152 m, then 6 m up to an entrance on the pavement, style \"hall\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/dhoby-ghaut-station/",
+      "https://www.openstreetmap.org/node/2402426981"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Penang Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 97 m, then 6 m up to an entrance on the pavement, style \"hall\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [2858, 5880] in page metres, 32 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/dhoby-ghaut-station/",
+      "ref/exits/NS24_NE6_CC1_Dhoby_Ghaut_Exit_B.jpg",
+      "https://www.openstreetmap.org/node/2402426982"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "underpass",
+     "level": "B2",
+     "into": "Istana Park underpass; also Plaza Singapura basement 2",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators",
+     "model": "passage of 19 m, then 9 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-level",
+     "fix": "Keep it below ground: it joins the Istana Park underpass, and only that underpass has stairs to the pavement.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/dhoby-ghaut-station/",
+      "https://www.lta.gov.sg/map/mrt/NSL/NS24-NE6-CC1.html",
+      "https://www.openstreetmap.org/node/6917722569"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B2",
+     "into": "Plaza Singapura",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 23 m, then 10 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the outdoor flight. End the passage at the doors of Plaza Singapura basement 2.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/dhoby-ghaut-station/",
+      "https://www.lta.gov.sg/map/mrt/NSL/NS24-NE6-CC1.html",
+      "https://www.openstreetmap.org/node/3288605478"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "L1",
+     "into": "The Atrium@Orchard",
+     "street": "The Atrium@Orchard",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 12 m, then 8 m up to an entrance on the pavement, style \"glass-drum\"",
+     "verdict": "minor",
+     "fix": "Ground floor of The Atrium@Orchard: curved glass wall behind white columns and steps, under the building. It shares one lift (Exit G) with F. Place: the mapped door is at about [2813, 5813] in page metres, 41 m from the point used now; move it there after a look at a street map.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/dhoby-ghaut-station/",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Dhoby_Ghaut_MRT_Station_Exit_E_2026-10-21.jpg",
+      "https://www.openstreetmap.org/node/1839603990"
+     ]
+    },
+    "F": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "L1",
+     "into": "The Atrium@Orchard",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 98 m, then 6 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "minor",
+     "fix": "Inside the ground floor of The Atrium@Orchard. It shares one lift (Exit G) with E. Place: the mapped door is at about [2871, 5838] in page metres, 46 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/dhoby-ghaut-station/",
+      "https://www.openstreetmap.org/node/3288605479"
+     ]
+    }
+   }
+  },
+  "chinatown": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Pagoda Street",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 74 m, then 11 m up to an entrance on the pavement, style \"street-arch\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [2639, 7544] in page metres, 37 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/chinatown-station/",
+      "ref/chinatown/ne-exit.jpg",
+      "https://www.openstreetmap.org/node/2750398062"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "People's Park Complex",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 65 m, then 11 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-kind",
+     "fix": "Replace the grey portal with the real entrance on the brick plaza at People's Park Complex: about seven wide steps up to a platform under a flat green-glass roof on white steel posts, open at the sides, with a lift.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/chinatown-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE4-DT19.html",
+      "ref/exits/NE4_DT19_Chinatown_MRT_Exit_C_20210201_133955.jpg",
+      "https://en.wikipedia.org/wiki/Chinatown_MRT_station",
+      "https://www.openstreetmap.org/node/1839614162"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "People's Park Centre",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators",
+     "model": "passage of 87 m, then 8 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-kind",
+     "fix": "Replace the portal with a long low glazed entrance along Eu Tong Sen Street at the foot of People's Park Centre, with steps up and a grey slatted canopy. Place: the mapped door is at about [2662, 7395] in page metres, 34 m from the point used now; move it there after a look at a street map.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/chinatown-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE4-DT19.html",
+      "ref/exits/NE4_DT19_Chinatown_Exit_D_20201017_220547.jpg",
+      "ref/exits/Chinatown_Station_Exit_D_09-11-2023.jpg",
+      "https://www.openstreetmap.org/node/1839614164"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Chinatown Point",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators",
+     "model": "passage of 79 m, then 7 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-kind",
+     "fix": "Replace the portal with a low beige and grey stone building beside Chinatown Point: windows along the pavement, steps up, a flat glass canopy pushed forward.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/chinatown-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE4-DT19.html",
+      "https://commons.wikimedia.org/wiki/File:Chinatown_MRT_Station_Exit_E_2010.jpg",
+      "https://en.wikipedia.org/wiki/Chinatown_MRT_station",
+      "https://www.openstreetmap.org/node/1839614163"
+     ]
+    },
+    "F": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Hong Lim Complex, in front of it",
+     "street": "Hong Lim Complex",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 10 m, then 10 m up to an entrance on the pavement, style \"ellipse\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/chinatown-station/",
+      "https://en.wikipedia.org/wiki/Chinatown_MRT_station",
+      "https://www.openstreetmap.org/node/2402426980"
+     ]
+    },
+    "G": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B1",
+     "into": "Chinatown Point",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "short steps, wheelchair lift",
+     "model": "passage of 37 m, then 8 m up to an entrance on the pavement, style \"ellipse\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the oval pavilion and the climb. The passage ends at the doors of Chinatown Point basement 1, with a wheelchair lift for the few steps.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/chinatown-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE4-DT19.html",
+      "https://en.wikipedia.org/wiki/Chinatown_MRT_station",
+      "https://www.openstreetmap.org/node/12840195835"
+     ]
+    },
+    "H": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B1",
+     "into": "ICON Link @ Club Street",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 61 m, then 6 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the climb and the portal. A level underground link from the Downtown Line concourse, open since February 2026.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/chinatown-station/",
+      "https://www.openstreetmap.org/node/13568316676"
+     ]
+    }
+   }
+  },
+  "outram-park": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Outram Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 14 m, then 9 m up to an entrance on the pavement, style \"flat-white\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [2135, 7805] in page metres, 38 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://www.openstreetmap.org/node/10086493008"
+     ]
+    },
+    "2": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Outram Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 9 m, then 9 m up to an entrance on the pavement, style \"flat-white\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [2162, 7803] in page metres, 36 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://www.openstreetmap.org/node/1839614173"
+     ]
+    },
+    "3": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Outram Road & Eu Tong Sen Street",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 125 m, then 8 m up to an entrance on the pavement, style \"flat-white\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [2234, 7885] in page metres, 24 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://www.openstreetmap.org/node/1839614178"
+     ]
+    },
+    "4": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Dorsett Residences, ground floor",
+     "street": "New Bridge Road",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators",
+     "model": "passage of 49 m, then 12 m up to an entrance on the pavement, style \"flat-white\"",
+     "verdict": "minor",
+     "fix": "Set it into the foot of Dorsett Residences instead of a white pavilion standing alone.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://www.openstreetmap.org/node/1839614177"
+     ]
+    },
+    "5": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Police Cantonment Complex, ground floor",
+     "street": "Police Cantonment Complex",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators",
+     "model": "passage of 67 m, then 12 m up to an entrance on the pavement, style \"flat-white\"",
+     "verdict": "minor",
+     "fix": "Set it into the edge of Police Cantonment Complex; no lift.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://www.openstreetmap.org/node/1839614174"
+     ]
+    },
+    "6": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Eu Tong Sen Street",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 96 m, then 13 m up to an entrance on the pavement, style \"saucer\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://commons.wikimedia.org/wiki/File:EW16_NE3_TE17_Outram_Park_MRT_Exit_6_20230113_101437.jpg",
+      "https://www.openstreetmap.org/node/1839614175"
+     ]
+    },
+    "7": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Singapore General Hospital campus",
+     "street": "Outram Road & Second Hospital Avenue",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 31 m, then 10 m up to an entrance on the pavement, style \"white-box\"",
+     "verdict": "minor",
+     "fix": "Add the second way out: a door on L2 of the same building onto the hospital campus.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://www.openstreetmap.org/node/1839614176"
+     ]
+    },
+    "8": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Outram Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 119 m, then 6 m up to an entrance on the pavement, style \"white-box\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://commons.wikimedia.org/wiki/File:EW16_NE3_TE17_Outram_Park_MRT_Exit_8_20230113_102721.jpg",
+      "https://www.openstreetmap.org/node/9662684251"
+     ]
+    }
+   }
+  },
+  "hougang": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Hougang Central Bus Interchange",
+     "street": "Bus Interchange",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 95 m, then 12 m up to an entrance on the pavement, style \"saucer\"",
+     "verdict": "minor",
+     "fix": "The round roof is right. By November 2026 the Cross Island Line site wraps it: hoarding and a covered walkway lead up to it.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/hougang-station/",
+      "https://commons.wikimedia.org/wiki/File:NE14_Hougang_MRT_Exit_A_20261107_171011.jpg",
+      "https://en.wikipedia.org/wiki/Hougang_MRT_station",
+      "https://www.openstreetmap.org/node/3106549826"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Hougang Central",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 32 m, then 10 m up to an entrance on the pavement, style \"saucer\"",
+     "verdict": "wrong-kind",
+     "fix": "Only Exit A has the round roof. B is a solid pale-stone hall: wide steps between two white planters, a shallow curved metal canopy on the front, a tall box roof behind.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/hougang-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE14.html",
+      "https://commons.wikimedia.org/wiki/File:NE14_Hougang_MRT_Exit_B_20201128_143146.jpg",
+      "https://en.wikipedia.org/wiki/Hougang_MRT_station",
+      "https://www.openstreetmap.org/node/3106550030"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Hougang Avenue 10",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 30 m, then 7 m up to an entrance on the pavement, style \"saucer\"",
+     "verdict": "wrong-kind",
+     "fix": "Only Exit A has the round roof. C is a low rectangular white building with a flat roof and long horizontal louvres, alone on a grass field.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/hougang-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE14.html",
+      "https://commons.wikimedia.org/wiki/File:NE14_Hougang_MRT_Exit_C_20210930_183110.jpg",
+      "https://commons.wikimedia.org/wiki/File:NE14_Hougang_MRT_Exit_C_20201128_113111.jpg",
+      "https://en.wikipedia.org/wiki/Hougang_MRT_station",
+      "https://www.openstreetmap.org/node/5889579569"
+     ]
+    }
+   }
+  },
+  "clarke-quay": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "New Bridge Road / North Canal Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 138 m, then 11 m up to an entrance on the pavement, style \"wave\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/clarke-quay-station/",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Clarke_Quay_MRT_Station_Exit_A_2026-02-17.jpg",
+      "https://en.wikipedia.org/wiki/Clarke_Quay_MRT_station",
+      "https://www.openstreetmap.org/node/1839614167"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Merchant Road / Eu Tong Sen Street",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 85 m, then 11 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-kind",
+     "fix": "Use the same long curved-roof entrance as Exit A. The station has two of them, one for A and one for B, joined by a passage above the platforms.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/clarke-quay-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE5.html",
+      "https://en.wikipedia.org/wiki/Clarke_Quay_MRT_station",
+      "https://www.openstreetmap.org/node/1839614168"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Clarke Quay Central",
+     "street": "Clarke Quay",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators",
+     "model": "passage of 7 m, then 8 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "minor",
+     "fix": "An opening in the river side of Clarke Quay Central, not a box standing free.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/clarke-quay-station/",
+      "https://www.openstreetmap.org/node/3283010642"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Clarke Quay Central",
+     "street": "The Central / Eu Tong Sen Street",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators",
+     "model": "passage of 11 m, then 8 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "minor",
+     "fix": "An opening in the Eu Tong Sen Street side of Clarke Quay Central. Place: the mapped door is at about [3053, 6952] in page metres, 34 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/clarke-quay-station/",
+      "https://www.openstreetmap.org/node/3283010640"
+     ]
+    },
+    "F": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B1",
+     "into": "Clarke Quay Central",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 37 m, then 8 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the climb and the portal: the concourse opens into basement 1 of the mall.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/clarke-quay-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE5.html",
+      "https://www.openstreetmap.org/node/3283010641"
+     ]
+    },
+    "G": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Clarke Quay Central",
+     "street": "Boat Quay / The Central",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators",
+     "model": "passage of 8 m, then 8 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "minor",
+     "fix": "An opening in the river side of Clarke Quay Central.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/clarke-quay-station/",
+      "https://www.openstreetmap.org/node/3283010643"
+     ]
+    }
+   }
+  },
+  "little-india": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bukit Timah Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 86 m, then 8 m up to an entrance on the pavement, style \"portico\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/little-india-station/",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Little_India_MRT_Station_Exit_A_2024-04-20.jpg",
+      "https://www.openstreetmap.org/node/1839631100"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bukit Timah Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 7 m, then 7 m up to an entrance on the pavement, style \"portico\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [3298, 5026] in page metres, 50 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/little-india-station/",
+      "https://www.openstreetmap.org/node/3914777295"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Tekka Centre, beside it",
+     "street": "Tekka Centre",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 18 m, then 7 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/little-india-station/",
+      "https://www.openstreetmap.org/node/1839631101"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Race Course Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 73 m, then 6 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [3274, 4992] in page metres, 26 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/little-india-station/",
+      "https://www.openstreetmap.org/node/1887880927"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Buffalo Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 84 m, then 8 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "wrong-kind",
+     "fix": "Not a glass box: an open grey granite pavilion with a heavy sloping stone roof edge on square granite columns, planters with hedges around it, red brick paving. No lift.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/little-india-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE7-DT12.html",
+      "https://commons.wikimedia.org/wiki/File:NE7_Little_India_MRT_Exit_E_20210904_131440.jpg",
+      "ref/audit/little-india--exit-E--2.jpg",
+      "https://www.openstreetmap.org/node/1839631104"
+     ]
+    },
+    "F": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bukit Timah Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 100 m, then 7 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/little-india-station/",
+      "https://www.openstreetmap.org/node/3914777296"
+     ]
+    }
+   }
+  },
+  "farrer-park": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Farrer Square, ground floor",
+     "street": "Rangoon Road",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 22 m, then 8 m up to an entrance on the pavement, style \"stone-eaves\"",
+     "verdict": "minor",
+     "fix": "It stands at the foot of the Farrer Square block, not free on the pavement.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/farrer-park-station/",
+      "https://www.openstreetmap.org/node/3991487558"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Tessensohn Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 100 m, then 8 m up to an entrance on the pavement, style \"stone-eaves\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/farrer-park-station/",
+      "ref/exits/NE8_Farrer_Park_MRT_Exit_B_20201026_160400.jpg",
+      "https://www.openstreetmap.org/node/4439723350"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Connexion (Farrer Park Hospital), ground floor",
+     "street": "Race Course Road",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators",
+     "model": "passage of 76 m, then 8 m up to an entrance on the pavement, style \"stone-eaves\"",
+     "verdict": "wrong-kind",
+     "fix": "Not a stone pavilion: an opening in the ground floor of Connexion, pale stone walls, dark floor with white stripes, five steps up to the escalators.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/farrer-park-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE8.html",
+      "https://commons.wikimedia.org/wiki/File:NE8_Farrer_Park_MRT_Exit_C_20220330_183650.jpg",
+      "https://www.openstreetmap.org/node/6924054982"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Gloucester Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 53 m, then 7 m up to an entrance on the pavement, style \"stone-eaves\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/farrer-park-station/",
+      "ref/audit/farrer-park--exit-D--1.jpg",
+      "https://www.openstreetmap.org/node/3991487559"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Northumberland Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 61 m, then 7 m up to an entrance on the pavement, style \"stone-eaves\"",
+     "verdict": "minor",
+     "fix": "The pavilion is right for 2022. The map now draws the Piccadilly Galleria building site around it; check a newer photo.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/farrer-park-station/",
+      "ref/audit/farrer-park--exit-E--1.jpg",
+      "https://www.openstreetmap.org/node/2402426984"
+     ]
+    },
+    "F": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Roberts Lane",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 93 m, then 8 m up to an entrance on the pavement, style \"stone-eaves\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/farrer-park-station/",
+      "ref/exits/NE8_Farrer_Park_MRT_Exit_F_20220330_184235.jpg",
+      "https://www.openstreetmap.org/node/6924054981"
+     ]
+    },
+    "G": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Serangoon Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 121 m, then 8 m up to an entrance on the pavement, style \"stone-eaves\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/farrer-park-station/",
+      "ref/exits/Farrer_Park_Station_Exit_G_11-11-2023(1).jpg",
+      "https://www.openstreetmap.org/node/3991487557"
+     ]
+    },
+    "H": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "City Green",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, ramp with lift",
+     "model": "passage of 49 m, then 8 m up to an entrance on the pavement, style \"stone-eaves\"",
+     "verdict": "wrong-kind",
+     "fix": "Not the tiled roof: a glass-fronted hall under a wide round white canopy with ribbed rings, at City Green. Place: the mapped door is at about [4018, 4448] in page metres, 21 m from the point used now; move it there after a look at a street map.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/farrer-park-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE8.html",
+      "https://commons.wikimedia.org/wiki/File:MRT_Farrer_Park,_Exit_H.jpg",
+      "https://www.openstreetmap.org/node/2402426985"
+     ]
+    },
+    "I": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B1",
+     "into": "City Square Mall",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 77 m, then 7 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the climb and the portal: the passage from the north end opens level into basement 1 of City Square Mall.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/farrer-park-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE8.html",
+      "https://www.openstreetmap.org/node/2402426983"
+     ]
+    }
+   }
+  },
+  "boon-keng": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Serangoon Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 39 m, then 7 m up to an entrance on the pavement, style \"arch-glass\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/boon-keng-station/",
+      "ref/audit/boon-keng--exit-A--1.jpg",
+      "https://www.openstreetmap.org/node/6924152516"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bendemeer Shopping Mall",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 7 m, then 7 m up to an entrance on the pavement, style \"arch-glass\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/boon-keng-station/",
+      "ref/audit/boon-keng--exit-B--1.jpg",
+      "https://www.openstreetmap.org/node/5629958007"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Boon Keng Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 163 m, then 7 m up to an entrance on the pavement, style \"arch-glass\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/boon-keng-station/",
+      "ref/audit/boon-keng--exit-C--1.jpg",
+      "https://www.openstreetmap.org/node/5629958008"
+     ]
+    }
+   }
+  },
+  "potong-pasir": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Potong Pasir Avenue 1",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 141 m, then 8 m up to an entrance on the pavement, style \"portico\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/potong-pasir-station/",
+      "https://www.openstreetmap.org/node/3231517720"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Serangoon Road (Southbound)",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 11 m, then 7 m up to an entrance on the pavement, style \"portico\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/potong-pasir-station/",
+      "ref/audit/potong-pasir--exit-B--1.jpg",
+      "https://www.openstreetmap.org/node/3231517727"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Serangoon Road (Northbound)",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 12 m, then 8 m up to an entrance on the pavement, style \"portico\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [5456, 2301] in page metres, 28 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/potong-pasir-station/",
+      "ref/audit/potong-pasir--exit-C--1.jpg",
+      "https://www.openstreetmap.org/node/3231517728"
+     ]
+    }
+   }
+  },
+  "woodleigh": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Serangoon Road (Southbound)",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 37 m, then 7 m up to an entrance on the pavement, style \"white-portal\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/woodleigh-station/",
+      "ref/audit/woodleigh--exit-A--1.jpg",
+      "https://www.openstreetmap.org/node/5629945686"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Serangoon Road (Northbound)",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 34 m, then 7 m up to an entrance on the pavement, style \"white-portal\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/woodleigh-station/",
+      "ref/audit/woodleigh--exit-B--1.jpg",
+      "https://www.openstreetmap.org/node/5629945685"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "202 Woodleigh Link",
+     "street": "Woodleigh Link",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 22 m, then 9 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "minor",
+     "fix": "Add the link opened on 30 November 2025 from this exit to Woodleigh Village basement 3 and Woodleigh Bus Interchange, with its lift. It replaced the planned Exit D.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/woodleigh-station/",
+      "https://www.openstreetmap.org/node/6960102217"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B2",
+     "into": "The Woodleigh Mall",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "not in the model",
+     "verdict": "missing",
+     "fix": "Add it: a level door from the concourse into basement 2 of The Woodleigh Mall, open since 9 May 2023. The mall stands 20 to 180 m along the east side of the station; the nearest corner to the hall is about [5689, 1480] in page metres, the exact door was not found.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/woodleigh-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE11.html",
+      "https://mothership.sg/2023/05/woodleigh-mall-opening/"
+     ]
+    }
+   }
+  },
+  "kovan": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Lowland Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 17 m, then 11 m up to an entrance on the pavement, style \"curve\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/kovan-station/",
+      "https://www.openstreetmap.org/node/2402426991"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Serangoon Road (Northbound)",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 6 m, then 9 m up to an entrance on the pavement, style \"curve\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/kovan-station/",
+      "https://commons.wikimedia.org/wiki/File:NE13_Kovan_MRT_Exit_B_(new_signage)_20220108_173927.jpg",
+      "https://www.openstreetmap.org/node/3106303633"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Serangoon Road (Southbound)",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 15 m, then 7 m up to an entrance on the pavement, style \"curve\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/kovan-station/",
+      "https://commons.wikimedia.org/wiki/File:NE13_Kovan_MRT_Exit_C_20261121_165559.jpg",
+      "https://www.openstreetmap.org/node/2402426992"
+     ]
+    }
+   }
+  },
+  "buangkok": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Sengkang Grand Mall, front canopy",
+     "street": "Sengkang Central (Northbound)",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 11 m, then 7 m up to an entrance on the pavement, style \"tents\"",
+     "verdict": "wrong-kind",
+     "fix": "The white tent is gone. In August 2026 the exit comes out under the two-storey curved canopy on white posts at the front of Sengkang Grand Mall, with a grass band between the floors.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/buangkok-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE15.html",
+      "https://commons.wikimedia.org/wiki/File:NE15_Buangkok_MRT_Exit_A_20260811_175449.jpg",
+      "https://commons.wikimedia.org/wiki/File:NE15_Buangkok_MRT_Exit_A_20260811_175735.jpg",
+      "https://www.openstreetmap.org/node/2402426977"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Sengkang Central (Southbound)",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 21 m, then 7 m up to an entrance on the pavement, style \"tents\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [8184, -3400] in page metres, 26 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/buangkok-station/",
+      "https://commons.wikimedia.org/wiki/File:NE15_Buangkok_MRT_Exit_B_20260812_090340.jpg",
+      "https://en.wikipedia.org/wiki/Buangkok_MRT_station",
+      "https://www.openstreetmap.org/node/2402426976"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "L1",
+     "into": "Sengkang Grand Mall",
+     "street": "Sengkang Grand Mall",
+     "faces": null,
+     "detached": false,
+     "access": "escalators",
+     "model": "passage of 13 m, then 7 m up to an entrance on the pavement, style \"tents\"",
+     "verdict": "wrong-kind",
+     "fix": "Not a tent: escalators only, coming up inside the ground floor of Sengkang Grand Mall. Open since 30 October 2026.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/buangkok-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE15.html",
+      "https://www.openstreetmap.org/node/14426366901"
+     ]
+    }
+   }
+  },
+  "punggol-coast": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Punggol Digital District building (NEXUS)",
+     "street": "Punggol Digital District",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 80 m, then 6 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/punggol-coast-station/",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Punggol_Coast_MRT_Station_Exit_1_2024-12-19_-_1.jpg",
+      "https://www.openstreetmap.org/node/12408984118"
+     ]
+    },
+    "2": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "B1",
+     "into": "NEXUS, Civic Commons",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 65 m, then 6 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-level",
+     "fix": "Stop at basement 1: the opening gives on a wide sunken hall under the building with purple walls, and separate escalators and stairs climb from there to New Punggol Road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/punggol-coast-station/",
+      "https://www.lta.gov.sg/map/mrt/NEL/NE18.html",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Punggol_Coast_MRT_Station_Exit_2_2024-12-19_-_1.jpg",
+      "https://thesmartlocal.com/read/punggol-coast-mall/",
+      "https://www.openstreetmap.org/node/12408984119"
+     ]
+    }
+   }
+  }
+ }
+}

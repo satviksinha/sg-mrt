@@ -1,0 +1,1998 @@
+{
+ "line": "TE",
+ "note": "Station entries: platform type and the storeys were checked for every station against landtransportguru.net and all agree; colours and roofs were not checked. access null means no source was found for it; where a source says only barrier-free, escalators and stairs are assumed. Most wrong-way and wrong-place findings rest on the mapped shell, its doors and the paths that meet it in OpenStreetMap against the LTA point the model used, not on photos; landtransportguru.net is cited there for the exit and what it serves. Coordinates are the model's own metres (x east, z south). In \"street\" the name is the nearest mapped road unless a source named one.",
+ "stations": {
+  "woodlands-north": {
+   "station": [
+    {
+     "what": "The link to the RTS Link station.",
+     "should": "An underground link at B1 is built; the RTS Link itself has not opened. Check that the model shows it shut.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/woodlands-north-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Woodlands North Coast Road",
+     "faces": "SW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (-3825, -10597)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/woodlands-north-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE1.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/TE1_Woodlands_North_MRT_Exit_1_20210828_104824.jpg"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Woodlands North Coast Road",
+     "faces": "W",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NW, at (-3861, -10720)",
+     "verdict": "wrong-way",
+     "fix": "Open the west side near the south end of the shell, about 31 m south of the point. OSM entrance node (-3841, -10689).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/woodlands-north-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE1.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "woodlands-south": {
+   "station": [
+    {
+     "what": "Exit 5 is a street door.",
+     "should": "Exit 5 is a long underground walk into Woodlands Health Campus.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/woodlands-south-station/",
+      "https://www.nhghealth.com.sg/wh/explore-our-campus/getting-to-woodlands-hospital"
+     ]
+    }
+   ],
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Woodlands Avenue 1",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (-2979, -8316)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth north to the covered walk on Woodlands Avenue 1. OSM entrance node (-2991, -8335).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/woodlands-south-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE3.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/TE3_Woodlands_South_MRT_Exit_1_20210611_174346.jpg"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Woodlands Avenue 1",
+     "faces": "W",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces W, at (-2936, -8349)",
+     "verdict": "wrong-place",
+     "fix": "The door stands about 15 m east of its shell. Move it in. OSM entrance node (-2974, -8359).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/woodlands-south-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE3.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Woodlands Avenue 1",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (-2809, -8329)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth south to the road. OSM entrance node (-2802, -8325).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/woodlands-south-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE3.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "4": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Woodlands Drive 16",
+     "faces": "W",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces E, at (-2824, -8247)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth west to Woodlands Drive 16. OSM entrance node (-2823, -8246).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/woodlands-south-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE3.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "5": {
+     "exists": "open today",
+     "kind": "underpass",
+     "level": "B2",
+     "into": "Woodlands Health Campus, B2M",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": [
+      "travellators",
+      "escalators",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces E, at (-2831, -8154)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the street portal. Exit 5 is an underground walk with travellators, escalators and lifts into Woodlands Health Campus at B2M. Open since December 2023.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/woodlands-south-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE3.html",
+      "https://www.nhghealth.com.sg/wh/explore-our-campus/getting-to-woodlands-hospital"
+     ]
+    }
+   }
+  },
+  "springleaf": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Thong Soon Green",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (-206, -5178)",
+     "verdict": "wrong-place",
+     "fix": "Put the door in the shell south of Thong Soon Green, facing that road. OSM entrance node (-196, -5154).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/springleaf-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE4.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson",
+      "ref/exits/Springleaf_MRT_Station_Exit_1,_February_2021.jpg",
+      "ref/exits/Springleaf_MRT_Station_Exit_1_facing_Thong_Soon_Green,_February_2021.jpg"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Thomson Road",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (-160, -5063)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/springleaf-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE4.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/Springleaf_MRT_Station_Exit_2,_February_2021.jpg",
+      "ref/exits/TE4_Springleaf_MRT_Exit_2_20201231_110056.jpg"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Thomson Road",
+     "faces": null,
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs"
+     ],
+     "model": "street house over escalators and stairs, faces S, at (-191, -5040)",
+     "verdict": "wrong-place",
+     "fix": "The door stands on the median of Upper Thomson Road. Move it 22 to 37 m west into its shell. OSM entrance node (-226, -5027).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/springleaf-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE4.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    }
+   }
+  },
+  "lentor": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": "Lentor Modern mall (beside the door)",
+     "street": "Lentor Drive",
+     "faces": "NE",
+     "detached": false,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NE, at (1738, -3691)",
+     "verdict": "ok",
+     "fix": "Correct as a street door; it is inside the Lentor Modern block.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/lentor-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE5.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "https://thesmartlocal.com/read/lentor-modern-mall-guide"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Lentor Drive",
+     "faces": "SW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NW, at (1783, -3736)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth south-west to Lentor Drive. OSM entrance node (1777, -3730).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/lentor-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE5.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Yio Chu Kang Road",
+     "faces": "E",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (1958, -3594)",
+     "verdict": "wrong-way",
+     "fix": "Open the east and west ends instead of the south-east. OSM entrance node (1967, -3598).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/lentor-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE5.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "4": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Yio Chu Kang Road",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (1952, -3486)",
+     "verdict": "wrong-way",
+     "fix": "Paths meet the shell on the north side. Turn the mouth north. OSM entrance node (1962, -3479).",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/lentor-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE5.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "5": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Lentor Drive",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (1896, -3545)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/lentor-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE5.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "mayflower": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Ang Mo Kio Avenue 4",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (1883, -2278)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/mayflower-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE6.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Ang Mo Kio Street 13",
+     "faces": "S",
+     "detached": true,
+     "access": [
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces N, at (1918, -2391)",
+     "verdict": "wrong-way",
+     "fix": "The mouth looks into its own shell. Turn it south. It also has a lift to Block 170 on the higher ground. OSM entrance node (1932, -2416).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/mayflower-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE6.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Ang Mo Kio Street 13",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (1965, -2370)",
+     "verdict": "wrong-way",
+     "fix": "The mouth looks into its own shell. Turn it south. OSM entrance node (1971, -2400).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/mayflower-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE6.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "4": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Ang Mo Kio Street 11",
+     "faces": "S",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs"
+     ],
+     "model": "street house over escalators and stairs, faces S, at (1891, -2120)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/mayflower-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE6.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/TE6_Mayflower_MRT_Exit_4_20210727_121501.jpg"
+     ]
+    },
+    "5": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Ang Mo Kio Avenue 4",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces E, at (1887, -2065)",
+     "verdict": "wrong-way",
+     "fix": "Open the south end instead of the east side. OSM entrance node (1890, -2060).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/mayflower-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE6.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "6": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Ang Mo Kio Street 11",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (1837, -2078)",
+     "verdict": "wrong-place",
+     "fix": "Move the door to the south-east corner of the shell; it now stands outside the north tip. OSM entrance node (1850, -2058).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/mayflower-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE6.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "7": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Ang Mo Kio Avenue 4",
+     "faces": "W",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces W, at (1835, -2132)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/mayflower-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE6.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "bright-hill": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Sin Ming Avenue",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NE, at (1536, -1324)",
+     "verdict": "wrong-place",
+     "fix": "Move the door about 12 m south-east into its shell. OSM entrance node (1560, -1308).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bright-hill-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE7.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson",
+      "ref/exits/TE7_Bright_Hill_MRT_Exit_1_20210828_115545.jpg"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Sin Ming Avenue",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (1526, -1237)",
+     "verdict": "wrong-way",
+     "fix": "Move it 5 m south-west into the shell and face it north to Sin Ming Avenue. OSM entrance node (1512, -1232).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bright-hill-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE7.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Sin Ming Avenue",
+     "faces": "W",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (1400, -1115)",
+     "verdict": "minor",
+     "fix": "Open the west side. OSM entrance node (1397, -1104).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bright-hill-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE7.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "4": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Sin Ming Avenue",
+     "faces": "SW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (1353, -1223)",
+     "verdict": "minor",
+     "fix": "Move the door 5 to 7 m east onto its shell. OSM entrance node (1378, -1224).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bright-hill-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE7.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "upper-thomson": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": "street, and Thomson Plaza",
+     "street": "Soo Chow Garden Road",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NW, at (1348, -302)",
+     "verdict": "wrong-place",
+     "fix": "The door stands on a driveway. Move it about 10 m south-west into its shell and give it a second way out into Thomson Plaza. OSM entrance node (1328, -293).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/upper-thomson-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE8.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bright Hill Drive",
+     "faces": "NE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NE, at (1339, -402)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/upper-thomson-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE8.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Jalan Keli",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (1572, -226)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/upper-thomson-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE8.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/TE8_Upper_Thomson_MRT_Exit_3_20201231_120210.jpg"
+     ]
+    },
+    "4": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Thomson Road",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (1557, -155)",
+     "verdict": "minor",
+     "fix": "Position not settled; check when building. OSM entrance node (1543, -167).",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/upper-thomson-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE8.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "5": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Thomson Road",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NW, at (1428, -256)",
+     "verdict": "wrong-way",
+     "fix": "The mouth looks north-west along its own 78 m house. Turn it outward. OSM entrance node (1400, -273).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/upper-thomson-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE8.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "napier": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Napier Road",
+     "faces": "E",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces E, at (-35, 4994)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/napier-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE12.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/TE12_Napier_MRT_Exit_1_20221215_113533.jpg"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Napier Road",
+     "faces": "E",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs"
+     ],
+     "model": "street house over escalators and stairs, faces E, at (-33, 5059)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/napier-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE12.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "orchard-boulevard": {
+   "station": [
+    {
+     "what": "No bridge over Grange Road.",
+     "should": "An overhead bridge leaves from the upper level at Exit 1.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/orchard-boulevard-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   ],
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Grange Road",
+     "faces": "S",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces S, at (431, 5355)",
+     "verdict": "ok",
+     "fix": "The door is right. The overhead bridge over Grange Road from its upper level is missing.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/orchard-boulevard-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE13.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Orchard Boulevard",
+     "faces": "NW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces W, at (458, 5501)",
+     "verdict": "wrong-place",
+     "fix": "Move the door 3 m north into its shell and open it north-west to the covered walk on Orchard Boulevard. OSM entrance node (474, 5484).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/orchard-boulevard-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE13.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    }
+   }
+  },
+  "great-world": {
+   "station": [
+    {
+     "what": "Exits 3 and 6 are street portals.",
+     "should": "3 has a bridge at L2 into the mall. 6 is underground into the mall.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/great-world-station/",
+      "https://en.wikipedia.org/wiki/Great_World_MRT_station"
+     ]
+    }
+   ],
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Kim Seng Road",
+     "faces": "SW",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces SW, at (1562, 6503)",
+     "verdict": "minor",
+     "fix": "There is a second opening on the north-east side to River Valley Green. OSM entrance node (1568, 6480).",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/great-world-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE15.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/TE15_Great_World_MRT_Exit_1_20221221_122448.jpg",
+      "ref/exits/TE15_Great_World_MRT_Exit_1_20221221_122420.jpg"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Kim Seng Promenade",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (1428, 6549)",
+     "verdict": "wrong-place",
+     "fix": "Move the mouth to the south-east side of the shell, to Kim Seng Promenade. Open since 20 December 2022. OSM entrance node (1448, 6556).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/great-world-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE15.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson",
+      "ref/exits/TE15_Great_World_MRT_Exit_2_20221221_122914.jpg"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "Great World mall L2, and stairs and lift to the street",
+     "street": "Kim Seng Road",
+     "faces": "W",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces W, at (1439, 6444)",
+     "verdict": "wrong-kind",
+     "fix": "Replace the escalators with stairs and a lift, and add the bridge at L2 over Kim Seng Road into Great World mall. Open since 25 January 2025.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/great-world-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE15.html"
+     ]
+    },
+    "4": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "River Valley Road",
+     "faces": "N",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces N, at (1473, 6200)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/great-world-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE15.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "5": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Leonie Hill Road",
+     "faces": "E",
+     "detached": true,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces E, at (1514, 6142)",
+     "verdict": "minor",
+     "fix": "Take out the escalator: stairs and a lift only. OSM puts the shell about 20 m south-west. OSM entrance node (1498, 6158).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/great-world-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE15.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "6": {
+     "exists": "open today",
+     "kind": "mall",
+     "level": "B2",
+     "into": "Great World mall B2",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (1451, 6515)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the street portal. Exit 6 is an underground link from the station by B3 into Great World mall at B2. Open since 28 April 2025.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/great-world-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE15.html",
+      "https://en.wikipedia.org/wiki/Great_World_MRT_station"
+     ]
+    }
+   }
+  },
+  "havelock": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Zion Road",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (1562, 7234)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/havelock-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE16.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Jalan Bukit Ho Swee",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (1524, 7205)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/havelock-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE16.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Zion Road",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (1510, 6995)",
+     "verdict": "ok",
+     "fix": "A bridge at L2 to Blocks 94 and 95 is missing.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/havelock-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE16.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "4": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Havelock Road",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (1582, 6848)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth south to Havelock Road. The Zyon Grand site is being built around it. OSM entrance node (1564, 6841).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/havelock-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE16.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "https://www.cdl.com.sg/newsroom/84-of-units-at-zyon-grand-sold-on-launch-weekend"
+     ]
+    },
+    "5": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Havelock Road",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (1576, 6915)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/havelock-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE16.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "maxwell": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Spring Street",
+     "faces": "N",
+     "detached": true,
+     "access": [
+      "escalators",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces N, at (2711, 7858)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/maxwell-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE18.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "South Bridge Road",
+     "faces": "W",
+     "detached": true,
+     "access": [
+      "escalators",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces E, at (2793, 7871)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth west to South Bridge Road, about 25 m west of the point. It now faces Erskine Road. OSM entrance node (2782, 7869).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/maxwell-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE18.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Kreta Ayer Road",
+     "faces": "W",
+     "detached": true,
+     "access": [
+      "escalators",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces W, at (2572, 7948)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/maxwell-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE18.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "shenton-way": {
+   "station": [
+    {
+     "what": "Six street portals.",
+     "should": "Three street exits, 1, 2 and 3. 4, 5 and 6 are doors into basements.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/shenton-way-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE19.html"
+     ]
+    }
+   ],
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Straits View",
+     "faces": "NE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NE, at (3565, 8253)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/shenton-way-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE19.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Park Street",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (3463, 8304)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/shenton-way-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE19.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Park Street",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (3375, 8235)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/shenton-way-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE19.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "4": {
+     "exists": "open today",
+     "kind": "hall",
+     "level": "B1",
+     "into": "Asia Square basement",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NE, at (3476, 8232)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the street portal. Exit 4 is a basement door into Asia Square; the tower has the lifts and escalators to the street. The basement level is a guess.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/shenton-way-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE19.html"
+     ]
+    },
+    "5": {
+     "exists": "open today",
+     "kind": "mall",
+     "level": "B2",
+     "into": "Marina One B2",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (3562, 8288)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the street portal at Straits View and Park Street. Exit 5 is a basement door into Marina One at B2.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/shenton-way-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE19.html",
+      "https://www.marinaone.com.sg/contact1.html"
+     ]
+    },
+    "6": {
+     "exists": "open today",
+     "kind": "hall",
+     "level": "B1",
+     "into": "UIC Building basement",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": [
+      "escalators",
+      "stairs"
+     ],
+     "model": "street house over escalators and stairs, faces NE, at (3349, 8201)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the street portal. Exit 6 is a basement door into the UIC Building; its escalators and stairs lead up to the street.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/shenton-way-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE19.html"
+     ]
+    }
+   }
+  },
+  "gardens-by-the-bay": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marina Gardens Drive",
+     "faces": "SW",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NE, at (5429, 7932)",
+     "verdict": "wrong-way",
+     "fix": "Move the mouth about 12 m east to the south tip of the shell, under the fan roof, and face it to Marina Gardens Drive. OSM entrance node (5441, 7931).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/gardens-by-the-bay-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE22.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/TE22_Gardens_by_the_Bay_MRT_Exit_1_20221225_145629.jpg"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marina Gardens Drive",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (5361, 8102)",
+     "verdict": "ok",
+     "fix": "No shell, photo or text found to check it against.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/gardens-by-the-bay-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE22.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marina Grove",
+     "faces": "SW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (5270, 8160)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/gardens-by-the-bay-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE22.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "tanjong-rhu": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Tanjong Rhu Road",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (5974, 6152)",
+     "verdict": "wrong-place",
+     "fix": "The shell starts 28 m north of the door. Move the door there. OSM entrance node (5966, 6110).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tanjong-rhu-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE23.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Tanjong Rhu Place",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (5988, 5960)",
+     "verdict": "wrong-place",
+     "fix": "Move the door 3 m or more south-west into its shell; the entrance node is about 26 m away. OSM entrance node (5974, 5982).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tanjong-rhu-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE23.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    }
+   }
+  },
+  "katong-park": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Meyer Road",
+     "faces": "E",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces E, at (7489, 6033)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/katong-park-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE24.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Fort Road",
+     "faces": "E",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces W, at (7264, 5940)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth east to Fort Road. It now faces the flats. OSM entrance node (7268, 5951).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/katong-park-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE24.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "tanjong-katong": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Meyer Road",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (8595, 5868)",
+     "verdict": "wrong-place",
+     "fix": "Move the door about 12 m east into its shell. OSM entrance node (8623, 5866).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tanjong-katong-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE25.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Amber Road",
+     "faces": null,
+     "detached": true,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces E, at (8669, 5870)",
+     "verdict": "wrong-place",
+     "fix": "Take out the escalators: stairs and a lift only. OSM has the entrance about 50 m north-west across Amber Road, near (8632, 5814).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tanjong-katong-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE25.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Tanjong Katong Road South",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (8671, 5736)",
+     "verdict": "minor",
+     "fix": "Move the door 6 m south onto its shell. OSM entrance node (8664, 5746).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tanjong-katong-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "marine-parade": {
+   "station": [
+    {
+     "what": "Exits 7 and 8.",
+     "should": "Leave them out. Exit 7 (Community Building) and Exit 8 (Parkway Parade) were listed as under construction.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/marine-parade-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marine Parade Road",
+     "faces": "NE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NE, at (9580, 5525)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/marine-parade-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE26.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/(SGP-Singapore)_Marine_Parade_MRT_Station_Exit_1_2024-09-07.jpg",
+      "ref/exits/(SGP-Singapore)_Marine_Parade_MRT_Station_Exit_1_2024-07-06.jpg",
+      "ref/exits/(SGP-Singapore)_Marine_Parade_MRT_Station_Exit_1_2024-06-29.jpg"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marine Parade Road",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (9436, 5481)",
+     "verdict": "wrong-place",
+     "fix": "The door stands at the bicycle-park lifts. Move the exit about 41 m north-east to the entrance node. OSM entrance node (9468, 5456).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/marine-parade-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE26.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marine Parade Road",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NW, at (9599, 5364)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth to the covered walk on the south-east side. OSM entrance node (9602, 5367).",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/marine-parade-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE26.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "4": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marine Parade Road",
+     "faces": "NE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NE, at (9774, 5256)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/marine-parade-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE26.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "5": {
+     "exists": "open today",
+     "kind": "lift",
+     "level": "L1",
+     "into": null,
+     "street": "Jago Close",
+     "faces": null,
+     "detached": false,
+     "access": [
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NE, at (9937, 5144)",
+     "verdict": "wrong-kind",
+     "fix": "Replace the escalator pavilion with a pair of lifts in a small glass box, about 28 m south-east of the point on Jago Close.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/marine-parade-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE26.html"
+     ]
+    },
+    "6": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marine Parade Road",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NE, at (9792, 5286)",
+     "verdict": "wrong-place",
+     "fix": "The door stands at the edge of the Marine Parade Road carriageway. Move it 6 to 19 m south into its shell. OSM entrance node (9788, 5304).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/marine-parade-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE26.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    }
+   }
+  },
+  "marine-terrace": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marine Parade Road",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (10600, 5053)",
+     "verdict": "wrong-place",
+     "fix": "Move the door 4 to 8 m north into the shell and turn it to Marine Parade Road. OSM entrance node (10585, 5042).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/marine-terrace-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE27.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marine Crescent",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (10400, 5121)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/marine-terrace-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Telok Kurau Road",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (10382, 5033)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth south to the road. OSM entrance node (10371, 5041).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/marine-terrace-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE27.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "4": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marine Parade Road",
+     "faces": "W",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces W, at (10597, 4999)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/marine-terrace-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "5": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marine Parade Road",
+     "faces": "E",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces E, at (10827, 4938)",
+     "verdict": "minor",
+     "fix": "Move the door 5 to 6 m west onto its shell. OSM entrance node (10808, 4940).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/marine-terrace-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE27.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "6": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marine Parade Road",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces E, at (10811, 4980)",
+     "verdict": "wrong-place",
+     "fix": "Move the door to the south end of the shell; it now stands 9 m outside, to the north-east. OSM entrance node (10799, 4994).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/marine-terrace-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    }
+   }
+  },
+  "siglap": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Siglap Link",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (12130, 4782)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/siglap-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE28.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marine Parade Road",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces W, at (12107, 4680)",
+     "verdict": "wrong-place",
+     "fix": "Move the door about 11 m east into its shell. OSM entrance node (12149, 4680).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/siglap-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE28.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marine Parade Road",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (12403, 4590)",
+     "verdict": "wrong-place",
+     "fix": "Move the door about 19 m east into its shell. OSM entrance node (12441, 4581).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/siglap-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE28.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "4": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marine Parade Road",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces E, at (12408, 4633)",
+     "verdict": "wrong-place",
+     "fix": "Move the door 9 to 15 m south-west, across the walkway, into its shell. OSM entrance node (12369, 4655).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/siglap-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE28.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    }
+   }
+  },
+  "bayshore": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bayshore Road",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (13517, 4445)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/bayshore-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE29.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bayshore Road",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces W, at (13452, 4414)",
+     "verdict": "wrong-way",
+     "fix": "Paths meet the shell at the north end. Turn the mouth north. OSM entrance node (13447, 4415).",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/bayshore-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE29.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bayshore Road",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (13457, 4261)",
+     "verdict": "wrong-way",
+     "fix": "The mouth looks into its own shell. Turn it south. OSM entrance node (13457, 4244).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bayshore-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE29.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "4": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bayshore Drive",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces E, at (13675, 4265)",
+     "verdict": "wrong-place",
+     "fix": "Move the door 9 to 12 m south-west into its shell. OSM entrance node (13643, 4277).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bayshore-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE29.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "5": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bayshore Drive",
+     "faces": "E",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces E, at (13664, 4335)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/bayshore-station/",
+      "https://www.lta.gov.sg/map/mrt/TEL/TE29.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "bedok-south": {
+   "station": [
+    {
+     "what": "The station is modelled as open.",
+     "should": "It opens at 12 pm on 26 December 2026.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bedok-south-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "1": {
+     "exists": "not open yet: opens 12 pm on 26 December 2026",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper East Coast Road",
+     "faces": "NE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NE, at (14486, 3773)",
+     "verdict": "ok",
+     "fix": "Nothing found to check its position against.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/bedok-south-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "2": {
+     "exists": "not open yet: opens 12 pm on 26 December 2026",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bayshore Drive",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (14498, 4059)",
+     "verdict": "ok",
+     "fix": "The mouth may face away from Bayshore Drive.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/bedok-south-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "3": {
+     "exists": "not open yet: opens 12 pm on 26 December 2026",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bayshore Drive",
+     "faces": "SW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (14347, 4113)",
+     "verdict": "ok",
+     "fix": "Nothing found to check its position against.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/bedok-south-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "4": {
+     "exists": "not open yet: opens 12 pm on 26 December 2026",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper East Coast Road",
+     "faces": "SW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (14268, 3876)",
+     "verdict": "ok",
+     "fix": "Nothing found to check its position against.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/bedok-south-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "5": {
+     "exists": "not open yet: opens 12 pm on 26 December 2026",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper East Coast Road",
+     "faces": "NW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NW, at (14229, 3830)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bedok-south-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/bedok-south/TE30_Bedok_South_MRT_Exit_5_20261212_091331.jpg",
+      "ref/exits/TE30_Bedok_South_MRT_Exit_5_20261212_091331.jpg"
+     ]
+    }
+   }
+  }
+ }
+}

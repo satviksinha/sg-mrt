@@ -1,0 +1,24 @@
+name: Something is wrong at a station
+description: A turn, an exit, a colour, a sign, a road. No code needed.
+labels: [accuracy]
+body:
+  - type: input
+    id: station
+    attributes: { label: Station, placeholder: "Dover (EW22)" }
+    validations: { required: true }
+  - type: input
+    id: place
+    attributes: { label: "Where were you standing?", placeholder: "Just outside the gates, with the platforms behind me" }
+  - type: textarea
+    id: wrong
+    attributes: { label: "What does the model show, and what is really there?" }
+    validations: { required: true }
+  - type: dropdown
+    id: sure
+    attributes:
+      label: "How do you know?"
+      options: ["I use this station", "I went and checked", "I remember it", "I saw it in a photo or video", "Something else"]
+    validations: { required: true }
+  - type: textarea
+    id: more
+    attributes: { label: Photo or link, description: "Only upload photos you took yourself, without faces. Link to anything else." }

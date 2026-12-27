@@ -1,0 +1,738 @@
+{
+ "line": "SK",
+ "note": "Station entries: platform type and the storeys were checked for every station against landtransportguru.net and all agree; colours and roofs were not checked. access null means no source was found for it; where a source says only barrier-free, escalators and stairs are assumed. Most wrong-way and wrong-place findings rest on the mapped shell, its doors and the paths that meet it in OpenStreetMap against the LTA point the model used, not on photos; landtransportguru.net is cited there for the exit and what it serves. Coordinates are the model's own metres (x east, z south). In \"street\" the name is the nearest mapped road unless a source named one.",
+ "stations": {
+  "compassvale": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/compassvale-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Compassvale Street",
+     "street": "Compassvale Street",
+     "faces": "E",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces E, no lift, at (8994, -4669)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/compassvale-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Compassvale Street",
+     "street": "Compassvale Street",
+     "faces": "E",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces E, no lift, at (9004, -4692)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/compassvale-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "rumbia": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/rumbia-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Rivervale Drive",
+     "street": "Rivervale Drive",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SE, no lift, at (9591, -4335)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/rumbia-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Rivervale Drive",
+     "street": "Rivervale Drive",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SE, no lift, at (9607, -4349)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/rumbia-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "bakau": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bakau-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Rivervale Drive",
+     "street": "Rivervale Drive",
+     "faces": "NE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SW, no lift, at (9531, -3990)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the NE. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bakau-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Rivervale Drive",
+     "street": "Rivervale Drive",
+     "faces": "SW",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SW, no lift, at (9535, -3952)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bakau-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "kangkar": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/kangkar-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Rivervale Drive",
+     "street": "Rivervale Drive",
+     "faces": "SW",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SW, no lift, at (9164, -3536)",
+     "verdict": "minor",
+     "fix": "Add a lift beside the stair: every street landing of this bridge has one. The stair itself could not be checked on the map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/kangkar-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Rivervale Drive",
+     "street": "Rivervale Drive",
+     "faces": "SW",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SW, no lift, at (9179, -3501)",
+     "verdict": "minor",
+     "fix": "Add a lift beside the stair: every street landing of this bridge has one. The stair itself could not be checked on the map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/kangkar-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "ranggung": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/ranggung-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Sengkang East Avenue",
+     "street": "Sengkang East Avenue",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces NW, no lift, at (8628, -3548)",
+     "verdict": "wrong-place",
+     "fix": "The bridge and stairs are at the other end of the platform. Move this landing about 46 m to the south-east, with the stair running down to the south-east. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/ranggung-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Sengkang East Avenue",
+     "street": "Sengkang East Avenue",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces NW, no lift, at (8612, -3535)",
+     "verdict": "wrong-place",
+     "fix": "The bridge and stairs are at the other end of the platform. Move this landing about 48 m to the south-east, with the stair running down to the south-east. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/ranggung-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    }
+   }
+  },
+  "cheng-lim": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/cheng-lim-station/"
+     ]
+    },
+    {
+     "what": "The bridge ends at the two stairs.",
+     "should": "The bridge also runs on to Sengkang General Hospital.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/cheng-lim-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Anchorvale Street",
+     "street": "Anchorvale Street",
+     "faces": "W",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces N, no lift, at (8223, -4896)",
+     "verdict": "wrong-place",
+     "fix": "The stair comes down across the road and its foot is at the carriageway edge. Turn it to run along the road, coming down to the W, foot about 10 m away. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/cheng-lim-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Anchorvale Street",
+     "street": "Anchorvale Street",
+     "faces": "E",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces S, no lift, at (8249, -4875)",
+     "verdict": "wrong-place",
+     "fix": "The stair comes down across the road and its foot is at the carriageway edge. Turn it to run along the road, coming down to the E, foot about 16 m away. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/cheng-lim-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    }
+   }
+  },
+  "farmway": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/farmway-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Anchorvale Street",
+     "street": "Anchorvale Street",
+     "faces": "E",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces N, no lift, at (7748, -4987)",
+     "verdict": "wrong-place",
+     "fix": "The stair comes down across the road and its foot is at the carriageway edge. Turn it to run along the road, coming down to the E, foot about 7 m away. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/farmway-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Anchorvale Street",
+     "street": "Anchorvale Street",
+     "faces": "W",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces S, no lift, at (7714, -4980)",
+     "verdict": "wrong-place",
+     "fix": "The stair comes down across the road and its foot is at the carriageway edge. Turn it to run along the road, coming down to the W, foot about 6 m away. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/farmway-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    }
+   }
+  },
+  "kupang": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/kupang-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Fernvale Street",
+     "street": "Fernvale Street",
+     "faces": "W",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces W, no lift, at (6826, -5108)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/kupang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Fernvale Street",
+     "street": "Fernvale Street",
+     "faces": "W",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces W, no lift, at (6826, -5087)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/kupang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "thanggam": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/thanggam-station/"
+     ]
+    },
+    {
+     "what": "The bridge ends at the two stairs.",
+     "should": "The bridge also runs on to Lorong Samak.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/thanggam-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Fernvale Road",
+     "street": "Fernvale Road",
+     "faces": "S",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces S, no lift, at (6203, -4987)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/thanggam-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Fernvale Road",
+     "street": "Fernvale Road",
+     "faces": "S",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces S, no lift, at (6223, -4986)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/thanggam-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "fernvale": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Fernvale Road",
+     "faces": "NE",
+     "detached": true,
+     "access": [
+      "ramp",
+      "stairs"
+     ],
+     "model": "ground-level door, faces NE, at (6284, -4429)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/fernvale-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "layar": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/layar-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Sengkang West Avenue",
+     "street": "Sengkang West Avenue",
+     "faces": "E",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces E, no lift, at (6717, -4413)",
+     "verdict": "wrong-place",
+     "fix": "Move the foot of the stair about 16 m along the road; it runs the right way. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/layar-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Sengkang West Avenue",
+     "street": "Sengkang West Avenue",
+     "faces": "E",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces E, no lift, at (6715, -4434)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/layar-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "tongkang": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tongkang-station/"
+     ]
+    },
+    {
+     "what": "The bridge ends at the two stairs.",
+     "should": "The bridge also runs on to Sengkang Depot.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tongkang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Sengkang East Avenue",
+     "street": "Sengkang East Avenue",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SE, no lift, at (7363, -4100)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tongkang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Sengkang East Avenue",
+     "street": "Sengkang East Avenue",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SE, no lift, at (7377, -4122)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tongkang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "renjong": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/renjong-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Sengkang East Avenue",
+     "street": "Sengkang East Avenue",
+     "faces": "W",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces E, no lift, at (7856, -3820)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the W. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/renjong-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Sengkang East Avenue",
+     "street": "Sengkang East Avenue",
+     "faces": "W",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces E, no lift, at (7865, -3841)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the W. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/renjong-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "line": "BP",
+ "note": "Station entries: platform type and the storeys were checked for every station against landtransportguru.net and all agree; colours and roofs were not checked. access null means no source was found for it; where a source says only barrier-free, escalators and stairs are assumed. Most wrong-way and wrong-place findings rest on the mapped shell, its doors and the paths that meet it in OpenStreetMap against the LTA point the model used, not on photos; landtransportguru.net is cited there for the exit and what it serves. Coordinates are the model's own metres (x east, z south). In \"street\" the name is the nearest mapped road unless a source named one.",
+ "stations": {
+  "south-view": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Choa Chu Kang Way",
+     "faces": "NW",
+     "detached": true,
+     "access": [
+      "ramp",
+      "lift inside to platforms"
+     ],
+     "model": "ground-level door, faces NW, at (-8314, -3121)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/south-view-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "keat-hong": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Choa Chu Kang Way",
+     "faces": "SE",
+     "detached": true,
+     "access": [
+      "ramp",
+      "lift inside to platforms"
+     ],
+     "model": "ground-level door, faces SE, at (-7854, -2915)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/keat-hong-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "teck-whye": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Choa Chu Kang Road",
+     "faces": "S",
+     "detached": true,
+     "access": [
+      "ramp",
+      "lift inside to platforms"
+     ],
+     "model": "ground-level door, faces S, at (-7341, -2705)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/teck-whye-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "phoenix": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Choa Chu Kang Road",
+     "faces": "S",
+     "detached": true,
+     "access": [
+      "ramp",
+      "lift inside to platforms"
+     ],
+     "model": "ground-level door, faces S, at (-6850, -2932)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/phoenix-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "petir": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Petir Road",
+     "faces": "SE",
+     "detached": true,
+     "access": [
+      "ramp",
+      "lift inside to platforms"
+     ],
+     "model": "ground-level door, faces SE, at (-5899, -2820)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/petir-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "pending": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Pending Road",
+     "faces": "NE",
+     "detached": true,
+     "access": [
+      "ramp",
+      "lift inside to platforms"
+     ],
+     "model": "ground-level door, faces NE, at (-5392, -2679)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/pending-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "bangkit": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bukit Panjang Ring Road",
+     "faces": "S",
+     "detached": true,
+     "access": [
+      "ramp",
+      "lift inside to platforms"
+     ],
+     "model": "ground-level door, faces S, at (-5254, -3068)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bangkit-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "fajar": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Fajar Road",
+     "faces": "SW",
+     "detached": true,
+     "access": [
+      "ramp",
+      "lift inside to platforms"
+     ],
+     "model": "ground-level door, faces SW, at (-5467, -3579)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/fajar-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "segar": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bukit Panjang Ring Road",
+     "faces": "NW",
+     "detached": true,
+     "access": [
+      "ramp",
+      "lift inside to platforms"
+     ],
+     "model": "ground-level door, faces NW, at (-5611, -3951)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/segar-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "jelapang": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bukit Panjang Ring Road",
+     "faces": "NE",
+     "detached": true,
+     "access": [
+      "ramp",
+      "lift inside to platforms"
+     ],
+     "model": "ground-level door, faces NE, at (-6135, -3841)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/jelapang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "senja": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bukit Panjang Ring Road",
+     "faces": "NW",
+     "detached": true,
+     "access": [
+      "ramp",
+      "lift inside to platforms"
+     ],
+     "model": "ground-level door, faces SE, at (-6396, -3403)",
+     "verdict": "wrong-way",
+     "fix": "The mouth looks south-east into the station. Turn it to face out along the covered walk.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/senja-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  }
+ }
+}

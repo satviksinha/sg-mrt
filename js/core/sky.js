@@ -1,0 +1,26 @@
+// Light and sky for each time of day. The cloud shader comes from the Bukit Batok town.
+import * as THREE from '../../lib/three.module.min.js';
+import { U, COMMON } from './shader.js';
+const col=(r,g,b)=>new THREE.Color(r,g,b);
+const FSQ=(()=>{const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(new Float32Array([-1,-1,0,3,-1,0,-1,3,0]),3));return g;})();
+export const WEATHER={
+  morning:{ name:'Morning', az:.35, el:.52, sun:col(3.1,2.55,1.8), sky:col(.46,.57,.75), hor:col(.92,.92,.90), gnd:col(.30,.29,.24), fog:col(.72,.77,.84), fogD:.00033, wet:.12, wind:.4, rain:0, cloud:.18, exp:.74, night:0, tm:.22, sat:1.0, co:.42 },
+  noon:   { name:'Midday', az:-1.2, el:1.16, sun:col(3.3,3.05,2.6), sky:col(.44,.56,.76), hor:col(.92,.95,.98), gnd:col(.34,.33,.28), fog:col(.66,.77,.91), fogD:.00026, wet:.08, wind:.45, rain:0, cloud:.17, exp:.68, night:0, tm:.22, sat:1.0, co:.42 },
+  cloudy: { name:'Overcast', az:-1.9, el:.95, sun:col(.62,.60,.56), sky:col(.70,.77,.86), hor:col(1.0,1.0,1.0), gnd:col(.27,.27,.25), fog:col(.66,.72,.76), fogD:.00055, wet:.25, wind:.5, rain:0, cloud:1, exp:1.12, night:0, tm:.22, sat:.92, co:.55 },
+  evening:{ name:'Evening', az:2.9, el:.24, sun:col(3.3,1.72,.70), sky:col(.27,.38,.62), hor:col(.74,.66,.65), gnd:col(.22,.19,.17), fog:col(.56,.53,.60), fogD:.00036, wet:.12, wind:.35, rain:0, cloud:.34, exp:.98, night:.22, tm:.20, sat:1.06, co:.40 },
+  dusk:   { name:'Dusk', az:2.75, el:.085, sun:col(.62,.27,.14), sky:col(.085,.145,.330), hor:col(.36,.295,.345), gnd:col(.060,.056,.062), fog:col(.205,.185,.245), fogD:.00036, wet:.2, wind:.3, rain:0, cloud:.24, exp:1.75, night:.9, tm:.16, sat:1.08, co:.36 },
+  night:  { name:'Night', az:2.6, el:.75, sun:col(.050,.062,.100), sky:col(.022,.034,.078), hor:col(.090,.083,.100), gnd:col(.030,.027,.026), fog:col(.062,.060,.080), fogD:.00045, wet:.2, wind:.3, rain:0, cloud:.38, exp:2.15, night:1, tm:.12, sat:1.0, co:.30 },
+  rain:   { name:'Rain', az:-1.9, el:1.0, sun:col(.17,.18,.19), sky:col(.42,.47,.52), hor:col(.56,.61,.64), gnd:col(.16,.17,.16), fog:col(.50,.55,.58), fogD:.0020, wet:1, wind:1.2, rain:1, cloud:1, exp:1.12, night:.15, tm:.24, sat:.86, co:.42 },
+};
+export function applyWeather(t){ const s=U.uSunDir.value; s.set(Math.cos(t.az)*Math.cos(t.el),Math.sin(t.el),Math.sin(t.az)*Math.cos(t.el)); U.uSunCol.value.copy(t.sun);U.uSkyCol.value.copy(t.sky);U.uHorCol.value.copy(t.hor);U.uGndCol.value.copy(t.gnd);U.uFogCol.value.copy(t.fog);U.uFogD.value=t.fogD*.10;U.uWet.value=t.wet;U.uWind.value=t.wind;U.uRain.value=t.rain;U.uCloud.value=t.cloud;U.uNight.value=t.night; }
+export function mixWeather(a,b,k,o){ for(const p in b){ if(typeof b[p]=='number') o[p]=a[p]+(b[p]-a[p])*k; else if(b[p].isColor) o[p]=(o[p]||new THREE.Color()).lerpColors(a[p],b[p],k); else o[p]=b[p]; } return o; }
+export function skyMesh(){ const m=new THREE.Mesh(FSQ,new THREE.RawShaderMaterial({ glslVersion:THREE.GLSL3, depthWrite:false, depthTest:false, uniforms:{...U,iv:{value:new THREE.Matrix4()}}, vertexShader:`in vec3 position; uniform mat4 iv; out vec3 d; void main(){ vec4 a=iv*vec4(position.xy,1.,1.),b=iv*vec4(position.xy,-1.,1.); d=a.xyz/a.w-b.xyz/b.w; gl_Position=vec4(position.xy,.5,1.); }`,
+  fragmentShader:COMMON+`in vec3 d; out vec4 o; const mat2 M=mat2(1.62,1.18,-1.18,1.62);
+  float f(vec2 p){ float v=0.,a=.5; for(int i=0;i<6;i++){ vec4 q=ns(p); v+=a*(i%2==0?q.x:q.z); p=M*p+.37; a*=.5; } return v/.984; }
+  float bil(vec2 p){ float v=0.,a=.5; for(int i=0;i<5;i++){ vec4 q=ns(p); v+=a*(1.-abs(q.y*2.-1.)); p=M*p+.19; a*=.5; } return v/.969; }
+  void main(){ vec3 V=normalize(d); float y=max(V.y,.0); vec3 blue=mix(vec3(1.),vec3(.50,.80,1.18),(1.-uCloud)*(1.-uNight)); vec3 c=mix(uHorCol*mix(vec3(1.),blue,.3),uSkyCol*blue,pow(sat(y*1.35),.55)); float sd=sat(dot(V,uSunDir)),low=sat(1.-uSunDir.y*2.6); c+=uSunCol*low*exp(-y*7.)*(.05+.34*pow(sd,3.)); c+=uSunCol*(pow(sd,900.)*18.*(1.-uCloud)+pow(sd,24.)*.16+pow(sd,5.)*.07);
+   vec2 t=vec2(uTime*.00050,uTime*.00028),p=V.xz/(y+.20)*mix(.078,.050,smoothstep(.6,1.,uCloud))+t; vec2 w=vec2(f(p*.7+.2),f(p*.7+.63))-.5; vec2 q=p+w*.030; vec2 L=normalize(uSunDir.xz+1e-4)*.0065;
+   float big=f(q*.36+.11),n=f(q)*.50+bil(q*1.1+.4)*.50,n2=f(q+L)*.50+bil((q+L)*1.1+.4)*.50; float dens=(n-.5)*1.25+(big-.5)*1.05+.5; float cov=mix(.62,.10,uCloud),ed=mix(.055,.14,smoothstep(.5,1.,uCloud)),a=smoothstep(cov-ed*.4,cov+ed,dens+(f(p*4.3+.3)-.5)*.20*(1.-uCloud)),thick=smoothstep(cov+.10,cov+.58,dens),lit=(n-n2)*4.;
+   float det=(f(p*3.1+w*.12)-.5)*.34+(bil(p*2.2+.7)-.6)*.30; float sh=sat(mix(thick*1.10+.04,smoothstep(.12,.98,dens+det*.55),uCloud)-lit*.55); sh=mix(sh,sh*sh*(3.-2.*sh),.4);
+   vec3 dark=mix(uSkyCol*vec3(.25,.295,.385),uHorCol*vec3(.265,.305,.395),.45),bright=uHorCol*vec3(1.05,1.03,1.0)+uSunCol*(.10+.30*pow(sd,4.)); vec3 cl=mix(bright,dark,sh*mix(.34,.88,uCloud)); cl+=bright*uCloud*smoothstep(.36,.16,dens+det)*.55; cl+=uSunCol*pow(sd,7.)*(1.-thick)*.42;
+   c=mix(c,cl,a*smoothstep(-.02,.12,V.y)); c=mix(c,mix(uFogCol*1.03,uHorCol*1.04,.55*uCloud)+uSunCol*pow(sd,6.)*.10,smoothstep(.12,.0,V.y)*.80); o=vec4(c,1.); }` })); m.frustumCulled=false; m.renderOrder=-10; m.onBeforeRender=(r,s,c)=>{ m.material.uniforms.iv.value.multiplyMatrices(c.userData.proj||c.projectionMatrix,c.matrixWorldInverse).invert(); m.material.uniformsNeedUpdate=true; }; return m; }

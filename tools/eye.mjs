@@ -1,0 +1,4 @@
+// node tools/eye.mjs out.jpg slug "s,y,t,yaw[,pitch]" ...    pictures from any point of a station, in the plan's own metres (yaw 0 looks along +s). Prints page errors.
+import { spawn } from 'node:child_process'; const [out, slug, ...P] = process.argv.slice(2);
+const js = q => `(async()=>{const a=window.app,W=ms=>new Promise(r=>setTimeout(r,ms));if(a.slug!='${slug}'||a.mode!='walk')await a.enter('${slug}','concourse');const w=a.walker,[s,y,t,yaw,pitch=0]=[${q}],[x,z]=w.world(s,t);w.x=x;w.z=z;w.y=w.f.y+y+.05;w.yaw=w.f.yaw+yaw;a.look&&(a.look.yaw=-(w.f.yaw+yaw)-Math.PI/2,a.look.pitch=pitch);await W(1500);console.log('V','${q}','zone',w.zone,'y',(w.y-w.f.y).toFixed(2),JSON.stringify(a.look))})()`;
+const n = out.replace(/\.jpg$/, ''), a = ['tools/shot.mjs', 'index.html', n+'-last.jpg', '--size', '960x600', '--timeout', '60']; P.forEach((q, i) => a.push('--then', js(q)+`|||${n}-${i}.jpg`)); spawn('node', a, { stdio: 'inherit' }).on('exit', c => process.exit(c));

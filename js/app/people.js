@@ -1,0 +1,67 @@
+// The people in the station you are in, and in the train beside you or under you.
+import { Crowd, KINDS, KEYS, OPT, POSES } from './people.rig.js';
+import * as THREE from '../../lib/three.module.min.js';
+import { clamp, lerp } from '../core/math.js';
+import { Station, Cabin } from './people.sim.js';
+import { STOCK } from '../parts/stock.js';
+export { Crowd, KINDS, KEYS, POSES };
+
+// ---- who they are: skin, hair and clothes seen on an ordinary Singapore weekday
+const SKIN = [['#e8c6ab', 5], ['#dfb898', 5], ['#d6aa88', 4], ['#c4977a', 3], ['#ab7f62', 2], ['#91694f', 2], ['#77543f', 1]], HAIR = ['#17120f', '#1b1512', '#120f0e', '#231913', '#2e1f16', '#3b281b'], GREY = ['#8f8d89', '#b5b2ac', '#5a5753', '#75726d'];
+const TEE = ['#ececea', '#2b2f36', '#1d1f23', '#7c8791', '#36495f', '#8c3b36', '#5f6f58', '#c9bda6', '#a9b8c4', '#4d5a4a', '#d8d2c6', '#6b4f5b', '#b98d4c', '#3f6072'], SHIRT = ['#f1f1ee', '#dfe7ef', '#c9d6e4', '#b9c7d8', '#efe7e4', '#d9dcd6', '#8fa3b8', '#33404f'], BLOUSE = ['#f0ebe4', '#d9c3bd', '#b8c4c0', '#2c3140', '#c7b7a0', '#8b9aa8', '#a56b60', '#efe9ec', '#51605c'], PANT = ['#23262c', '#2d3138', '#3a3d43', '#4b4a48', '#28303f', '#5b554c'], JEAN = ['#3d5068', '#2c3a4d', '#51657d', '#23292f', '#6d8094'], SHORT = ['#5c5a52', '#33383f', '#8a7f6b', '#4a5560', '#2a2c30', '#77725f'], SKIRT = ['#26292f', '#3b3f47', '#6e6458', '#4a3b42', '#8c8272'], DRESS = ['#3e5a6a', '#a4585a', '#d9cfc0', '#4f5f52', '#c58f6a', '#2f3444', '#8a94b0'], SCARF = ['#5d6b78', '#c9b7a5', '#8c5f63', '#2e3138', '#a9b3a2', '#7e6b8c', '#d8cdc3', '#3f5d5a'], BAG = ['#23262b', '#2f3a4a', '#4b5148', '#6a4a3c', '#7c8088', '#1c1d20', '#54424e', '#3d5560'];
+export function dress(key, R = Math.random, o = {}) { // -> look
+  const pick = a => a[Math.min(a.length-1, R()*a.length|0)], wpick = a => { let t = R()*a.reduce((s, q) => s+q[1], 0); for (const q of a) if ((t -= q[1]) <= 0) return q[0]; return a[0][0]; }, k = KINDS[key], old = k.old, L = { skin: wpick(SKIN), hair: old ? pick(GREY) : pick(HAIR), top: pick(TEE), top2: '#ffffff', bottom: pick(PANT), shoe: '#1b1a1a', bag: pick(BAG), pat: 0, bpat: 0, fasten: 0, lip: k.f ? pick(['#a6554f', '#b4645c', '#98463f', '#b87a70']) : '#a06a5e', tall: k.tall*(1+(R()+R()-1)*.055), opts: 0 };
+  if (key == 'tudung') L.skin = wpick(SKIN.slice(2, 6)); const has = (n, p) => { if (k.can.includes(n) && R() < p) L.opts |= 1 << OPT[n]; };
+  if (key == 'officeMan') { L.top = pick(SHIRT); L.fasten = 1; L.bpat = 3; if (R() < .3) { L.pat = 7; L.top2 = '#8396ad'; } else if (R() < .2) { L.pat = 2; L.top2 = '#aebccc'; } L.shoe = pick(['#15130f', '#2a1b13', '#191817']); has('lanyard', .45); has('glasses', .5); has('backpack', .45); }
+  else if (key == 'officeWoman') { L.top = pick(BLOUSE); L.bottom = pick(SKIRT); L.shoe = pick(['#1a1718', '#8a6e58', '#5a2f30']); has('tote', .75); has('lanyard', .35); has('glasses', .35); }
+  else if (key == 'officeWoman2') { L.top = pick(BLOUSE); L.bpat = 2; if (R() < .25) { L.pat = 5; L.top2 = '#6e5a5a'; } L.shoe = pick(['#1a1718', '#8a6e58', '#b7a18d']); has('tote', .7); has('glasses', .35); }
+  else if (key == 'teeMan') { L.bottom = pick(SHORT); L.pat = R() < .3 ? 3 : R() < .25 ? 1 : 0; L.top2 = L.pat == 1 ? '#b9bcc0' : pick(['#e9e7e0', '#c7a24a', '#9aa7b3']); L.shoe = pick(['#1c1d20', '#26303c', '#3a2a22']); has('glasses', .3); has('backpack', .3); if (R() < .15) L.opts |= 1 << OPT.cap; }
+  else if (key == 'jeansMan') { L.bottom = pick(JEAN); L.bpat = 1; L.pat = R() < .35 ? 3 : R() < .2 ? 1 : 0; L.top2 = pick(['#e9e7e0', '#b9543f', '#8fa6b4']); L.shoe = pick(['#e6e4df', '#25272b', '#6d7176', '#dfe0df']); has('backpack', .65); has('glasses', .45); if (R() < .12) L.opts |= 1 << OPT.cap; }
+  else if (key == 'jeansWoman') { L.top = pick([...TEE, ...BLOUSE]); L.bottom = pick(JEAN); L.bpat = 1; L.pat = R() < .25 ? 1 : R() < .2 ? 3 : 0; L.top2 = pick(['#e9e7e0', '#4d5a6a', '#c28f86']); L.shoe = pick(['#e9e7e3', '#e4ddd4', '#2a2b2f']); if (R() < .4) has('backpack', 1); else has('tote', .7); has('glasses', .3); }
+  else if (key == 'dressWoman') { L.top = pick(DRESS); L.bottom = L.top; if (R() < .45) { L.pat = 5; L.bpat = 4; L.top2 = pick(['#e8e0d2', '#d4a59a', '#e4dcc0']); } L.shoe = pick(['#c5ab94', '#2a2323', '#e4dfd8']); has('tote', .8); has('glasses', .25); }
+  else if (key == 'tudung') { L.top = pick([...BLOUSE, ...DRESS]); L.bottom = R() < .5 ? L.top : pick(SKIRT); if (R() < .35) { L.pat = 5; L.top2 = pick(SCARF); } else L.top2 = pick(SCARF); L.shoe = pick(['#1a1718', '#8a6e58']); has('tote', .7); has('glasses', .3); }
+  else if (key == 'schoolBoy' || key == 'schoolGirl') { const sch = o.school ?? pick([0, 1, 2, 3]), U = [['#f3f3f0', '#26354d'], ['#f3f3f0', '#3e5241'], ['#eef0ea', '#7c6f52'], ['#dfe8f1', '#30445f']][sch]; [L.top, L.bottom] = U; L.fasten = 1; L.bpat = key == 'schoolBoy' ? 3 : 0; L.shoe = '#ecebe7'; L.bag = pick(['#1d2026', '#2b3b55', '#4a2f38', '#3b4a40']); L.hair = pick(HAIR.slice(0, 4)); has('backpack', .92); has('glasses', .5); }
+  else if (key == 'uncle') { L.top = pick(['#8d9aa3', '#b8b09c', '#5d6f7d', '#a8885e', '#6a7a63', '#d6d3ca', '#7d4a42']); L.fasten = 2; if (R() < .4) { L.pat = R() < .5 ? 1 : 2; L.top2 = '#d2d2cc'; } L.bottom = pick(SHORT); L.shoe = pick(['#2a201a', '#1c1d20']); has('glasses', .6); has('tote', .3); L.bag = pick(['#c9c4b8', '#b04a3c', '#4c6b84']); if (R() < .2) L.opts |= 1 << OPT.cap; }
+  else if (key == 'auntie') { L.top = pick(['#7c5a72', '#3f6a72', '#a65b4c', '#56607c', '#8c8a5a', '#c99a86']); L.pat = R() < .75 ? 9 : 5; L.top2 = pick(['#e3d6c4', '#d59a8a', '#93b3b0', '#e0c27a']); L.bottom = pick(PANT); L.shoe = pick(['#2a201a', '#5a4638']); has('tote', .8); has('glasses', .5); L.bag = pick(['#c9c4b8', '#b04a3c', '#4c6b84', '#5d5148']); if (R() < .5) L.hair = pick(HAIR); }
+  if (!(L.opts >> OPT.cap & 1)) L.opts |= 1 << (R() < .55 || !k.hair?.[1] ? OPT.hairA : OPT.hairB); else L.opts |= 1 << (k.hair.indexOf('crop') == 1 ? OPT.hairB : OPT.hairA); Object.assign(L, o); return L; }
+
+// ---- everybody you can see: makePeople(app) -> { update(eye, dt, time), dispose(), stat, events }
+const CAST = [['officeMan', 13], ['officeWoman', 9], ['officeWoman2', 9], ['teeMan', 14], ['jeansMan', 14], ['jeansWoman', 15], ['dressWoman', 7], ['tudung', 7], ['schoolBoy', 4], ['schoolGirl', 4], ['uncle', 7], ['auntie', 7]], NIGHT = { officeMan: .5, officeWoman: .5, officeWoman2: .6, schoolBoy: .1, schoolGirl: .1, uncle: .6, auntie: .5 };
+const V3 = new THREE.Vector3();
+export const makePeople = app => new People(app);
+class People {
+  constructor(app) { this.a = app; this.C = new Crowd(340); this.g = new THREE.Group(); this.g.visible = false; this.g.add(this.C.root); app.S.world.add(this.g); this.clocks = new WeakMap(); this.cabins = new Map(); this.st = null; this.f = { x: 0, y: 0, z: 0, yaw: 0 }; this.c = 1; this.s = 0; this.me = { x: 1e6, y: 1e6, z: 1e6, yaw: 0, speed: 0 }; this.events = []; this.now = {}; this.stat = this.C.stat; this.C.prepare(); }
+  // ---- the frame people stand in: the station's, so their numbers stay small
+  frame(x, y, z, yaw) { Object.assign(this.f, { x, y, z, yaw }); this.c = Math.cos(yaw); this.s = Math.sin(yaw); this.g.position.set(x, y, z); this.g.rotation.y = -yaw; }
+  world(s, t) { return [this.f.x+this.c*s-this.s*t, this.f.z+this.s*s+this.c*t]; }
+  root(x, z) { const a = x-this.f.x, b = z-this.f.z; return [this.c*a+this.s*b, -this.s*a+this.c*b]; }
+  say(k, x, y, z) { this.events.push({ k, x, y, z }); if (this.events.length > 24) this.events.shift(); }
+  // ---- who comes along
+  density() { return { morning: 1, noon: .8, dusk: 1.05, night: .5, rain: .85 }[this.a.weatherId] ?? .9; }
+  cast(m) { if (m?.key) return [m.key, dress(m.key, Math.random, m.look)]; const night = this.a.weatherId == 'night', L = CAST.map(([k, w]) => [k, w*(night ? NIGHT[k] ?? 1 : 1)]); let t = Math.random()*L.reduce((s, q) => s+q[1], 0), key = 'jeansMan'; for (const [k, w] of L) if ((t -= w) <= 0) { key = k; break; } return [key, dress(key)]; }
+  child(p, m) { if (m?.child) { p.headK = 1.24-.10*(p.look.tall-1); p.opts &= ~(1 << OPT.glasses|1 << OPT.lanyard|1 << OPT.tote); } }
+  party() { const q = Math.random(), kid = () => { const key = Math.random() < .5 ? 'teeMan' : 'dressWoman'; return { key, child: true, look: { tall: 1.06+Math.random()*.24, pat: Math.random() < .5 ? 3 : 0 } }; }; if (q < .045) return [{ key: ['jeansWoman', 'dressWoman', 'tudung', 'officeWoman2'][Math.random()*4|0] }, kid(), ...(Math.random() < .55 ? [{ key: ['teeMan', 'jeansMan'][Math.random()*2|0] }] : [])]; if (q < .10) { const school = Math.random()*4|0; return [{ key: 'schoolGirl', look: { school } }, { key: Math.random() < .5 ? 'schoolGirl' : 'schoolBoy', look: { school } }]; } if (q < .16) return [{ key: ['jeansMan', 'teeMan'][Math.random()*2|0] }, { key: ['jeansWoman', 'dressWoman'][Math.random()*2|0] }]; if (q < .18) return [{ key: 'uncle' }, { key: 'auntie' }]; return [null]; }
+  // ---- trains, asked for once a frame
+  states(sv) { if (!sv) return []; let L = this.now[sv.id]; if (!L) L = this.now[sv.id] = { t: NaN, L: sv.trains.map(tr => ({ tr, o: {} })) }; if (L.t !== this.time) { L.t = this.time; for (const c of L.L) sv.state(c.tr, this.time, c.o); } return L.L; }
+  close(T) { return Math.hypot(this.me.x-T.p.s, this.me.z-T.p.t) < 150 && Math.abs(this.me.y-T.y) < 9; }
+  cabin(c, make) { let k = this.cabins.get(c.tr.id); if (k || !make) return k; if (!STOCK[c.tr.type]) return null; const ride = this.a.riding?.tr.id == c.tr.id; k = new Cabin(this, c, ride ? 105 : 44); this.cabins.set(c.tr.id, k); return k; }
+  update(eye, dt, time) {
+    this.time = time; const A = this.a, B = A.places.built; for (const b of B.values()) if (!this.clocks.has(b)) { const c = { off: dt*.75 }; this.clocks.set(b, c); b.kit.ticks.push(d => { c.off += d*.75; }); }
+    const ride = A.mode == 'ride' && A.riding, on = A.mode != 'map' || (A.slug && eye.alt < 260); if (!on) { this.g.visible = false; if (this.st || this.cabins.size) if ((this.idle = (this.idle || 0)+dt) > 20) this.clear(); return; } this.idle = 0; this.g.visible = true;
+    // which station: keep the last one until its platform is out of sight
+    let b = null; if (ride) { const L = A.riding.tr.svc.path.stations, o = A.riding.o; b = B.get(L[o.stop >= 0 ? o.stop : o.next]) || null; } else b = A.places.near(eye.x, eye.z); const cur = this.st?.b, gone = cur && B.get(cur.plan.slug) !== cur, dist = q => Math.hypot(q.plan.frame.x-eye.x, q.plan.frame.z-eye.z);
+    if (gone || (b && b != cur && (!cur || (ride ? dist(cur) > 135 : dist(b) < dist(cur)-20)))) { this.st?.dispose(); this.st = null; if (b && B.has(b.plan.slug)) { const f = b.plan.frame; this.frame(f.x, b.plan.ground, f.z, f.yaw); this.st = new Station(this, b, this.clocks.get(b)); } } if (!this.st) { if (!ride) { this.g.visible = false; return; } if (Math.hypot(this.f.x-eye.x, this.f.z-eye.z) > 1500) this.frame(Math.round(eye.x), 0, Math.round(eye.z), 0); }
+    // you, in the same frame
+    const [mx, mz] = this.root(eye.x, eye.z), M = this.me, feet = eye.y-this.f.y-(ride ? 1.6 : 1.62), v = Math.hypot(mx-M.x, mz-M.z)/Math.max(dt, .001); M.speed = v < 9 ? lerp(M.speed, v, .2) : 0; if (v > .2 && v < 9) M.yaw = Math.atan2(mz-M.z, mx-M.x); M.x = mx; M.z = mz; M.y = A.mode == 'map' ? 1e6 : feet;
+    this.st?.update(dt, this.st.seed || !this.st.ready ? 5 : 2);
+    // trains whose inside you can see
+    if (ride) { const c = this.states(ride.tr.svc).find(q => q.tr == ride.tr); if (c) { const k = this.cabin(c, true); if (k && !k.filled) { if (A.fleet.near.has(ride.tr.id) || (k.wait = (k.wait || 0)+dt) > 1.5) { if (!k.list.length) k.slots(); k.filled = true; k.fill(105, ride.u); } } } }
+    for (const [id, k] of this.cabins) { const mine = ride && ride.tr.id == id, o = k.o = this.states(k.sv).find(q => q.tr == k.tr).o; k.place(); let d = 1e9, u0 = 0; k.pose.forEach((q, i) => { const e = Math.hypot(q.X-mx, q.Z-mz); if (e < d) { d = e; u0 = k.lay[i].offset; } }); if (o.hide || (!mine && d > 175)) { k.dispose(); this.cabins.delete(id); continue; } if (!k.filled) { if (A.fleet.near.has(id)) k.slots(); k.filled = true; k.fill(k.n, mine ? ride.u : clamp(this.eyeU(k, o), -k.T.cars*k.T.carLen/2, k.T.cars*k.T.carLen/2)); void u0; const T = this.st?.tracks?.find(q => q.for == id); if (T) k.ready(T); } k.update(dt, 1); }
+    // work out the bones only for people in view, then draw
+    const cam = A.S.cam, q = cam.getWorldDirection(V3), dir = { x: this.c*q.x+this.s*q.z, y: q.y, z: -this.s*q.x+this.c*q.z }, E = { x: mx, y: eye.y-this.f.y, z: mz }, wide = Math.cos(Math.min(1.45, Math.atan(Math.tan(cam.fov*Math.PI/360)*Math.hypot(1, cam.aspect))+.12)); for (const p of this.C.list) { const near = p.d < 30; if (p.seen || p.fresh || near || !(p.d < 170)) { if (p.d > 45 && (p.lt&1)) { p.dtx = (p.dtx || 0)+dt; continue; } this.C.solve(p, dt+(p.dtx || 0)); p.dtx = 0; } }
+    this.C.draw(E, dir, { cos: wide, far: 170, band: 40, n0: 7, n1: 24 }); this.g.updateMatrixWorld(true); }
+  eyeU(k, o) { // where along the train you will be standing once it has stopped
+    const T = k.sv.tracks[o.track], s = o.stop >= 0 ? o.stop : o.next, q = T.at(T.stops[s] ?? o.d, {}), l = Math.hypot(q.dx, q.dz) || 1, [x, z] = this.world(this.me.x, this.me.z); return ((x-q.x)*q.dx+(z-q.z)*q.dz)/l*o.dir; }
+  clear() { this.st?.dispose(); this.st = null; for (const k of this.cabins.values()) k.dispose(); this.cabins.clear(); }
+  dispose() { this.clear(); this.a.S.world.remove(this.g); this.C.dispose(); }
+}

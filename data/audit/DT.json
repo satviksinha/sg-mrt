@@ -1,0 +1,2112 @@
+{
+ "line": "DT",
+ "note": "Station entries: platform type and the storeys were checked for every station against landtransportguru.net and all agree; colours and roofs were not checked. access null means no source was found for it; where a source says only barrier-free, escalators and stairs are assumed. Most wrong-way and wrong-place findings rest on the mapped shell, its doors and the paths that meet it in OpenStreetMap against the LTA point the model used, not on photos; landtransportguru.net is cited there for the exit and what it serves. Coordinates are the model's own metres (x east, z south). In \"street\" the name is the nearest mapped road unless a source named one.",
+ "stations": {
+  "bukit-panjang": {
+   "station": [
+    {
+     "what": "No underground way into Hillion Mall and no Exit C on Bukit Panjang Road.",
+     "should": "Both exist: D from the DTL hall into the mall basement, C across the road on the Senja side.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bukit-panjang-station/",
+      "https://en.wikipedia.org/wiki/Hillion_Mall"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "no such exit of this station today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Woodlands Road",
+     "faces": "NW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NW, at (-6700, -3167)",
+     "verdict": "not-real",
+     "fix": "Remove this door. The point is at the old Ten Mile Junction site by Junction 10; no list of exits has it.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bukit-panjang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "A-2": {
+     "exists": "duplicate of A1",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Bukit Timah Road",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (-6441, -2975)",
+     "verdict": "not-real",
+     "fix": "Remove: second LTA point for Exit A1, which is already built.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bukit-panjang-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT1-BP6.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "A-3": {
+     "exists": "duplicate of A1",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Bukit Timah Road",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (-6429, -2949)",
+     "verdict": "not-real",
+     "fix": "Remove: second LTA point for Exit A1/A2, already built.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bukit-panjang-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT1-BP6.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "A-4": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Petir Road",
+     "faces": "S",
+     "detached": true,
+     "access": null,
+     "model": "ground-level door, faces S, at (-6314, -2866)",
+     "verdict": "ok",
+     "fix": "LRT Exit A, ground level on Petir Road. No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bukit-panjang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "A1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Bukit Timah Road",
+     "faces": "SE",
+     "detached": true,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces SE, at (-6429, -2949)",
+     "verdict": "minor",
+     "fix": "Keep the door but take out the escalators: A1 is one lift and one staircase down from the bus stop. OSM entrance node (-6427, -2948).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bukit-panjang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/bukit-panjang/BP1_BukitPanjang_ExitA1.JPG"
+     ]
+    },
+    "A2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Bukit Timah Road",
+     "faces": "SE",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces SE, at (-6414, -2922)",
+     "verdict": "ok",
+     "fix": "Correct as a street door. Also give it the transfer linkway up to the LRT concourse.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bukit-panjang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Bukit Timah Road",
+     "faces": "NE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (-6503, -2932)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth to the north-east side of its shell, where the covered walk to Upper Bukit Timah Road meets it. OSM entrance node (-6497, -2932).",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/bukit-panjang-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT1-BP6.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/bukit-panjang/DT1_Bukit_Panjang_MRT_Exit_B_20220503_131353.jpg"
+     ]
+    },
+    "B-2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Petir Road",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "ground-level door, faces N, at (-6301, -2849)",
+     "verdict": "ok",
+     "fix": "LRT Exit B, ground level on Petir Road. No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bukit-panjang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "C": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "link bridge to Hillion Mall and DTL Exit A2",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "ground-level door, faces NW, at (-6352, -2856)",
+     "verdict": "wrong-level",
+     "fix": "LRT Exit C leaves from the LRT mezzanine, not the ground. Bring it out onto the bridge that runs to Hillion Mall and the Downtown Line Exit A2.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bukit-panjang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "D": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "Hillion Mall and Hillion Residences",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "ground-level door, faces N, at (-6293, -2867)",
+     "verdict": "wrong-level",
+     "fix": "LRT Exit D leaves from the LRT mezzanine by a bridge into Hillion Mall and Hillion Residences. Take away the ground door.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bukit-panjang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "DTL-C": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bukit Panjang Road",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "not built",
+     "verdict": "missing",
+     "fix": "Add a street exit on Bukit Panjang Road on the Senja side, reached by an underpass from the DTL hall. It opened in February 2018. No map gave its exact point.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bukit-panjang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT1-BP6.html"
+     ]
+    },
+    "DTL-D": {
+     "exists": "open today",
+     "kind": "mall",
+     "level": "B3",
+     "into": "Hillion Mall basement (B3)",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "not built",
+     "verdict": "missing",
+     "fix": "Add an underground door from the DTL hall straight into the basement of Hillion Mall. No street door.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bukit-panjang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "https://en.wikipedia.org/wiki/Hillion_Mall"
+     ]
+    }
+   }
+  },
+  "cashew": {
+   "station": [
+    {
+     "what": "No bridge from Exit A.",
+     "should": "A link bridge to the Central Manpower Base opened in 2025.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/cashew-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Bukit Timah Road",
+     "faces": "SW",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NW, at (-6183, -1962)",
+     "verdict": "wrong-place",
+     "fix": "Move the door off the road edge back into its shell, on the south-west wall that the covered walk along Upper Bukit Timah Road touches. OSM entrance node (-6151, -1974).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/cashew-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT2.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson",
+      "ref/cashew/DT2_Cashew_MRT_Exit_A_20210118_141845.jpg"
+     ]
+    }
+   }
+  },
+  "hillview": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Bukit Timah Road",
+     "faces": "N",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces N, at (-5799, -1147)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/hillview-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT3.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Hillview Road",
+     "faces": "W",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces N, at (-5864, -1104)",
+     "verdict": "wrong-way",
+     "fix": "The mouth now looks north into its own house. Open it at the south-west corner onto the covered walk along Hillview Road. OSM entrance node (-5868, -1116).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/hillview-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT3.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/hillview/DT3_Hillview_MRT_Exit_B_by_the_road.jpg"
+     ]
+    }
+   }
+  },
+  "hume": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Bukit Timah Road",
+     "faces": "N",
+     "detached": true,
+     "access": [
+      "escalators",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces N, at (-5687, -328)",
+     "verdict": "ok",
+     "fix": "No change found. Upper Bukit Timah Road level.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/hume-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT4.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L2",
+     "into": null,
+     "street": "Hume Avenue",
+     "faces": "N",
+     "detached": true,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces N, at (-5692, -302)",
+     "verdict": "minor",
+     "fix": "Hume Avenue is one level above Upper Bukit Timah Road. Take out the escalators: this exit has stairs and a lift only.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/hume-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT4.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "beauty-world": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Bukit Timah Road",
+     "faces": "N",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces N, at (-4877, 1145)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/beauty-world-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT5.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/beauty-world/DT5_Beauty_World_MRT_Exit_A_20210118_140028.jpg",
+      "ref/exits/Beauty_World_Station_Exit_A_09-08-2025.jpg",
+      "ref/exits/Beauty_World_Station_Exit_A_09-08-2025(2).jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Bukit Timah Road",
+     "faces": "N",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces N, at (-4936, 1163)",
+     "verdict": "minor",
+     "fix": "Move the mouth about 25 m north to the north end wall, onto the covered walk to Chun Tin Road. OSM entrance node (-4935, 1144).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/beauty-world-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT5.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "C": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Jalan Jurong Kechil",
+     "faces": "W",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces S, at (-4901, 1340)",
+     "verdict": "wrong-place",
+     "fix": "Move the door 5 m or more west into its shell and turn it to Jalan Jurong Kechil. OSM entrance node (-4928, 1345).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/beauty-world-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT5.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "D": {
+     "exists": "open today",
+     "kind": "mall",
+     "level": "B1",
+     "into": "The LINQ @ Beauty World",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (-4854, 1245)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the street pavilion. Exit D is a door at B1 from the station into The LINQ @ Beauty World, open since February 2026.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/beauty-world-station/",
+      "OSM entrance node, level -1"
+     ]
+    }
+   }
+  },
+  "king-albert-park": {
+   "station": [
+    {
+     "what": "Exit B is a second set of underground stairs.",
+     "should": "One street house, Exit A. Exit B is reached over the road by the covered overhead bridge, with escalators and lifts at both ends.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/king-albert-park-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bukit Timah Road",
+     "faces": "N",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces S, at (-4092, 1831)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth to the north side, to Bukit Timah Road, with the escalators up to the overhead bridge beside it. OSM entrance node (-4080, 1830).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/king-albert-park-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT6.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/king-albert-park/DT6_King_Albert_Park_MRT_Exit_A_20260304_174543.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "overhead bridge from Exit A",
+     "street": "Dunearn Road",
+     "faces": "E",
+     "detached": false,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces E, at (-3922, 1783)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the underground stairs. Exit B is the far landing of the overhead bridge from Exit A, on Dunearn Road, with escalators and a lift from the bridge.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/king-albert-park-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT6.html"
+     ]
+    }
+   }
+  },
+  "sixth-avenue": {
+   "station": [
+    {
+     "what": "Exit B is a second set of underground stairs.",
+     "should": "One street house, Exit A. Exit B is reached over the road by the covered overhead bridge, with escalators and lifts at both ends.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/sixth-avenue-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bukit Timah Road",
+     "faces": "N",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces S, at (-2586, 2357)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth to the north side, to Bukit Timah Road, beside the escalators to the bridge. OSM entrance node (-2567, 2350).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/sixth-avenue-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT7.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/sixth-avenue/DT7_Sixth_Avenue_Exit_A_20180830_122149.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "overhead bridge from Exit A",
+     "street": "Dunearn Road",
+     "faces": "N",
+     "detached": false,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces N, at (-2554, 2276)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the underground stairs. Exit B is the landing of the overhead bridge from Exit A, on Dunearn Road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/sixth-avenue-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT7.html"
+     ]
+    }
+   }
+  },
+  "tan-kah-kee": {
+   "station": [
+    {
+     "what": "Exit B is a second set of underground stairs.",
+     "should": "One street house, Exit A. Exit B is reached over the road by the covered overhead bridge, with escalators and lifts at both ends.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tan-kah-kee-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bukit Timah Road",
+     "faces": "N",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces SW, at (-1336, 2960)",
+     "verdict": "wrong-place",
+     "fix": "Move the door about 30 m north out of the Hwa Chong grounds and turn it to Bukit Timah Road, with the stairs to the bridge beside it. OSM entrance node (-1326, 2940).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tan-kah-kee-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT8.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson",
+      "ref/tan-kah-kee/DT8_Tan_Kah_Kee_MRT_Exit_A_20210118_125951.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "overhead bridge from Exit A",
+     "street": "Dunearn Road",
+     "faces": "NE",
+     "detached": false,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NE, at (-1335, 2870)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the underground stairs. Exit B is the landing of the overhead bridge from Exit A, north of Dunearn Road, 30 to 44 m north-east of the point used now.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tan-kah-kee-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT8.html"
+     ]
+    }
+   }
+  },
+  "stevens": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Stevens Road",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (660, 3555)",
+     "verdict": "minor",
+     "fix": "Move the mouth about 18 m to the north end of its shell. It faces the right way. OSM entrance node (693, 3553).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/stevens-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT10-TE11.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Robin Close",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces S, at (692, 3679)",
+     "verdict": "wrong-place",
+     "fix": "The door stands on open grass beside Robin Close. Move it about 6 m south-west into its shell. OSM entrance node (681, 3696).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/stevens-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT10-TE11.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "3": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Stevens Road",
+     "faces": "W",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces W, at (578, 3608)",
+     "verdict": "minor",
+     "fix": "Move the door 6 m east, onto the wall of its shell. OSM entrance node (599, 3604).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/stevens-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT10-TE11.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "4": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Whitley Road",
+     "faces": "NE",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs"
+     ],
+     "model": "street house over escalators and stairs, faces W, at (677, 3381)",
+     "verdict": "wrong-way",
+     "fix": "Move 10 m south to the end wall and face north-north-east to the covered walk on Whitley Road. No lift here: wheelchair users go to Exit 5. OSM entrance node (672, 3406).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/stevens-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT10-TE11.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "5": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Dunearn Road",
+     "faces": "E",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces N, at (726, 3446)",
+     "verdict": "wrong-way",
+     "fix": "Open the east end of the shell, to the east-south-east, instead of north. OSM entrance node (703, 3438).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/stevens-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT10-TE11.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "rochor": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Prinsep Street",
+     "faces": null,
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NW, at (3625, 5385)",
+     "verdict": "wrong-place",
+     "fix": "Move the door about 10 m east into its shell. OSM entrance node (3644, 5373).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/rochor-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT13.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Perak Road",
+     "faces": "NW",
+     "detached": true,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NW, at (3706, 5295)",
+     "verdict": "minor",
+     "fix": "Take out the escalators. Exit B has two lifts and a staircase only. OSM entrance node (3707, 5295).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/rochor-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT13.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT13_Rochor_Exit_B.JPG",
+      "ref/exits/DT13_Rochor_MRT_Exit_B_20201209_155955.jpg"
+     ]
+    }
+   }
+  },
+  "downtown": {
+   "station": [
+    {
+     "what": "Seven street portals.",
+     "should": "Three street exits, A, C and E. B, D, F and G are doors into basements.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/downtown-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT17.html"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marina View",
+     "faces": "NW",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs"
+     ],
+     "model": "street house over escalators and stairs, faces NW, at (3656, 7996)",
+     "verdict": "ok",
+     "fix": "No lift at this exit.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/downtown-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT17.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "mall",
+     "level": "B2",
+     "into": "Marina Bay Link Mall basement",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NW, at (3685, 8015)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the street portal. Exit B is an underground door from the station hall into the basement of Marina Bay Link Mall.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/downtown-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT17.html",
+      "https://www.srx.com.sg/listings/96426081/for-rent-marina-bay-link-mall-retail-space-for-lease-connected-to-downtown-mrt"
+     ]
+    },
+    "C": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Straits View",
+     "faces": "E",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NW, at (3712, 8034)",
+     "verdict": "wrong-way",
+     "fix": "Open the east end, towards Straits View, instead of north-west. OSM entrance node (3717, 8025).",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/downtown-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT17.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT17_Downtown_MRT_Exit_C_20201201_153932.jpg"
+     ]
+    },
+    "D": {
+     "exists": "open today",
+     "kind": "mall",
+     "level": "B2",
+     "into": "Marina Bay Link Mall basement",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NW, at (3696, 8064)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the street portal. Exit D is an underground door from the station hall into the basement of Marina Bay Link Mall.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/downtown-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT17.html",
+      "https://www.srx.com.sg/listings/96426081/for-rent-marina-bay-link-mall-retail-space-for-lease-connected-to-downtown-mrt"
+     ]
+    },
+    "E": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marina View",
+     "faces": "NW",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces SE, at (3636, 8026)",
+     "verdict": "wrong-way",
+     "fix": "The mouth looks south-east into its own house. Turn it to face out to the north-west. OSM entrance node (3647, 8039).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/downtown-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT17.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "F": {
+     "exists": "open today",
+     "kind": "hall",
+     "level": "B2",
+     "into": "Marina Bay Suites basement",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (3631, 7995)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the street portal. Exit F is an underground door from the station hall into the basement of Marina Bay Suites.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/downtown-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT17.html"
+     ]
+    },
+    "G": {
+     "exists": "open today",
+     "kind": "hall",
+     "level": "B2",
+     "into": "IOI Central Boulevard Towers basement",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NW, at (3614, 8023)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the street portal. Exit G is an underground door from the station hall into the basement of IOI Central Boulevard Towers. Open since 1 July 2025. The source says only \"basement\"; B2 is taken from the exits beside it.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/downtown-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT17.html"
+     ]
+    }
+   }
+  },
+  "telok-ayer": {
+   "station": [
+    {
+     "what": "Exits D and E both rise to the street.",
+     "should": "D rises by The Clan Hotel. E stays underground, into ICON Link.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/telok-ayer-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Cross Street",
+     "faces": "NE",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NE, at (3207, 7758)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/telok-ayer-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT18.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT18_Telok_Ayer_MRT_Exit_A_20210310_153346.jpg",
+      "ref/exits/DT18_Telok_Ayer_MRT_Exit_A_20210310_153246.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Telok Ayer Street",
+     "faces": "NE",
+     "detached": true,
+     "access": [
+      "escalators"
+     ],
+     "model": "street house over escalators and stairs, faces NE, at (3224, 7696)",
+     "verdict": "minor",
+     "fix": "Move the mouth about 14 m north-east. It holds a pair of escalators and nothing else: no lift, no stairs. OSM entrance node (3232, 7685).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/telok-ayer-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT18.html",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT18_Telok_Ayer_MRT_Exit_B_20210310_153339.jpg",
+      "ref/exits/Exit_B_of_Telok_Ayer_MRT_Station_1.jpg",
+      "ref/exits/DT18_Telok_Ayer_MRT_Exit_B_20210310_153219.jpg"
+     ]
+    },
+    "C": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": "corner of Manulife Tower (no way in)",
+     "street": "Cross Street",
+     "faces": "SW",
+     "detached": false,
+     "access": [
+      "stairs"
+     ],
+     "model": "street house over escalators and stairs, faces SW, at (3232, 7724)",
+     "verdict": "wrong-kind",
+     "fix": "Replace the glass oval pavilion and its escalator with a plain staircase set in the corner of the Manulife Tower.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/telok-ayer-station/",
+      "https://www.lta.gov.sg/map/mrt/DTL/DT18.html"
+     ]
+    },
+    "D": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Cross Street",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (3149, 7685)",
+     "verdict": "wrong-place",
+     "fix": "Move the door about 26 m north-east to the lane by The Clan Hotel and Far East Square. Open since 1 March 2025. OSM entrance node (3168, 7667).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/telok-ayer-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson",
+      "https://sethlui.com/icon-link-club-street-telok-ayer-singapore-apr-2025"
+     ]
+    },
+    "E": {
+     "exists": "open today",
+     "kind": "mall",
+     "level": "B1",
+     "into": "ICON Link @ Club Street",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NW, at (3083, 7673)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the street portal. Exit E is an underground door at B1 into ICON Link @ Club Street, open since 1 March 2025.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/telok-ayer-station/",
+      "https://www.timeout.com/singapore/news/theres-a-new-underground-mall-connected-to-telok-ayer-and-chinatown-mrt-with-plenty-of-f-b-outlets-040825",
+      "https://sethlui.com/icon-link-club-street-telok-ayer-singapore-apr-2025"
+     ]
+    }
+   }
+  },
+  "fort-canning": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "River Valley Road",
+     "faces": "NE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (2712, 6601)",
+     "verdict": "wrong-way",
+     "fix": "The mouth looks south-west into its shell. Open the north-east end to the covered walk on River Valley Road. OSM entrance node (2717, 6596).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/fort-canning-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT20_Fort_Canning_MRT_Exit_A_20210228_164603.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "River Valley Road",
+     "faces": "SW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (2738, 6552)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/fort-canning-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "bencoolen": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bencoolen Street",
+     "faces": "NW",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NW, at (3455, 5850)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bencoolen-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/Bencoolen_Station_Exit_A_04-12-2024.jpg",
+      "ref/exits/DT21_Bencoolen_MRT_Exit_A_20201018_090207.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bencoolen Street",
+     "faces": "SW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (3312, 5960)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bencoolen-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "C": {
+     "exists": "open today",
+     "kind": "underpass",
+     "level": "B1",
+     "into": "SMU underground concourse",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (3280, 6015)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the street portal. Exit C is an underground door at B1 into the SMU concourse.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bencoolen-station/",
+      "https://admissions.smu.edu.sg/node/11341"
+     ]
+    }
+   }
+  },
+  "jalan-besar": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Jalan Besar",
+     "faces": "NW",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NE, at (3950, 5220)",
+     "verdict": "minor",
+     "fix": "Turn the mouth to the north-west side, to Jalan Besar. OSM entrance node (3957, 5230).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/jalan-besar-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT22_Jalan_Besar_MRT_Exit_A_20201209_133204.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Weld Road",
+     "faces": null,
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NE, at (3945, 5156)",
+     "verdict": "wrong-way",
+     "fix": "The mouth looks into its own shell. Turn it outward. OSM entrance node (3948, 5140).",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/jalan-besar-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "bendemeer": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Kallang Bahru",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (4816, 4229)",
+     "verdict": "wrong-way",
+     "fix": "The mouth looks south-west into the shell. Turn it to Kallang Bahru on the south-east. OSM entrance node (4802, 4231).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bendemeer-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT23_Bendemeer_MRT_Exit_A_20201209_154720.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Kallang Bahru",
+     "faces": "SW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (4829, 4272)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/bendemeer-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "geylang-bahru": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Kallang Bahru",
+     "faces": null,
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NE, at (5760, 3377)",
+     "verdict": "wrong-place",
+     "fix": "Move the door about 22 m south-west to the entrance node, inside its shell. OSM entrance node (5749, 3396).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/geylang-bahru-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson",
+      "ref/exits/DT24_Geylang_Bahru_MRT_Exit_A_20200911_172739.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Kallang Bahru",
+     "faces": "SE",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces SE, at (5786, 3427)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/geylang-bahru-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT24_Geylang_Bahru_MRT_Exit_B_along_Kallang_Bahru_20200911_172459.jpg",
+      "ref/exits/Geylang_Bahru_MRT_Station_Exit_B.jpg"
+     ]
+    }
+   }
+  },
+  "mattar": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Merpati Road",
+     "faces": null,
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NW, at (7004, 2748)",
+     "verdict": "wrong-place",
+     "fix": "Move the door about 29 m south-east to the entrance by Merpati Road. OSM entrance node (7027, 2764).",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/mattar-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Mattar Road",
+     "faces": "SE",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces SW, at (7117, 2835)",
+     "verdict": "wrong-way",
+     "fix": "Give it openings at the north-west and south-east corners. The south-east one meets the covered walk to Mattar Road. OSM entrance node (7117, 2835).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/mattar-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT25_Mattar_MRT_Exit_B_20211122_132007.jpg"
+     ]
+    }
+   }
+  },
+  "ubi": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Ubi Avenue 2",
+     "faces": "N",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces SE, at (8912, 2449)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth towards Ubi Avenue 2. OSM entrance node (8923, 2443).",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/ubi-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Ubi Avenue 2",
+     "faces": "SW",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces SW, at (8768, 2462)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/ubi-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "kaki-bukit": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Kaki Bukit Avenue 1",
+     "faces": "E",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces E, at (9972, 1856)",
+     "verdict": "wrong-place",
+     "fix": "The door opens onto the carriageway. Move it 4 m or more north onto its shell, clear of Kaki Bukit Avenue 1. OSM entrance node (9975, 1846).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/kaki-bukit-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson",
+      "ref/exits/DT28_Kaki_Bukit_MRT_Exit_A_20201024_125500.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Jalan Damai",
+     "faces": null,
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces S, at (9943, 1899)",
+     "verdict": "wrong-place",
+     "fix": "The door is on the mapped line of Jalan Damai (drawn as grass in the model), clear of its own station house. Move it about 15 m west into its shell. OSM entrance node (9917, 1897).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/kaki-bukit-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    }
+   }
+  },
+  "bedok-north": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bedok North Road",
+     "faces": "E",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NW, at (10934, 1877)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth to the east side, to Bedok North Road. OSM entrance node (10938, 1868).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bedok-north-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT29_Bedok_North_MRT_Exit_A_20210228_161148.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bedok North Road",
+     "faces": "W",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces SE, at (11047, 1983)",
+     "verdict": "wrong-place",
+     "fix": "Two LTA points stand for one house. Keep one door, at the west end of the shell where the steps are. OSM entrance node (11050, 1973).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bedok-north-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "B-2": {
+     "exists": "duplicate of B",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bedok North Road",
+     "faces": "SE",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SE, at (11055, 1960)",
+     "verdict": "not-real",
+     "fix": "Remove: second point for Exit B. The station has three exits, A, B and C.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bedok-north-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "C": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bedok North Road",
+     "faces": "NW",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces NW, at (10907, 1955)",
+     "verdict": "wrong-place",
+     "fix": "The door stands on a footpath. Move it about 20 m north-west to its shell. OSM entrance node (10888, 1937).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bedok-north-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    }
+   }
+  },
+  "bedok-reservoir": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bedok North Avenue 3",
+     "faces": "E",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces E, at (12585, 1742)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bedok-reservoir-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT30_Bedok_Reservoir_MRT_Exit_A_20200911_133852.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bedok North Avenue 3",
+     "faces": "W",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces E, at (12652, 1719)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth west to Bedok North Avenue 3, where the steps are. OSM entrance node (12663, 1730).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bedok-reservoir-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "tampines-west": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Tampines Avenue 4",
+     "faces": "N",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces N, at (13176, 715)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tampines-west-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT31_Tampines_West_MRT_Exit_A_20200719131547.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Tampines Avenue 1",
+     "faces": "E",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces E, at (13260, 785)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tampines-west-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "tampines-east": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Tampines Avenue 7",
+     "faces": "W",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces W, at (14995, -482)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tampines-east-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT33_Tampines_East_MRT_Exit_A_20260301_144230.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Tampines Avenue 2",
+     "faces": "W",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces W, at (15065, -386)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/tampines-east-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "C": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Tampines Avenue 2",
+     "faces": "W",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces S, at (15124, -376)",
+     "verdict": "wrong-way",
+     "fix": "Open the west wall to Tampines Avenue 2 instead of the south end. OSM entrance node (15126, -394).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tampines-east-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT33_Tampines_East_MRT_Exit_C_20201128_180034.jpg",
+      "ref/exits/Tampines_East_MRT_Exit_C.jpg"
+     ]
+    },
+    "D": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Tampines Avenue 9",
+     "faces": "W",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces E, at (15126, -539)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth west to Tampines Avenue 9. OSM entrance node (15128, -533).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tampines-east-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "upper-changi": {
+   "station": [
+    {
+     "what": "No way into SUTD underground.",
+     "should": "A link at B2 joins Exits B, C, D, E and E1 to SUTD Building 2.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/upper-changi-station/",
+      "https://www.sutd.edu.sg/contact-us-6/by-train"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "duplicate of A",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Jalan Pergam",
+     "faces": "W",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces W, at (15710, 1116)",
+     "verdict": "not-real",
+     "fix": "Remove: a second LTA point for Exit A that stands in the building next door.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/upper-changi-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "A-2": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Changi Road East",
+     "faces": "E",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces N, at (15748, 1131)",
+     "verdict": "wrong-way",
+     "fix": "Turn the mouth to the east side, onto the covered walk. OSM entrance node (15734, 1124).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/upper-changi-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Changi Road East",
+     "faces": "S",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces S, at (15767, 1223)",
+     "verdict": "minor",
+     "fix": "Move the door 6 m east into its shell. OSM entrance node (15778, 1218).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/upper-changi-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "C": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Changi Road East",
+     "faces": null,
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces E, at (15783, 1118)",
+     "verdict": "wrong-place",
+     "fix": "The point is on the mapped line of Upper Changi Road East (drawn as grass in the model). Move the door about 26 m north-east into its shell. OSM entrance node (15801, 1100).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/upper-changi-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "D": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Changi Road East",
+     "faces": "S",
+     "detached": true,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "street house over escalators and stairs, faces S, at (15719, 1245)",
+     "verdict": "minor",
+     "fix": "Move the door 3 to 4 m west onto its shell. OSM entrance node (15709, 1245).",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/upper-changi-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/exits/DT34_Upper_Changi_MRT_Exit_D_20210418_153315.jpg"
+     ]
+    },
+    "E": {
+     "exists": "open today",
+     "kind": "underpass",
+     "level": "B2",
+     "into": "SUTD Building 2",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": [
+      "escalators",
+      "stairs",
+      "lift"
+     ],
+     "model": "not built",
+     "verdict": "missing",
+     "fix": "Add an underground link at B2 that brings Exits B, C and D into SUTD Building 2. OSM puts the link end near (15819, 1253).",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/upper-changi-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "https://www.sutd.edu.sg/contact-us-6/by-train"
+     ]
+    },
+    "E1": {
+     "exists": "open today",
+     "kind": "underpass",
+     "level": "B2",
+     "into": "SUTD Building 2",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "not built",
+     "verdict": "missing",
+     "fix": "Second door of the same underground link into SUTD Building 2. Position not found.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/upper-changi-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "xilin": {
+   "station": [
+    {
+     "what": "The station is modelled as open.",
+     "should": "It opens at 12 pm on 26 December 2026.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/xilin-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "1": {
+     "exists": "not open yet: opens 12 pm on 26 December 2026",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Xilin Avenue",
+     "faces": "W",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces W, at (16078, 2573)",
+     "verdict": "ok",
+     "fix": "No photo or mapped shell found to check it against.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/xilin-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "2": {
+     "exists": "not open yet: opens 12 pm on 26 December 2026",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Xilin Avenue",
+     "faces": "N",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces N, at (16097, 2515)",
+     "verdict": "ok",
+     "fix": "No photo or mapped shell found to check it against.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/xilin-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "3": {
+     "exists": "not open yet: opens 12 pm on 26 December 2026",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Xilin Avenue",
+     "faces": "E",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces E, at (16211, 2577)",
+     "verdict": "ok",
+     "fix": "No photo or mapped shell found to check it against.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/xilin-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "sungei-bedok": {
+   "station": [
+    {
+     "what": "The station is modelled as open.",
+     "should": "It opens at 12 pm on 26 December 2026.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/sungei-bedok-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "1": {
+     "exists": "not open yet: opens 12 pm on 26 December 2026",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper East Coast Road",
+     "faces": "SW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (15123, 3593)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/sungei-bedok-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "2": {
+     "exists": "not open yet: opens 12 pm on 26 December 2026",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper East Coast Road",
+     "faces": "SW",
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces SW, at (15098, 3542)",
+     "verdict": "ok",
+     "fix": "No change.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/sungei-bedok-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/sungei-bedok/DT37_TE31_Sungei_Bedok_MRT_Exit_2_under_construction_20260527_160049.jpg"
+     ]
+    },
+    "3": {
+     "exists": "not open yet: opens 12 pm on 26 December 2026",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bedok Junction",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "street house over escalators and stairs, faces NE, at (15392, 3442)",
+     "verdict": "wrong-place",
+     "fix": "The door stands on the road. Move it about 15 m north to its shell. A separate bicycle-park entrance with lifts stands beside it.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/sungei-bedok-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    }
+   }
+  }
+ }
+}

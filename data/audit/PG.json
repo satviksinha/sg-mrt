@@ -1,0 +1,829 @@
+{
+ "line": "PG",
+ "note": "Station entries: platform type and the storeys were checked for every station against landtransportguru.net and all agree; colours and roofs were not checked. access null means no source was found for it; where a source says only barrier-free, escalators and stairs are assumed. Most wrong-way and wrong-place findings rest on the mapped shell, its doors and the paths that meet it in OpenStreetMap against the LTA point the model used, not on photos; landtransportguru.net is cited there for the exit and what it serves. Coordinates are the model's own metres (x east, z south). In \"street\" the name is the nearest mapped road unless a source named one.",
+ "stations": {
+  "cove": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/cove-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Field",
+     "street": "Punggol Field",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SE, no lift, at (9585, -5200)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/cove-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Field",
+     "street": "Punggol Field",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SE, no lift, at (9613, -5219)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/cove-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "meridian": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/meridian-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Field",
+     "street": "Punggol Field",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SE, no lift, at (9923, -4930)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/meridian-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Field",
+     "street": "Punggol Field",
+     "faces": "NW",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SE, no lift, at (9912, -4978)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the NW. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/meridian-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "coral-edge": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/coral-edge-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Field",
+     "street": "Punggol Field",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SE, no lift, at (10333, -4598)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/coral-edge-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Field",
+     "street": "Punggol Field",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SE, no lift, at (10340, -4630)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/coral-edge-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "riviera": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/riviera-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol East",
+     "street": "Punggol East",
+     "faces": "SW",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SE, no lift, at (10740, -4666)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the SW. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/riviera-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol East",
+     "street": "Punggol East",
+     "faces": "SW",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces NW, no lift, at (10692, -4700)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the SW. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/riviera-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "kadaloor": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/kadaloor-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Drive",
+     "street": "Punggol Drive",
+     "faces": "NW",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces NW, no lift, at (10749, -5275)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/kadaloor-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Drive",
+     "street": "Punggol Drive",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces NW, no lift, at (10764, -5231)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the SE. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/kadaloor-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "oasis": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/oasis-station/"
+     ]
+    },
+    {
+     "what": "The bridge ends at the two stairs.",
+     "should": "The bridge also runs into Oasis Terraces at L2.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/oasis-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Drive",
+     "street": "Punggol Drive",
+     "faces": "NW",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces NW, no lift, at (10333, -5574)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/oasis-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Drive",
+     "street": "Punggol Drive",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces NW, no lift, at (10345, -5529)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the SE. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/oasis-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "damai": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/damai-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Drive",
+     "street": "Punggol Drive",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces NW, no lift, at (9904, -5881)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the SE. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/damai-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Drive",
+     "street": "Punggol Drive",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces NW, no lift, at (9882, -5856)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the SE. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/damai-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "sam-kee": {
+   "station": [
+    {
+     "what": "No Exit D at L2.",
+     "should": "A bridge at L2 runs to One Punggol.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/sam-kee-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Sentul Crescent",
+     "faces": "NE",
+     "detached": true,
+     "access": [
+      "ramp"
+     ],
+     "model": "ground-level door, faces NE, at (9486, -6369)",
+     "verdict": "ok",
+     "fix": "The two ground exits stand side by side.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/sam-kee-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Sentul Crescent",
+     "faces": "NE",
+     "detached": true,
+     "access": [
+      "ramp"
+     ],
+     "model": "ground-level door, faces NE, at (9459, -6383)",
+     "verdict": "ok",
+     "fix": "The two ground exits stand side by side.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/sam-kee-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "D": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "One Punggol L2",
+     "street": null,
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs"
+     ],
+     "model": "not built",
+     "verdict": "missing",
+     "fix": "Add a door at L2 with its own gates and a bridge into One Punggol at L2. Open since 4 April 2023. No wheelchair access.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/sam-kee-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "ref/sam-kee/lrt-exit.jpg"
+     ]
+    }
+   }
+  },
+  "teck-lee": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/teck-lee-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Sentul Walk",
+     "street": "Sentul Walk",
+     "faces": "NE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces NE, no lift, at (9680, -6720)",
+     "verdict": "minor",
+     "fix": "Add a lift beside the stair: every street landing of this bridge has one. The stair itself could not be checked on the map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/teck-lee-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Sentul Walk",
+     "street": "Sentul Walk",
+     "faces": "NE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces NE, no lift, at (9650, -6726)",
+     "verdict": "minor",
+     "fix": "Add a lift beside the stair: every street landing of this bridge has one. The stair itself could not be checked on the map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/teck-lee-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "punggol-point": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/punggol-point-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Way",
+     "street": "Punggol Way",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces NW, no lift, at (9684, -7167)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the SE. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/punggol-point-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Way",
+     "street": "Punggol Way",
+     "faces": "SE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces NW, no lift, at (9668, -7141)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the SE. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/punggol-point-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "samudera": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/samudera-station/"
+     ]
+    },
+    {
+     "what": "The bridge ends at the two stairs.",
+     "should": "The bridge at Exit A also runs into Northshore Plaza I at L2.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/samudera-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Way",
+     "street": "Punggol Way",
+     "faces": "SW",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SW, no lift, at (9138, -7051)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/samudera-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Way",
+     "street": "Punggol Way",
+     "faces": "NE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SW, no lift, at (9188, -7055)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the NE. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/samudera-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "nibong": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/nibong-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Way",
+     "street": "Punggol Way",
+     "faces": "SW",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SW, no lift, at (8934, -6598)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/nibong-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Way",
+     "street": "Punggol Way",
+     "faces": "NE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SW, no lift, at (8984, -6614)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the NE. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/nibong-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "sumang": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/sumang-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Way",
+     "street": "Punggol Way",
+     "faces": "SW",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SW, no lift, at (8740, -6222)",
+     "verdict": "minor",
+     "fix": "The stair is right. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/sumang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Way",
+     "street": "Punggol Way",
+     "faces": "NE",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces SW, no lift, at (8787, -6235)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the NE. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/sumang-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  },
+  "soo-teck": {
+   "station": [
+    {
+     "what": "The bridge has a stair on each side and no lift to the street.",
+     "should": "A lift and a stair on each side of the road.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/soo-teck-station/"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Way",
+     "street": "Punggol Way",
+     "faces": "S",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces S, no lift, at (8595, -5851)",
+     "verdict": "wrong-place",
+     "fix": "Move the foot of the stair about 18 m along the road; it runs the right way. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/soo-teck-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf",
+      "LTA exit points data/raw/gov/exits.geojson"
+     ]
+    },
+    "B": {
+     "exists": "open today",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "bridge over Punggol Way",
+     "street": "Punggol Way",
+     "faces": "N",
+     "detached": false,
+     "access": [
+      "stairs",
+      "lift"
+     ],
+     "model": "stair down from the bridge, faces S, no lift, at (8636, -5874)",
+     "verdict": "wrong-way",
+     "fix": "The stair comes down the wrong way. It should run down to the N. Add a lift beside the stair: every street landing of this bridge has one.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/soo-teck-station/",
+      "OpenStreetMap extract data/raw/osm/msb.osm.pbf"
+     ]
+    }
+   }
+  }
+ }
+}

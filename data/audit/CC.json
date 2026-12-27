@@ -1,0 +1,1551 @@
+{
+ "line": "CC",
+ "stations": {
+  "bras-basah": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Queen Street",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 53 m, then 9 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bras-basah-station/",
+      "ref/audit/bras-basah--exit-A--1.jpg",
+      "https://www.openstreetmap.org/node/1275653321"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "underpass",
+     "level": "B1",
+     "into": "Li Ka Shing Library (SMU basement concourse)",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 80 m, then 11 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the climb and the glass box: it opens into the SMU basement concourse at the library. The only lifts to the street are inside SMU.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bras-basah-station/",
+      "https://www.lta.gov.sg/map/mrt/CCL/CC2.html",
+      "https://www.openstreetmap.org/node/7698683439"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "underpass",
+     "level": "B1",
+     "into": "Li Ka Shing Library (SMU basement concourse)",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 34 m, then 10 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the climb and the glass box: it opens into the SMU basement concourse beside the library.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bras-basah-station/",
+      "https://www.lta.gov.sg/map/mrt/CCL/CC2.html",
+      "https://www.openstreetmap.org/node/1839640575"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Waterloo Street",
+     "faces": null,
+     "detached": true,
+     "access": "stairs",
+     "model": "passage of 24 m, then 10 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bras-basah-station/",
+      "https://www.openstreetmap.org/node/1840076832"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bras Basah Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 17 m, then 9 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bras-basah-station/",
+      "https://www.openstreetmap.org/node/1839640576"
+     ]
+    }
+   }
+  },
+  "esplanade": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Suntec City",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 41 m, then 7 m up to an entrance on the pavement, style \"small-portal\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [4063, 6521] in page metres, 27 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/esplanade-station/",
+      "ref/audit/esplanade--exit-A--1.jpg",
+      "https://www.openstreetmap.org/node/1839614171"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B1",
+     "into": "Marina Square",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 50 m, then 7 m up to an entrance on the pavement, style \"small-portal\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the climb: a level walkway of shops (Esplanade Xchange) leads underground into the basement of Marina Square.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/esplanade-station/",
+      "https://www.lta.gov.sg/map/mrt/CCL/CC3.html",
+      "https://www.openstreetmap.org/node/4560997740"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Nicoll Highway",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 76 m, then 7 m up to an entrance on the pavement, style \"small-portal\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/esplanade-station/",
+      "ref/audit/esplanade--exit-C--1.jpg",
+      "https://www.openstreetmap.org/node/1839614170"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B1",
+     "into": "CityLink Mall",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 23 m, then 7 m up to an entrance on the pavement, style \"small-portal\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the climb: it opens level into the CityLink Mall and One Raffles Link basement.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/esplanade-station/",
+      "https://www.lta.gov.sg/map/mrt/CCL/CC3.html",
+      "https://www.openstreetmap.org/node/4560997720"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "War Memorial Park",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 23 m, then 7 m up to an entrance on the pavement, style \"small-portal\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/esplanade-station/",
+      "https://www.openstreetmap.org/node/2613857172"
+     ]
+    },
+    "F": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "South Beach, ground floor and basement",
+     "street": "South Beach",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 69 m, then 15 m up to an entrance on the pavement, style \"small-portal\"",
+     "verdict": "wrong-kind",
+     "fix": "A wide opening under the South Beach canopy: dark metal frame, steps from the street, and a level floor inside where the mall joins. Not a small glass portal.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/esplanade-station/",
+      "https://www.lta.gov.sg/map/mrt/CCL/CC3.html",
+      "ref/exits/CC3_Esplanade_MRT_Exit_F_20210503_151426.jpg",
+      "ref/audit/esplanade--exit-F--1.jpg",
+      "https://www.openstreetmap.org/node/1839614172"
+     ]
+    },
+    "G": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B1",
+     "into": "Raffles City Shopping Centre",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 4 m, then 15 m up to an entrance on the pavement, style \"small-portal\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the climb: the passage ends at the doors of the Raffles City basement.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/esplanade-station/",
+      "https://www.lta.gov.sg/map/mrt/CCL/CC3.html",
+      "https://www.openstreetmap.org/node/9726063870"
+     ]
+    }
+   }
+  },
+  "promenade": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Raffles Boulevard",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 103 m, then 7 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/promenade-station/",
+      "ref/audit/promenade--exit-A--1.jpg",
+      "https://www.openstreetmap.org/node/1360673324"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Centennial Tower",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 122 m, then 8 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-kind",
+     "fix": "Use the same green-glass box with a thin flat white roof as A and C, with a covered walk in front. No lift.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/promenade-station/",
+      "https://www.lta.gov.sg/map/mrt/CCL/CC4-DT15.html",
+      "ref/audit/promenade--exit-B--1.jpg",
+      "https://en.wikipedia.org/wiki/Promenade_MRT_station",
+      "https://www.openstreetmap.org/node/1839614179"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Temasek Avenue",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 47 m, then 9 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/promenade-station/",
+      "ref/audit/promenade--exit-C--1.jpg",
+      "https://www.openstreetmap.org/node/1839614180"
+     ]
+    }
+   }
+  },
+  "nicoll-highway": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Nicoll Highway",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 17 m, then 7 m up to an entrance on the pavement, style \"leaning\"",
+     "verdict": "minor",
+     "fix": "Join it to the covered bridge over Nicoll Highway towards The Concourse, by stairs and lift. Place: the mapped door is at about [4883, 5756] in page metres, 24 m from the point used now; move it there after a look at a street map.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/nicoll-highway-station/",
+      "ref/audit/nicoll-highway--exit-A--1.jpg",
+      "https://en.wikipedia.org/wiki/Nicoll_Highway_MRT_station",
+      "https://www.openstreetmap.org/node/2015359264"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Republic Avenue",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 60 m, then 7 m up to an entrance on the pavement, style \"leaning\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/nicoll-highway-station/",
+      "https://commons.wikimedia.org/wiki/File:CC5_Nicoll_Highway_MRT_Exit_B_20200907_180202.jpg",
+      "https://www.openstreetmap.org/node/2015359263"
+     ]
+    }
+   }
+  },
+  "stadium": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Stadium Walk / Stadium Cres",
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "walk of 67 m on the ground from the hall to a plain opening on the pavement",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/stadium-station/",
+      "https://commons.wikimedia.org/wiki/File:CC6_Stadium_MRT_Exit_A_20201007_143329.jpg",
+      "https://www.openstreetmap.org/node/2389108281"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Stadium Boulevard",
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "walk of 59 m on the ground from the hall to a plain opening on the pavement",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/stadium-station/",
+      "https://commons.wikimedia.org/wiki/File:CC6_Stadium_MRT_Exit_B_20201007_142927.jpg",
+      "https://www.openstreetmap.org/node/1833789546"
+     ]
+    }
+   }
+  },
+  "mountbatten": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Jalan Lima",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 25 m, then 7 m up to an entrance on the pavement, style \"leaning\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/mountbatten-station/",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Mountbatten_MRT_Station_Exit_A_2026-04-03.jpg",
+      "https://www.openstreetmap.org/node/3955087461"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Dakota Crescent",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 60 m, then 7 m up to an entrance on the pavement, style \"leaning\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/mountbatten-station/",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Mountbatten_MRT_Station_Exit_B_2026-04-03.jpg",
+      "https://www.openstreetmap.org/node/2881831216"
+     ]
+    }
+   }
+  },
+  "dakota": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Jalan Dua",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 63 m, then 7 m up to an entrance on the pavement, style \"leaning\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/dakota-station/",
+      "https://commons.wikimedia.org/wiki/File:CC8_Dakota_MRT_Exit_A_20210219_114435.jpg",
+      "https://www.openstreetmap.org/node/3946091594"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Dakota Crescent",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 17 m, then 8 m up to an entrance on the pavement, style \"leaning\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [7607, 4874] in page metres, 21 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/dakota-station/",
+      "https://commons.wikimedia.org/wiki/File:CC8_Dakota_MRT_Exit_B_20210102_185624.jpg",
+      "https://www.openstreetmap.org/node/3946093102"
+     ]
+    }
+   }
+  },
+  "macpherson": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Paya Lebar Road / Circuit Link",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 59 m, then 7 m up to an entrance on the pavement, style \"skylight\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/macpherson-station/",
+      "https://www.openstreetmap.org/node/3109302815"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Paya Lebar Road / Arumugam Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 29 m, then 8 m up to an entrance on the pavement, style \"skylight\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [7929, 2895] in page metres, 43 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/macpherson-station/",
+      "https://www.openstreetmap.org/node/3109302803"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Paya Lebar Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 30 m, then 8 m up to an entrance on the pavement, style \"skylight\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/macpherson-station/",
+      "https://www.openstreetmap.org/node/3109302808"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Circuit Road / Pipit Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 163 m, then 9 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [7648, 3003] in page metres, 24 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/macpherson-station/",
+      "https://www.openstreetmap.org/node/6780429432"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Circuit Link / Circuit Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 61 m, then 8 m up to an entrance on the pavement, style \"flat-white\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [7639, 2845] in page metres, 27 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/macpherson-station/",
+      "https://www.openstreetmap.org/node/4971651952"
+     ]
+    }
+   }
+  },
+  "tai-seng": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Upper Paya Lebar Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 54 m, then 7 m up to an entrance on the pavement, style \"leaning\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tai-seng-station/",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Tai_Seng_MRT_Station_Exit_A_2026-01-05.jpg",
+      "https://www.openstreetmap.org/node/5629990743"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Harper Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 60 m, then 8 m up to an entrance on the pavement, style \"leaning\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [7605, 1912] in page metres, 23 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tai-seng-station/",
+      "https://www.openstreetmap.org/node/5629990744"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B1",
+     "into": "18 Tai Seng",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level, then escalator and lift in the mall",
+     "model": "passage of 4 m, then 7 m up to an entrance on the pavement, style \"leaning\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the leaning entrance and the climb. The concourse opens level into basement 1 of 18 Tai Seng, about [7650, 1773] in page metres, 45 m from the point used now.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tai-seng-station/",
+      "https://www.lta.gov.sg/map/mrt/CCL/CC11.html",
+      "https://commons.wikimedia.org/wiki/File:CC11_Tai_Seng_MRT_Exit_C_(opened)_20210203_143331.jpg",
+      "https://en.wikipedia.org/wiki/Tai_Seng_MRT_station",
+      "https://www.openstreetmap.org/node/6440074772"
+     ]
+    }
+   }
+  },
+  "bartley": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Mount Vernon Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 52 m, then 6 m up to an entrance on the pavement, style \"tree\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bartley-station/",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Bartley_MRT_Station_Exit_A_2026-01-05.jpg",
+      "https://www.openstreetmap.org/node/6035848056"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "How Sun Estate",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 68 m, then 8 m up to an entrance on the pavement, style \"tree\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bartley-station/",
+      "https://commons.wikimedia.org/wiki/File:CC12_Bartley_MRT_Exit_B.jpg",
+      "https://www.openstreetmap.org/node/6035848055"
+     ]
+    }
+   }
+  },
+  "lorong-chuan": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Serangoon Avenue 3",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 37 m, then 7 m up to an entrance on the pavement, style \"plate\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/lorong-chuan-station/",
+      "https://commons.wikimedia.org/wiki/File:CC14_Lorong_Chuan_MRT_Exit_A_20210309_181704.jpg",
+      "https://www.openstreetmap.org/node/2582405515"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Lorong Chuan",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 101 m, then 10 m up to an entrance on the pavement, style \"plate\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/lorong-chuan-station/",
+      "https://commons.wikimedia.org/wiki/File:CC14_Lorong_Chuan_MRT_Exit_B_20260210_183752.jpg",
+      "https://www.openstreetmap.org/node/6898467247"
+     ]
+    }
+   }
+  },
+  "marymount": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marymount Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 13 m, then 7 m up to an entrance on the pavement, style \"plate\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/marymount-station/",
+      "https://commons.wikimedia.org/wiki/File:CC16_Marymount_MRT_Exit_A_20201119_184405.jpg",
+      "https://www.openstreetmap.org/node/2402426996"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bishan Street 21",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 92 m, then 7 m up to an entrance on the pavement, style \"plate\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/marymount-station/",
+      "https://commons.wikimedia.org/wiki/File:CC16_Marymount_MRT_Exit_B_20201119_184911.jpg",
+      "https://www.openstreetmap.org/node/2402426995"
+     ]
+    }
+   }
+  },
+  "caldecott": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Toa Payoh Link",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 14 m, then 7 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/caldecott-station/",
+      "ref/audit/caldecott--exit-1--1.jpg",
+      "https://www.openstreetmap.org/node/8465353893"
+     ]
+    },
+    "2": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "SAVH / Toa Payoh Rise",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 23 m, then 10 m up to an entrance on the pavement, style \"white-box\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/caldecott-station/",
+      "ref/audit/caldecott--exit-2--1.jpg",
+      "https://www.openstreetmap.org/node/8465353892"
+     ]
+    },
+    "3": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Toa Payoh Rise",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 6 m, then 10 m up to an entrance on the pavement, style \"white-box\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/caldecott-station/",
+      "ref/audit/caldecott--exit-3--1.jpg",
+      "https://www.openstreetmap.org/node/2402426979"
+     ]
+    },
+    "4": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Toa Payoh Link",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 45 m, then 11 m up to an entrance on the pavement, style \"white-box\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/caldecott-station/",
+      "https://www.openstreetmap.org/node/9042626796"
+     ]
+    }
+   }
+  },
+  "botanic-gardens": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Cluny Park Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 8 m, then 8 m up to an entrance on the pavement, style \"skylight\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/botanic-gardens-station/",
+      "https://commons.wikimedia.org/wiki/File:CC19_DT9_Botanic_Gardens_MRT_Exit_A_20240201_084314.jpg",
+      "https://www.openstreetmap.org/node/5255366099"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bukit Timah Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 20 m, then 7 m up to an entrance on the pavement, style \"white-frame\"",
+     "verdict": "minor",
+     "fix": "The building has two doors, about 33 m apart, and a covered bridge over Bukit Timah Road and Dunearn Road starts beside it.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/botanic-gardens-station/",
+      "https://commons.wikimedia.org/wiki/File:CC19_DT9_Botanic_Gardens_MRT_Exit_B_20201011_163619.jpg"
+     ]
+    }
+   }
+  },
+  "farrer-road": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Farrer Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 23 m, then 10 m up to an entrance on the pavement, style \"skylight\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/farrer-road-station/",
+      "https://commons.wikimedia.org/wiki/File:CC20_Farrer_Road_MRT_Exit_A_(new_signage)_20210426_153253.jpg",
+      "https://www.openstreetmap.org/node/6959442694"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Farrer Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 5 m, then 8 m up to an entrance on the pavement, style \"skylight\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/farrer-road-station/",
+      "https://commons.wikimedia.org/wiki/File:CC20_Farrer_Road_MRT_Exit_B_(new_signage)_20210426_180232.jpg",
+      "https://www.openstreetmap.org/node/6959442693"
+     ]
+    }
+   }
+  },
+  "holland-village": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Holland Avenue",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 94 m, then 8 m up to an entrance on the pavement, style \"small-portal\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/holland-village-station/",
+      "https://commons.wikimedia.org/wiki/File:CC21_Holland_Village_MRT_Exit_A_20201126_130455.jpg",
+      "https://www.openstreetmap.org/node/2402426990"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Holland Avenue",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 56 m, then 8 m up to an entrance on the pavement, style \"small-portal\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/holland-village-station/",
+      "https://commons.wikimedia.org/wiki/File:CC21_Holland_Village_MRT_Exit_B_20201126_130613.jpg",
+      "https://www.openstreetmap.org/node/2402426989"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Lorong Liput",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 62 m, then 7 m up to an entrance on the pavement, style \"small-portal\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/holland-village-station/",
+      "https://commons.wikimedia.org/wiki/File:CC21_Holland_Village_MRT_Exit_C_20201126_131403.jpg",
+      "https://www.openstreetmap.org/node/2402426988"
+     ]
+    }
+   }
+  },
+  "one-north": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Ayer Rajah Avenue",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 108 m, then 7 m up to an entrance on the pavement, style \"oval\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/one-north-station/",
+      "https://commons.wikimedia.org/wiki/File:CC23_one-north_MRT_Exit_A_20201213_152442.jpg",
+      "https://www.openstreetmap.org/node/1840733429"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Portsdown Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 37 m, then 16 m up to an entrance on the pavement, style \"oval\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/one-north-station/",
+      "https://commons.wikimedia.org/wiki/File:CC23_one-north_MRT_Exit_B_20201213_153423.jpg",
+      "https://www.openstreetmap.org/node/1840733430"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B2",
+     "into": "Fusionopolis 1 (Fusionopolis One)",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 46 m, then 12 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the climb and the portal: it opens level into basement 2 of Fusionopolis One, close to the middle of the station.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/one-north-station/",
+      "https://www.lta.gov.sg/map/mrt/CCL/CC23.html",
+      "https://www.openstreetmap.org/node/6400092724"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Galaxis, ground floor",
+     "street": "Galaxis",
+     "faces": null,
+     "detached": false,
+     "access": "escalators",
+     "model": "passage of 38 m, then 14 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "minor",
+     "fix": "Escalators only, coming up at street level in the foot of Galaxis.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/one-north-station/",
+      "https://www.openstreetmap.org/node/6184889894"
+     ]
+    }
+   }
+  },
+  "kent-ridge": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Lower Kent Ridge Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 36 m, then 8 m up to an entrance on the pavement, style \"skylight\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/kent-ridge-station/",
+      "https://commons.wikimedia.org/wiki/File:CC23_Kent_Ridge_MRT_Exit_A_20210426_155844.jpg",
+      "https://www.openstreetmap.org/node/1840733420"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "South Buona Vista Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 80 m, then 21 m up to an entrance on the pavement, style \"skylight\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/kent-ridge-station/",
+      "https://www.openstreetmap.org/node/1840733419"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "underpass",
+     "level": "B1",
+     "into": "NUH Medical Centre",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level, lift inside",
+     "model": "passage of 11 m, then 9 m up to an entrance on the pavement, style \"skylight\"",
+     "verdict": "wrong-kind",
+     "fix": "Remove the free-standing pavilion. C opens into the Medical Centre of the National University Hospital. One source says ground floor, the map says the shops on basement 1; the slope of the site could explain both.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/kent-ridge-station/",
+      "https://www.openstreetmap.org/node/4375159013"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "underpass",
+     "level": "B1",
+     "into": "NUH Medical Centre",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level, lift inside",
+     "model": "passage of 6 m, then 12 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-kind",
+     "fix": "Remove the outdoor portal. D opens into the same Medical Centre as C, at its south end. The station facts name Geneo as its destination; that is Exit E.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/kent-ridge-station/",
+      "https://www.lta.gov.sg/map/mrt/CCL/CC24.html",
+      "https://www.openstreetmap.org/node/4375723215"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B2",
+     "into": "Geneo",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "not in the model",
+     "verdict": "missing",
+     "fix": "Add it: a level door into basement 2 of Geneo in Science Park 1, open since 2025 from about 05:30 to 00:15, no lift. The place on the plan was not found; Science Park 1 lies on the side of Exit B, so it is probably there.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/kent-ridge-station/",
+      "https://thesmartlocal.com/read/geneo-mall-singapore-science-park/"
+     ]
+    }
+   }
+  },
+  "haw-par-villa": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Pasir Panjang Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 33 m, then 9 m up to an entrance on the pavement, style \"skylight\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/haw-par-villa-station/",
+      "https://commons.wikimedia.org/wiki/File:CC25_Haw_Par_Villa_MRT_Exit_A_20221012_162912.jpg",
+      "https://www.openstreetmap.org/node/2402426987"
+     ]
+    }
+   }
+  },
+  "pasir-panjang": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Pasir Panjang Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 20 m, then 8 m up to an entrance on the pavement, style \"skylight\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/pasir-panjang-station/",
+      "https://commons.wikimedia.org/wiki/File:CC26_Pasir_Panjang_MRT_Exit_A_20211207_125458.jpg",
+      "https://www.openstreetmap.org/node/2402427001"
+     ]
+    }
+   }
+  },
+  "labrador-park": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Labrador Villa Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 13 m, then 7 m up to an entrance on the pavement, style \"skylight\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [-1919, 8842] in page metres, 22 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/labrador-park-station/",
+      "https://commons.wikimedia.org/wiki/File:CC27_Labrador_Park_MRT_Exit_A_20260411_124043.jpg",
+      "https://www.openstreetmap.org/node/1840733424"
+     ]
+    }
+   }
+  },
+  "telok-blangah": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Telok Blangah Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 7 m, then 7 m up to an entrance on the pavement, style \"skylight\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/telok-blangah-station/",
+      "https://www.openstreetmap.org/node/1840733450"
+     ]
+    }
+   }
+  },
+  "keppel": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Keppel Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 57 m, then 8 m up to an entrance on the pavement, style \"kite\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/keppel-station/",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Keppel_MRT_Station_Exit_1_2026-07-04.jpg",
+      "https://www.openstreetmap.org/node/13987546462"
+     ]
+    },
+    "2": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Keppel Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 51 m, then 8 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [1111, 9007] in page metres, 21 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/keppel-station/",
+      "https://commons.wikimedia.org/wiki/File:CC30_Keppel_MRT_Exit_2_20260716_155805.jpg",
+      "https://www.openstreetmap.org/node/13987546461"
+     ]
+    },
+    "3": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Keppel Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 47 m, then 8 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [1280, 8968] in page metres, 22 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/keppel-station/",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Keppel_MRT_Station_Exit_3_2026-07-04_-_1.jpg",
+      "https://www.openstreetmap.org/node/13987546463"
+     ]
+    }
+   }
+  },
+  "cantonment": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Keppel Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, lift",
+     "model": "passage of 156 m, then 7 m up to an entrance on the pavement, style \"dome\"",
+     "verdict": "minor",
+     "fix": "Stairs and a lift only, no escalators.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/cantonment-station/",
+      "https://commons.wikimedia.org/wiki/File:CC31_Cantonment_MRT_Exit_1_20260716_161736.jpg",
+      "https://www.openstreetmap.org/node/13987546457"
+     ]
+    },
+    "2": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Spottiswoode Park Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 121 m, then 11 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [1801, 8627] in page metres, 38 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/cantonment-station/",
+      "https://commons.wikimedia.org/wiki/File:CC31_Cantonment_MRT_Exit_2_20260831_133706.jpg",
+      "https://www.openstreetmap.org/node/13987546459"
+     ]
+    },
+    "3": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Spottiswoode Park Road & Everton Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 144 m, then 13 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "minor",
+     "fix": "The glass front is curved in plan with a round grey-green roof band, not a square box.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/cantonment-station/",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Cantonment_MRT_Station_Exit_3_2026-07-04_-_1.jpg"
+     ]
+    },
+    "4": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Keppel Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 128 m, then 9 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "minor",
+     "fix": "Place: the mapped door is at about [1964, 8780] in page metres, 30 m from the point used now; move it there after a look at a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/cantonment-station/",
+      "https://commons.wikimedia.org/wiki/File:CC31_Cantonment_MRT_Exit_4_20260716_160214.jpg",
+      "https://www.openstreetmap.org/node/13987546460"
+     ]
+    }
+   }
+  },
+  "prince-edward-road": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Keppel Road",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 220 m, then 9 m up to an entrance on the pavement, style \"raking-glass\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/prince-edward-road-station/",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Prince_Edward_Road_MRT_Station_Exit_1_2026-07-04_-_1.jpg",
+      "https://www.openstreetmap.org/node/13987546455"
+     ]
+    },
+    "2": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Shenton Way",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 8 m, then 10 m up to an entrance on the pavement, style \"raking-glass\"",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/prince-edward-road-station/",
+      "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Prince_Edward_Road_MRT_Station_Exit_2_2026-07-04_-_1.jpg",
+      "https://www.openstreetmap.org/node/13987546456"
+     ]
+    }
+   }
+  },
+  "bayfront": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Bayfront Avenue",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "passage of 29 m, then 6 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "minor",
+     "fix": "No lift. Place: the mapped door is at about [4363, 7820] in page metres, 55 m from the point used now; move it there after a look at a street map.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bayfront-station/",
+      "https://commons.wikimedia.org/wiki/File:CE1_DT16_Bayfront_MRT_Exit_A_20201201_152631.jpg",
+      "https://www.openstreetmap.org/node/5629984689"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Marina Bay Sands Hotel",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 24 m, then 11 m up to an entrance on the pavement, style \"glass-box\"",
+     "verdict": "minor",
+     "fix": "From the concourse beside this exit a second way leads to the underpass to Gardens by the Bay; the model has only the climb.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bayfront-station/",
+      "https://commons.wikimedia.org/wiki/File:CE1_DT16_Bayfront_MRT_Exit_B_20201201_152238.jpg",
+      "https://www.openstreetmap.org/node/3283101178"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B2",
+     "into": "The Shoppes at Marina Bay Sands",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 19 m, then 11 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the climb and the portal: the concourse opens level into basement 2M of Marina Bay Sands.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bayfront-station/",
+      "https://www.lta.gov.sg/map/mrt/CCL/CC34-DT16.html",
+      "https://commons.wikimedia.org/wiki/File:CE1_DT16_Bayfront_MRT_Exit_C_20230108_171258.jpg",
+      "https://www.openstreetmap.org/node/3283101179"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B2",
+     "into": "The Shoppes at Marina Bay Sands",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 48 m, then 10 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the climb and the portal: level door into basement 2M of Marina Bay Sands.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bayfront-station/",
+      "https://www.lta.gov.sg/map/mrt/CCL/CC34-DT16.html",
+      "https://www.openstreetmap.org/node/1840724037"
+     ]
+    },
+    "E": {
+     "exists": "closed for now, since 24 October 2026",
+     "kind": "mall",
+     "level": "B2",
+     "into": "The Shoppes at Marina Bay Sands",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 78 m, then 6 m up to an entrance on the pavement, style \"portal\"",
+     "verdict": "wrong-level",
+     "fix": "Remove the climb and the portal. The door into basement 2M has been shut since 24 October 2026 for the building works next door: draw it with a closed shutter and a notice.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bayfront-station/",
+      "https://www.lta.gov.sg/map/mrt/CCL/CC34-DT16.html",
+      "https://www.openstreetmap.org/node/3283101180"
+     ]
+    }
+   }
+  }
+ }
+}

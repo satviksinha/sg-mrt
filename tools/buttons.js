@@ -1,0 +1,3 @@
+// Presses the real buttons on the station card, which the journey test does not:
+// node tools/shot.mjs index.html out.jpg --eval "$(cat tools/buttons.js)"
+(async()=>{const a=window.app,W=ms=>new Promise(r=>setTimeout(r,ms));for(const [s,sel] of [['holland-village','[data-go=in]'],['holland-village','[data-go=platform]'],['toa-payoh','[data-go=in]'],['orchard','[data-x="4"]'],['cheng-lim','[data-go=in]']]){a.visit(s,true);await W(700);const b=document.querySelector('#station '+sel);if(!b){console.log('V',s,sel,'no button');continue}b.click();for(let i=0;i<80&&a.mode!='walk';i++)await W(150);console.log('V',s,sel,a.mode,a.walker?.zone);a.leave();await W(300)}})()

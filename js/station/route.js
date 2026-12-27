@@ -1,0 +1,21 @@
+// Finds the way for passages: right-angled walks on a one-metre grid laid square to a platform, round everything in the way.
+import { back, fwd, inside, box } from './geo.js'; import { within } from './shape.js';
+export class Grid {
+  constructor(f, b, cell = 1) { this.f = f; this.c = cell; this.x0 = Math.floor(b[0]); this.y0 = Math.floor(b[1]); this.nx = Math.ceil((b[2]-b[0])/cell)+2; this.ny = Math.ceil((b[3]-b[1])/cell)+2; this.b = new Uint8Array(this.nx*this.ny); }
+  ix(x, y) { const i = Math.round((x-this.x0)/this.c), j = Math.round((y-this.y0)/this.c); return i < 0 || j < 0 || i >= this.nx || j >= this.ny ? -1 : j*this.nx+i; }
+  xy(q) { return [this.x0+(q%this.nx)*this.c, this.y0+Math.floor(q/this.nx)*this.c]; }
+  block(ring, m = 0, v = 1) { // ring in station coordinates
+    const r = ring.map(p => back(this.f, p)), b = box([r]), c = this.c, i0 = Math.max(0, Math.ceil((b[0]-m-this.x0)/c)), i1 = Math.min(this.nx-1, Math.floor((b[2]+m-this.x0)/c)), j0 = Math.max(0, Math.ceil((b[1]-m-this.y0)/c)), j1 = Math.min(this.ny-1, Math.floor((b[3]+m-this.y0)/c)); for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) if (inside(r, this.x0+i*c, this.y0+j*c, m-1e-6)) this.b[j*this.nx+i] = v; }
+  // steps outside this shape (station coordinates) cost more: a passage keeps to the mapped outline of the station where it can
+  prefer(shape, w, dear = 3) { if (!shape) return; const c = this.c, key = `${this.f.s} ${this.f.t} ${this.f.yaw} ${c}`, M = (shape.memo ||= new Map()).get(key) || new Map(); shape.memo.set(key, M); this.w = new Float32Array(this.nx*this.ny); // worked out only for the cells that a search reaches
+    this.dear = q => { const x = this.x0+q%this.nx*c, y = this.y0+Math.floor(q/this.nx)*c, k = (x+4096)*8192+y+4096; let d = M.get(k); if (d === undefined) M.set(k, d = within(shape, fwd(this.f, [x, y]))); return this.w[q] = d > -.5 ? d >= w/2-1.2 ? 1 : 1.35 : dear; }; }
+  // from: [{ x, y, d, cost, ...}] in grid-frame metres, d = heading 0..3 (+x +y -x -y). to: { x, y, d } d optional. Returns { path (grid frame), from, cost } or null
+  find(from, to, turn = 5) {
+    const N = this.nx*this.ny, G = new Float32Array(N*4).fill(1e9), P = new Int32Array(N*4).fill(-1), S = new Int32Array(N*4).fill(-1), H = [], K = [], c = this.c, DX = [1, 0, -1, 0], DY = [0, 1, 0, -1], push = (f, k) => { let i = H.length; H.push(f); K.push(k); while (i) { const p = i-1 >> 1; if (H[p] <= f) break; H[i] = H[p]; K[i] = K[p]; i = p; } H[i] = f; K[i] = k; }, pop = () => { const k = K[0], f = H.pop(), q = K.pop(), n = H.length; if (n) { let i = 0; for (;;) { let j = 2*i+1; if (j >= n) break; if (j+1 < n && H[j+1] < H[j]) j++; if (H[j] >= f) break; H[i] = H[j]; K[i] = K[j]; i = j; } H[i] = f; K[i] = q; } return k; };
+    const goal = this.ix(to.x, to.y); if (goal < 0 || this.b[goal]) return null; const gx = goal%this.nx, gy = Math.floor(goal/this.nx), h = q => (Math.abs(q%this.nx-gx)+Math.abs(Math.floor(q/this.nx)-gy))*c; from.forEach((s, i) => { const q = this.ix(s.x, s.y); if (q < 0 || this.b[q]) return; const k = q*4+s.d, g = s.cost || 0; if (g < G[k]) { G[k] = g; S[k] = i; P[k] = -1; push(g+h(q), k); } });
+    while (H.length) { const k = pop(), q = k >> 2, d = k&3, g = G[k]; if (g > 9e8) continue; if (q == goal && (to.d == null || to.d == d)) { const path = []; let u = k; for (;;) { path.push(this.xy(u >> 2)); if (P[u] < 0) break; u = P[u]; } path.reverse(); const s = from[S[u]]; return { path: bends(path), from: s, cost: g }; }
+      const x = q%this.nx, y = Math.floor(q/this.nx); if (G[k] === -1) continue; for (let e = 0; e < 4; e++) { if (e == (d+2)%4) continue; let nq = q, w = 0; if (e == d) { const a = x+DX[e], b = y+DY[e]; if (a < 0 || b < 0 || a >= this.nx || b >= this.ny) continue; nq = b*this.nx+a; if (this.b[nq]) continue; w = this.w ? c*(this.w[nq] || this.dear(nq)) : c; } else w = turn; const m = nq*4+e, ng = g+w; if (ng < G[m]-1e-6) { G[m] = ng; P[m] = k; push(ng+h(nq), m); } } }
+    return null; }
+}
+export const bends = P => P.filter((q, i) => !i || Math.hypot(q[0]-P[i-1][0], q[1]-P[i-1][1]) > 1e-6).filter((q, i, p) => { if (!i || i == p.length-1) return true; const a = p[i-1], b = p[i+1]; return Math.abs((q[0]-a[0])*(b[1]-q[1])-(q[1]-a[1])*(b[0]-q[0])) > 1e-6; });
+export const out = (g, p) => p.map(q => fwd(g.f, q));

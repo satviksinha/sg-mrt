@@ -1,0 +1,5 @@
+// What the island tells the tracks and the tracks tell the island.
+export const shared = { onRoad: null, trackHoles: [], plan: null, piers: null, onTracks: null };
+// is there a road at a spot: how far inside it, or 0. S: x, z, x, z, half width for every piece of road
+export function roadTest(S) { const C = 40, G = new Map(), hyp = Math.hypot; for (let q = 0; q < S.length; q += 5) { const w = S[q+4], n = Math.max(1, Math.ceil(hyp(S[q+2]-S[q], S[q+3]-S[q+1])/C)); let last = ''; for (let k = 0; k <= n; k++) { const i = Math.floor((S[q]+(S[q+2]-S[q])*k/n)/C), j = Math.floor((S[q+1]+(S[q+3]-S[q+1])*k/n)/C); if (i+','+j == last) continue; last = i+','+j; for (let a = -1; a < 2; a++) for (let b = -1; b < 2; b++) { const key = (i+a)*4096+j+b; let L = G.get(key); if (!L) G.set(key, L = []); if (L[L.length-1] !== q) L.push(q); } } void w; }
+    return (x, z) => { const L = G.get(Math.floor(x/C)*4096+Math.floor(z/C)); let d = 0; if (L) for (const q of L) { const dx = S[q+2]-S[q], dz = S[q+3]-S[q+1], l = dx*dx+dz*dz, t = l ? Math.max(0, Math.min(1, ((x-S[q])*dx+(z-S[q+1])*dz)/l)) : 0, e = S[q+4]+1.1-hyp(x-S[q]-dx*t, z-S[q+1]-dz*t); if (e > d) d = e; } return d; }; }

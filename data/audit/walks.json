@@ -1,0 +1,5918 @@
+{
+ "note": "Made by tools/turns.mjs: how the model leads from the gates to each exit, and what backs it. Turns are as one walks out. Places, houses and outlines: OpenStreetMap contributors (ODbL).",
+ "stations": {
+  "jurong-east": {
+   "A": {
+    "turns": "ahead 39 m",
+    "walk": 42,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "ahead 39 m",
+    "walk": 42,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "left 33 m, right 17 m, left 3 m",
+    "walk": 56,
+    "faces": "north-east",
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "right 39 m",
+    "walk": 42,
+    "faces": "north-east",
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   }
+  },
+  "bukit-batok": {
+   "A": {
+    "turns": "ahead 35 m",
+    "walk": 38,
+    "faces": "north-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "ahead 18 m",
+    "walk": 21,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "ahead 19 m, left 8 m",
+    "walk": 30,
+    "faces": "north-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "ahead 54 m",
+    "walk": 57,
+    "faces": "south-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "bukit-gombak": {
+   "A": {
+    "turns": "left 16 m, right 16 m",
+    "walk": 34,
+    "faces": "east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 18 m, left 16 m",
+    "walk": 38,
+    "faces": "east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "left 35 m, left 21 m, left 19 m",
+    "walk": 78,
+    "faces": "south",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "left 29 m, right 4 m, left 12 m",
+    "walk": 48,
+    "faces": "west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "choa-chu-kang": {
+   "A": {
+    "turns": "left 9 m, right 14 m",
+    "walk": 26,
+    "faces": "east",
+    "door": "mapped entrance",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 16 m",
+    "walk": 19,
+    "faces": "west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "left 41 m, right 8 m",
+    "walk": 52,
+    "faces": "east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "E": {
+    "turns": "ahead 18 m",
+    "walk": 21,
+    "faces": "east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   }
+  },
+  "yew-tee": {
+   "A": {
+    "turns": "right 12 m, left 16 m",
+    "walk": 30,
+    "faces": "west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 59 m, left 15 m",
+    "walk": 77,
+    "faces": "west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "left 44 m, left 24 m",
+    "walk": 71,
+    "faces": "east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "left 24 m, right 14 m",
+    "walk": 41,
+    "faces": "west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   }
+  },
+  "kranji": {
+   "A": {
+    "turns": "right 27 m, left 30 m, left 4 m",
+    "walk": 64,
+    "faces": "north-east",
+    "door": "mapped entrance",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 22 m, left 14 m",
+    "walk": 39,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "right 33 m, right 21 m, right 12 m",
+    "walk": 69,
+    "faces": "north-east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "left 35 m, right 27 m",
+    "walk": 66,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "marsiling": {
+   "A": {
+    "turns": "right 7 m, left 14 m",
+    "walk": 25,
+    "faces": "north",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 28 m, left 9 m",
+    "walk": 40,
+    "faces": "north",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "left 35 m, left 18 m, left 4 m",
+    "walk": 60,
+    "faces": "east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "left 11 m, right 9 m",
+    "walk": 22,
+    "faces": "north",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "woodlands": {
+   "1": {
+    "turns": "ahead 58 m",
+    "walk": 61,
+    "faces": "west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess",
+    "map": "35 m from the official station map: sign on the hall"
+   },
+   "2": {
+    "turns": "left 28 m, left 22 m",
+    "walk": 53,
+    "faces": "east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess",
+    "map": "19 m from the official station map"
+   },
+   "3": {
+    "turns": "ahead 36 m",
+    "walk": 39,
+    "faces": "east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge; map: official station map",
+    "sure": "likely"
+   },
+   "4": {
+    "turns": "left 78 m, left 17 m, right 35 m",
+    "walk": 133,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "35 m from the official station map: sign on the station. The mapped house and covered way stand 38 m from the LTA point, on this side: moved to the house"
+   },
+   "5": {
+    "turns": "right 73 m, left 39 m, right 9 m, left 49 m, left 23 m, right 37 m, left 5 m, left 37 m",
+    "walk": 275,
+    "faces": "west",
+    "inside": 0.84,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess",
+    "map": "54 m from the official station map: sign across Woodlands Avenue 2; the house on OpenStreetMap is kept"
+   },
+   "6": {
+    "turns": "right 73 m, left 4 m, right 110 m, left 45 m, left 7 m, right 38 m",
+    "walk": 280,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "25 m from the official station map"
+   },
+   "7": {
+    "turns": "right 73 m, left 4 m, right 121 m, right 44 m",
+    "walk": 245,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "15 m from the official station map"
+   }
+  },
+  "admiralty": {
+   "A": {
+    "turns": "back 27 m, right 19 m",
+    "walk": 49,
+    "faces": "south-east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess",
+    "map": "18 m from the official station map"
+   },
+   "B": {
+    "turns": "ahead 31 m, left 20 m",
+    "walk": 55,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess",
+    "map": "15 m from the official station map"
+   },
+   "C": {
+    "turns": "ahead 8 m, right 7 m",
+    "walk": 18,
+    "faces": "west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess",
+    "map": "16 m from the official station map"
+   },
+   "D": {
+    "turns": "right 26 m",
+    "walk": 29,
+    "faces": "south-east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess",
+    "map": "22 m from the official station map"
+   }
+  },
+  "sembawang": {
+   "A": {
+    "turns": "right 22 m",
+    "walk": 25,
+    "faces": "south",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 29 m, left 16 m, right 3 m",
+    "walk": 51,
+    "faces": "west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "right 35 m, right 22 m, right 9 m",
+    "walk": 69,
+    "faces": "east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "left 29 m, right 14 m",
+    "walk": 46,
+    "faces": "east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   }
+  },
+  "canberra": {
+   "A": {
+    "turns": "right 13 m, right 17 m",
+    "walk": 33,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 13 m",
+    "walk": 16,
+    "faces": "north-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess",
+    "map": "19 m from the official station map"
+   },
+   "C": {
+    "turns": "right 11 m, right 3 m",
+    "walk": 17,
+    "faces": "north-west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess",
+    "map": "22 m from the official station map"
+   },
+   "D": {
+    "turns": "left 12 m, left 14 m",
+    "walk": 29,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "E": {
+    "turns": "back 2 m, back 61 m",
+    "walk": 66,
+    "faces": "north-east",
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess",
+    "map": "24 m from the official station map: sign on the bridge; the mall is at its end"
+   }
+  },
+  "yishun": {
+   "A": {
+    "turns": "ahead 20 m",
+    "walk": 23,
+    "faces": "west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 17 m, left 7 m",
+    "walk": 28,
+    "faces": "west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "left 32 m, left 22 m",
+    "walk": 57,
+    "faces": "east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "left 28 m, right 5 m, left 5 m",
+    "walk": 42,
+    "faces": "south",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "E": {
+    "turns": "left 35 m, left 19 m, left 33 m, right 54 m",
+    "walk": 144,
+    "faces": "east",
+    "inside": 0.56,
+    "door": "mapped entrance",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "khatib": {
+   "A": {
+    "turns": "left 6 m",
+    "walk": 9,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 20 m",
+    "walk": 23,
+    "faces": "north-west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "back 24 m, right 13 m",
+    "walk": 39,
+    "faces": "north-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "ahead 27 m",
+    "walk": 30,
+    "faces": "west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "yio-chu-kang": {
+   "A": {
+    "turns": "ahead 11 m",
+    "walk": 14,
+    "faces": "south-west",
+    "door": "mapped entrance",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 17 m, right 4 m",
+    "walk": 23,
+    "faces": "south-west",
+    "door": "mapped entrance",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "right 33 m",
+    "walk": 36,
+    "faces": "north-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "ang-mo-kio": {
+   "A": {
+    "turns": "ahead 47 m",
+    "walk": 50,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 13 m, left 3 m",
+    "walk": 19,
+    "faces": "south-east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "right 61 m",
+    "walk": 64,
+    "faces": "south-west",
+    "inside": 0.04,
+    "door": "mapped entrance",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "bishan": {
+   "A": {
+    "turns": "right 24 m, left 3 m",
+    "walk": 31,
+    "faces": "east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 20 m, right 5 m",
+    "walk": 28,
+    "faces": "east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "right 33 m",
+    "walk": 36,
+    "faces": "south",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "ahead 91 m",
+    "walk": 94,
+    "faces": "east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "film of the last stretch: straight on, lift on the right; from which side one comes out of the gates not seen",
+    "sure": "likely"
+   },
+   "E": {
+    "turns": "back 2 m, back 10 m",
+    "walk": 15,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "braddell": {
+   "A": {
+    "turns": "left 41 m",
+    "walk": 44,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "back 34 m, right 29 m",
+    "walk": 67,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "right 11 m, right 35 m, left 56 m",
+    "walk": 104,
+    "faces": "east",
+    "inside": 0.62,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "toa-payoh": {
+   "A": {
+    "turns": "back 24 m, right 25 m, back 19 m",
+    "walk": 72,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passage",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "back 24 m, right 57 m",
+    "walk": 84,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passage",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "back 24 m, right 28 m, right 56 m, left 19 m",
+    "walk": 129,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: the passage",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "back 24 m, right 28 m, right 47 m, left 43 m, right 32 m, left 33 m, right 47 m, left 21 m",
+    "walk": 279,
+    "faces": "west",
+    "inside": 0.86,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "novena": {
+   "A": {
+    "turns": "ahead 57 m",
+    "walk": 60,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "ahead 55 m",
+    "walk": 58,
+    "faces": "south-west",
+    "inside": 0.96,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "newton": {
+   "A": {
+    "turns": "right 10 m, left 17 m, left 18 m",
+    "walk": 48,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 32 m, right 32 m, right 42 m, left 19 m",
+    "walk": 128,
+    "faces": "south-east",
+    "inside": 0.64,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "left 34 m, left 18 m, left 28 m",
+    "walk": 84,
+    "faces": "north-west",
+    "inside": 0,
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "orchard": {
+   "1": {
+    "turns": "right 14 m, right 14 m, left 40 m, right 21 m, left 30 m",
+    "walk": 123,
+    "faces": "north",
+    "inside": 0.05,
+    "door": "mapped house",
+    "evidence": "map: door; map: official station map",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "right 14 m, right 22 m, left 9 m, right 21 m",
+    "walk": 69,
+    "faces": "east",
+    "inside": 0.13,
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "right 14 m, right 18 m, right 16 m, left 13 m, right 8 m, left 19 m",
+    "walk": 91,
+    "faces": "south-east",
+    "inside": 0.05,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess",
+    "map": "18 m from the official station map"
+   },
+   "4": {
+    "turns": "right 14 m, right 14 m, left 24 m, left 8 m, left 4 m",
+    "walk": 66,
+    "faces": "south",
+    "inside": 0.08,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess",
+    "map": "13 m from the official station map"
+   },
+   "5": {
+    "turns": "left 8 m, left 16 m, right 2 m, left 4 m",
+    "walk": 33,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "16 m from the official station map"
+   },
+   "6": {
+    "turns": "left 13 m",
+    "walk": 16,
+    "faces": "east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "7": {
+    "turns": "right 58 m, right 38 m, left 20 m, right 31 m",
+    "walk": 150,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "12 m from the official station map"
+   },
+   "8": {
+    "turns": "right 58 m, right 38 m, left 16 m, left 14 m, right 4 m",
+    "walk": 133,
+    "faces": "north",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "9": {
+    "turns": "right 62 m, left 12 m, right 10 m",
+    "walk": 87,
+    "faces": "north-east",
+    "inside": 0.97,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "10": {
+    "turns": "right 62 m, left 76 m",
+    "walk": 142,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "11": {
+    "turns": "right 62 m, left 35 m, left 8 m, right 29 m, left 11 m, right 28 m, left 20 m, right 44 m",
+    "walk": 240,
+    "faces": "north-west",
+    "inside": 0.96,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "12": {
+    "turns": "left 11 m, left 9 m, right 5 m, left 44 m",
+    "walk": 72,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "17 m from the official station map"
+   },
+   "13": {
+    "turns": "left 11 m, left 12 m, right 73 m",
+    "walk": 99,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages; map: official station map",
+    "sure": "likely"
+   }
+  },
+  "somerset": {
+   "A": {
+    "turns": "right 56 m, left 34 m",
+    "walk": 93,
+    "faces": "south",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "first turn: board on the wall facing the gates, photo of 6 December 2026 and film",
+    "sure": "sure"
+   },
+   "B": {
+    "turns": "right 56 m, left 4 m, right 10 m, right 51 m",
+    "walk": 124,
+    "faces": "north",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "first turn: board on the wall facing the gates, photo of 6 December 2026 and film",
+    "sure": "sure"
+   },
+   "C": {
+    "turns": "right 30 m, right 15 m, right 3 m, left 4 m",
+    "walk": 55,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "first turn: board on the wall facing the gates, photo of 6 December 2026 and film",
+    "sure": "sure"
+   },
+   "D": {
+    "turns": "left 57 m, left 25 m",
+    "walk": 85,
+    "faces": "north",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "first turn: board on the wall facing the gates, photo of 6 December 2026 and film",
+    "sure": "sure"
+   }
+  },
+  "dhoby-ghaut": {
+   "A": {
+    "turns": "left 12 m, right 5 m, right 18 m, right 9 m, right 7 m, right 88 m",
+    "walk": 140,
+    "floors": 1,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 12 m, right 5 m, right 18 m, right 9 m, right 49 m, left 45 m, left 36 m, right 18 m",
+    "walk": 193,
+    "floors": 1,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "21 m from the official station map: sign at the wall of the station. OpenStreetMap has the stairs and escalators 21 m from it: used"
+   },
+   "C": {
+    "turns": "ahead 15 m, right 21 m, left 32 m, right 61 m, right 22 m",
+    "walk": 154,
+    "floors": 1,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess",
+    "map": "46 m from the official station map: the mouth of the public underpass. The model goes on to the two street stairs of the underpass, so its door is 46 m away: no fault"
+   },
+   "C-2": {
+    "turns": "ahead 15 m, right 21 m, left 32 m, right 53 m, left 24 m, right 10 m, left 21 m",
+    "walk": 180,
+    "floors": 1,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "right 7 m, right 23 m",
+    "walk": 33,
+    "faces": "west",
+    "inside": 0.46,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess",
+    "map": "17 m from the official station map"
+   },
+   "E": {
+    "turns": "left 12 m, right 5 m, right 18 m, right 9 m, right 49 m, left 122 m, right 34 m, left 6 m, left 22 m",
+    "walk": 277,
+    "floors": 1,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "31 m from the official station map: sign by the bus stop. The mapped escalator and the photo of the glass front stand 31 m from it: kept"
+   },
+   "F": {
+    "turns": "left 12 m, right 5 m, right 18 m, right 9 m, right 49 m, left 75 m, right 30 m, right 7 m, right 18 m",
+    "walk": 224,
+    "floors": 1,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "G": {
+    "turns": "left 40 m, left 12 m",
+    "walk": 55,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages; map: official station map",
+    "sure": "likely"
+   }
+  },
+  "city-hall": {
+   "A": {
+    "turns": "right 51 m",
+    "walk": 54,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 33 m, left 44 m, right 20 m",
+    "walk": 100,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "first turn: sign outside the gates, photo of 22 February 2022, read the other way round; map: door",
+    "sure": "sure"
+   },
+   "C": {
+    "turns": "right 23 m, right 13 m, left 13 m",
+    "walk": 52,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "left 33 m, left 38 m, right 37 m, left 8 m, right 24 m, left 4 m",
+    "walk": 147,
+    "faces": "south-west",
+    "inside": 0.78,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "first turn: sign outside the gates, photo of 22 February 2022, read the other way round; the door is a choice of ours",
+    "sure": "likely"
+   }
+  },
+  "raffles-place": {
+   "A": {
+    "turns": "right 33 m, left 7 m, left 28 m",
+    "walk": 71,
+    "faces": "east",
+    "inside": 0.74,
+    "door": "mapped house",
+    "evidence": "map: door; map: official station map",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "back 16 m, right 20 m, right 7 m, right 27 m",
+    "walk": 74,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "ahead 15 m, right 19 m, left 5 m, left 24 m, right 29 m, left 4 m",
+    "walk": 100,
+    "floors": 1,
+    "faces": "east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess",
+    "map": "14 m from the official station map"
+   },
+   "D": {
+    "turns": "ahead 15 m, right 19 m, left 5 m, left 24 m, right 30 m, right 19 m",
+    "walk": 116,
+    "floors": 1,
+    "faces": "west",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "E": {
+    "turns": "ahead 15 m, right 19 m, left 5 m, left 24 m, right 129 m, right 7 m, right 20 m",
+    "walk": 222,
+    "floors": 1,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "37 m from the official station map: sign on the hall, 40 m north of the mapped stairs: kept"
+   },
+   "F": {
+    "turns": "ahead 15 m, right 19 m, left 5 m, left 24 m, right 124 m, left 7 m, right 22 m, right 26 m, left 10 m, right 35 m",
+    "walk": 291,
+    "floors": 1,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "16 m from the official station map"
+   },
+   "G": {
+    "turns": "ahead 15 m, right 19 m, left 5 m, left 30 m, left 9 m, right 4 m, left 88 m, left 15 m, right 31 m, left 48 m",
+    "walk": 268,
+    "floors": 1,
+    "faces": "west",
+    "inside": 0.74,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: official station map",
+    "sure": "likely"
+   },
+   "H": {
+    "turns": "ahead 15 m, right 19 m, left 5 m, left 30 m, left 9 m, right 4 m, left 88 m, left 15 m, right 54 m",
+    "walk": 242,
+    "floors": 1,
+    "faces": "north",
+    "inside": 0.71,
+    "door": "mapped entrance",
+    "evidence": "map: door",
+    "sure": "guess",
+    "map": "23 m from the official station map: the sign stands past the end of the passage. The door in the granite wall of Six Battery Road (photo) is kept"
+   },
+   "I": {
+    "turns": "ahead 15 m, right 19 m, left 5 m, left 24 m, right 124 m, left 7 m, right 22 m, right 26 m, left 17 m, left 24 m",
+    "walk": 287,
+    "floors": 1,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "J": {
+    "turns": "ahead 15 m, right 19 m, left 5 m, left 24 m, right 124 m, left 7 m, right 4 m, left 28 m",
+    "walk": 229,
+    "floors": 1,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "30 m from the official station map: east side, on into the underpass to One Raffles Quay. OpenStreetMap has the mouth 29 m further south: used"
+   },
+   "K": {
+    "turns": "ahead 15 m, right 19 m, left 5 m, left 4 m, right 11 m, right 16 m",
+    "walk": 74,
+    "floors": 1,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "L": {
+    "turns": "ahead 15 m, right 29 m, right 7 m, left 13 m, right 14 m, right 14 m, left 26 m, left 4 m",
+    "walk": 126,
+    "floors": 1,
+    "faces": "west",
+    "inside": 0.72,
+    "door": "mapped entrance",
+    "evidence": "map: door",
+    "sure": "guess",
+    "map": "28 m from the official station map: One Raffles Place, as in the model. The map puts it 28 m north of the LTA point and of the mapped door and walk, which agree: kept"
+   },
+   "M": {
+    "turns": "ahead 15 m, right 19 m, left 5 m, left 30 m, left 9 m, right 4 m, left 40 m, right 8 m",
+    "walk": 133,
+    "floors": 1,
+    "faces": "east",
+    "inside": 0.8,
+    "door": "mapped entrance",
+    "evidence": "map: door",
+    "sure": "guess",
+    "map": "28 m from the official station map: the map points at Singapore Land Tower. The signs in the station, landtransportguru.net and OpenStreetMap say CIMB Plaza: kept"
+   }
+  },
+  "marina-bay": {
+   "1": {
+    "turns": "ahead 9 m, right 5 m, left 109 m",
+    "walk": 126,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "ahead 9 m, right 18 m, left 6 m, right 20 m",
+    "walk": 57,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "left 27 m, left 102 m, right 16 m, left 20 m",
+    "walk": 168,
+    "faces": "north-west",
+    "inside": 0.91,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "4": {
+    "turns": "ahead 43 m, right 29 m, left 55 m",
+    "walk": 129,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "5": {
+    "turns": "ahead 9 m, right 20 m, left 34 m, right 17 m, left 15 m, right 15 m, left 5 m, right 21 m",
+    "walk": 139,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "marina-south-pier": {
+   "A": {
+    "turns": "ahead 76 m, left 39 m",
+    "walk": 118,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "ahead 30 m, right 38 m",
+    "walk": 71,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "pasir-ris": {
+   "A": {
+    "turns": "left 35 m, left 20 m, left 20 m",
+    "walk": 78,
+    "faces": "north",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 16 m, right 3 m",
+    "walk": 22,
+    "faces": "west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   }
+  },
+  "tampines": {
+   "A": {
+    "turns": "ahead 40 m",
+    "walk": 43,
+    "faces": "north-west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess",
+    "map": "21 m from the official station map"
+   },
+   "B": {
+    "turns": "right 9 m",
+    "walk": 12,
+    "faces": "north-east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess",
+    "map": "24 m from the official station map"
+   },
+   "C": {
+    "turns": "left 11 m",
+    "walk": 14,
+    "faces": "south-west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess",
+    "map": "23 m from the official station map"
+   },
+   "D": {
+    "turns": "left 14 m, left 18 m, right 11 m, right 34 m, right 46 m, right 34 m, left 62 m",
+    "walk": 222,
+    "floors": 1,
+    "faces": "south-east",
+    "inside": 0.81,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: official station map",
+    "sure": "likely"
+   },
+   "E": {
+    "turns": "left 14 m, left 18 m, right 60 m",
+    "walk": 95,
+    "floors": 1,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "F": {
+    "turns": "left 14 m, left 18 m, right 11 m, right 34 m, right 46 m, right 34 m, left 12 m, right 116 m, left 18 m, right 13 m, left 18 m",
+    "walk": 337,
+    "floors": 1,
+    "faces": "south",
+    "inside": 0.82,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: official station map",
+    "sure": "likely"
+   },
+   "G": {
+    "turns": "right 16 m, right 114 m, left 4 m",
+    "walk": 138,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "12 m from the official station map"
+   }
+  },
+  "simei": {
+   "A": {
+    "turns": "ahead 45 m",
+    "walk": 48,
+    "faces": "south-east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   }
+  },
+  "tanah-merah": {
+   "1": {
+    "turns": "left 42 m, right 20 m, left 6 m, left 25 m",
+    "walk": 97,
+    "faces": "east",
+    "inside": 0.59,
+    "door": "mapped entrance",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "left 42 m, right 5 m, right 64 m, right 7 m, left 36 m",
+    "walk": 157,
+    "faces": "north",
+    "inside": 0.54,
+    "door": "mapped entrance",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "bedok": {
+   "A": {
+    "turns": "ahead 33 m, left 22 m, right 51 m",
+    "walk": 109,
+    "faces": "west",
+    "door": "LTA point only",
+    "evidence": "map: the passage",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "ahead 34 m, right 31 m, right 17 m, left 18 m",
+    "walk": 102,
+    "faces": "north",
+    "door": "LTA point only",
+    "evidence": "map: the passage",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "ahead 34 m, right 25 m, left 17 m",
+    "walk": 78,
+    "faces": "west",
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "kembangan": {
+   "A": {
+    "turns": "left 5 m, right 3 m",
+    "walk": 11,
+    "faces": "south",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 37 m, left 23 m, left 41 m",
+    "walk": 104,
+    "faces": "west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "eunos": {
+   "A": {
+    "turns": "back 32 m, right 18 m",
+    "walk": 53,
+    "faces": "south",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 17 m",
+    "walk": 20,
+    "faces": "south",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "right 29 m",
+    "walk": 32,
+    "faces": "south",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   }
+  },
+  "paya-lebar": {
+   "A": {
+    "turns": "ahead 8 m",
+    "walk": 11,
+    "faces": "north",
+    "door": "mapped house",
+    "evidence": "first turn: board over the gates, photo of 13 May 2024",
+    "sure": "sure"
+   },
+   "B": {
+    "turns": "ahead 59 m, right 29 m, left 9 m",
+    "walk": 100,
+    "faces": "north",
+    "inside": 0.94,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "first turn: boards outside the Circle Line gates, photo of 8 November 2023 and film",
+    "sure": "sure"
+   },
+   "C": {
+    "turns": "ahead 67 m, left 44 m",
+    "walk": 114,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "first turn: boards outside the Circle Line gates, photo of 8 November 2023 and film",
+    "sure": "sure"
+   },
+   "D": {
+    "turns": "left 21 m, left 7 m, left 8 m, right 117 m, right 11 m, left 20 m",
+    "walk": 186,
+    "faces": "south",
+    "inside": 0.89,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "first turn: boards outside the Circle Line gates, photo of 8 November 2023 and film",
+    "sure": "sure"
+   },
+   "E": {
+    "turns": "right 41 m, left 4 m",
+    "walk": 48,
+    "faces": "north",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "F": {
+    "turns": "left 21 m, left 7 m, left 8 m, right 93 m, left 46 m",
+    "walk": 178,
+    "faces": "east",
+    "inside": 0.85,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "aljunied": {
+   "A": {
+    "turns": "left 9 m, left 5 m, right 8 m",
+    "walk": 24,
+    "faces": "west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 9 m, right 4 m, left 5 m",
+    "walk": 21,
+    "faces": "west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "kallang": {
+   "A": {
+    "turns": "right 8 m, right 7 m",
+    "walk": 18,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 8 m, left 6 m",
+    "walk": 17,
+    "faces": "north-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "lavender": {
+   "A": {
+    "turns": "right 30 m, right 27 m, right 26 m, left 19 m",
+    "walk": 106,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 23 m, left 16 m, left 20 m",
+    "walk": 62,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "bugis": {
+   "A": {
+    "turns": "back 29 m, right 22 m, right 21 m",
+    "walk": 75,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "ahead 15 m, left 30 m, left 22 m, left 6 m, right 39 m",
+    "walk": 115,
+    "faces": "north-east",
+    "inside": 0.98,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "ahead 15 m, left 5 m, right 50 m, left 22 m",
+    "walk": 95,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "left 14 m, left 70 m, left 21 m, right 22 m, left 7 m, left 17 m, right 9 m, right 7 m, left 34 m",
+    "walk": 202,
+    "floors": 1,
+    "faces": "south-east",
+    "inside": 0.79,
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess",
+    "map": "27 m from the official station map: the Downtown half of the map is not to scale: it is too short, and LTA and OpenStreetMap agree within 14 m about another place. Kept"
+   },
+   "E": {
+    "turns": "left 14 m, left 19 m, right 19 m",
+    "walk": 55,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess",
+    "map": "59 m from the official station map: an arrow, by way of B1: east wall of the hall, south of F. The side agrees; the door of Duo is further on"
+   },
+   "F": {
+    "turns": "left 14 m, left 55 m, right 29 m, left 5 m",
+    "walk": 107,
+    "faces": "north-west",
+    "inside": 0.67,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess",
+    "map": "44 m from the official station map: an arrow, by way of B2: east wall of the hall. The side agrees; the door of Duo is further on"
+   },
+   "G": {
+    "turns": "left 14 m, left 70 m, left 21 m, right 22 m, left 7 m, left 17 m, right 9 m, right 7 m, left 11 m, left 10 m, right 44 m, right 6 m",
+    "walk": 240,
+    "floors": 1,
+    "faces": "south-west",
+    "inside": 0.78,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "tanjong-pagar": {
+   "A": {
+    "turns": "ahead 54 m, right 4 m, left 17 m",
+    "walk": 78,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "21 m from the official station map: the house on OpenStreetMap and the photo are kept"
+   },
+   "B": {
+    "turns": "ahead 30 m, left 5 m, right 24 m",
+    "walk": 63,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "ahead 30 m, right 16 m, left 21 m, right 36 m",
+    "walk": 106,
+    "faces": "south",
+    "inside": 0.71,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: official station map",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "ahead 30 m, right 16 m, left 87 m, right 33 m",
+    "walk": 169,
+    "faces": "south-west",
+    "inside": 0.38,
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess",
+    "map": "17 m from the official station map: comes up along Anson Road. Placed between this and the LTA point"
+   },
+   "F": {
+    "turns": "ahead 30 m, left 24 m, right 46 m, left 62 m, right 33 m",
+    "walk": 198,
+    "faces": "south-east",
+    "inside": 0.28,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: official station map",
+    "sure": "likely"
+   },
+   "G": {
+    "turns": "ahead 30 m, left 24 m, right 46 m, left 81 m, right 34 m",
+    "walk": 219,
+    "faces": "north-east",
+    "inside": 0.25,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: official station map",
+    "sure": "likely"
+   },
+   "H": {
+    "turns": "ahead 30 m, right 16 m, left 93 m, right 116 m",
+    "walk": 258,
+    "faces": "south-west",
+    "inside": 0.23,
+    "door": "mapped entrance",
+    "evidence": "map: door",
+    "sure": "guess",
+    "map": "16 m from the official station map: at the end of the passage along Anson Road: taken over"
+   },
+   "J": {
+    "turns": "back 18 m, left 12 m",
+    "walk": 34,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "13 m from the official station map"
+   },
+   "K": {
+    "turns": "ahead 30 m, left 24 m, right 46 m, left 94 m, right 114 m",
+    "walk": 311,
+    "faces": "north-east",
+    "inside": 0.14,
+    "door": "mapped entrance",
+    "evidence": "map: door",
+    "sure": "guess",
+    "map": "29 m from the official station map: the passage goes on to Frasers Tower"
+   }
+  },
+  "outram-park": {
+   "1": {
+    "turns": "right 11 m, right 34 m, left 5 m",
+    "walk": 54,
+    "floors": 1,
+    "faces": "south-west",
+    "door": "mapped house",
+    "evidence": "first turn: sign by the Thomson-East Coast gates, photo of 2022; escalators and house: map, photos of 2022",
+    "sure": "sure"
+   },
+   "2": {
+    "turns": "right 11 m, right 14 m, right 20 m, right 5 m",
+    "walk": 54,
+    "floors": 1,
+    "faces": "north-east",
+    "door": "mapped house",
+    "evidence": "first turn: sign by the Thomson-East Coast gates, photo of 2022; escalators and house: map, photos of 2022",
+    "sure": "sure"
+   },
+   "3": {
+    "turns": "right 26 m, left 17 m, left 59 m, left 23 m",
+    "walk": 127,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "first turn: signs beyond the Thomson-East Coast and the East West gates, photos; stairs and walk: map",
+    "sure": "sure"
+   },
+   "4": {
+    "turns": "ahead 44 m, right 20 m, left 27 m",
+    "walk": 95,
+    "faces": "north-east",
+    "inside": 0.85,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "5": {
+    "turns": "ahead 62 m, left 47 m",
+    "walk": 112,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "6": {
+    "turns": "ahead 58 m, right 11 m, left 46 m, right 14 m, left 31 m",
+    "walk": 163,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "7": {
+    "turns": "left 14 m, right 4 m, left 62 m, left 25 m",
+    "walk": 108,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "first turn: signs beyond the Thomson-East Coast and the East West gates, photos",
+    "sure": "sure"
+   },
+   "8": {
+    "turns": "ahead 129 m",
+    "walk": 132,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "first turn: signs beyond the Thomson-East Coast and the East West gates, photos",
+    "sure": "sure"
+   }
+  },
+  "tiong-bahru": {
+   "A": {
+    "turns": "ahead 27 m, right 21 m",
+    "walk": 51,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 29 m, left 19 m, left 2 m, right 18 m",
+    "walk": 71,
+    "faces": "north",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "redhill": {
+   "A": {
+    "turns": "right 7 m, right 6 m",
+    "walk": 16,
+    "faces": "south-west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "ahead 25 m",
+    "walk": 28,
+    "faces": "north",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   }
+  },
+  "queenstown": {
+   "A": {
+    "turns": "ahead 18 m, right 26 m, right 15 m",
+    "walk": 62,
+    "faces": "north-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "ahead 19 m, left 24 m, left 16 m",
+    "walk": 62,
+    "faces": "north-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "ahead 55 m, right 24 m, right 19 m",
+    "walk": 100,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "ahead 51 m, left 32 m, right 7 m, left 5 m, left 19 m",
+    "walk": 117,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "commonwealth": {
+   "A": {
+    "turns": "ahead 15 m, left 26 m, left 16 m",
+    "walk": 61,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 9 m, right 21 m, left 18 m",
+    "walk": 50,
+    "faces": "north-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "ahead 66 m, left 26 m, right 18 m",
+    "walk": 112,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: the whole walk",
+    "sure": "sure"
+   },
+   "D": {
+    "turns": "ahead 66 m, right 29 m, left 17 m",
+    "walk": 116,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: the whole walk",
+    "sure": "sure"
+   }
+  },
+  "buona-vista": {
+   "A": {
+    "turns": "ahead 16 m, left 6 m, right 18 m",
+    "walk": 43,
+    "faces": "east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "ahead 67 m, right 9 m, left 45 m, left 3 m",
+    "walk": 127,
+    "faces": "west",
+    "door": "mapped entrance",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "left 45 m, left 33 m, right 20 m",
+    "walk": 101,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "left 17 m, right 44 m, left 7 m, left 19 m",
+    "walk": 90,
+    "faces": "north-west",
+    "inside": 0.75,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "dover": {
+   "A": {
+    "turns": "left 30 m, left 41 m",
+    "walk": 73,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "first turn: sign outside the gates, film frame",
+    "sure": "sure"
+   },
+   "B": {
+    "turns": "right 32 m, right 41 m",
+    "walk": 75,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "first turn: sign outside the gates, film frame",
+    "sure": "sure"
+   }
+  },
+  "clementi": {
+   "A": {
+    "turns": "ahead 8 m, left 21 m, left 18 m",
+    "walk": 51,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: the whole walk",
+    "sure": "sure"
+   },
+   "B": {
+    "turns": "right 28 m, left 17 m",
+    "walk": 48,
+    "faces": "north-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "ahead 66 m, left 32 m, right 17 m",
+    "walk": 118,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: the whole walk",
+    "sure": "sure"
+   },
+   "D": {
+    "turns": "ahead 66 m, right 32 m, left 18 m",
+    "walk": 119,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: the whole walk",
+    "sure": "sure"
+   }
+  },
+  "chinese-garden": {
+   "A": {
+    "turns": "left 17 m",
+    "walk": 20,
+    "faces": "south-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 10 m, right 15 m, left 5 m",
+    "walk": 33,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "ahead 99 m, right 11 m",
+    "walk": 113,
+    "faces": "south-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "lakeside": {
+   "A": {
+    "turns": "left 19 m",
+    "walk": 22,
+    "faces": "south",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 26 m",
+    "walk": 29,
+    "faces": "south",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "ahead 79 m, right 13 m",
+    "walk": 94,
+    "faces": "south",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "boon-lay": {
+   "A": {
+    "turns": "ahead 19 m, left 11 m",
+    "walk": 32,
+    "faces": "south",
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 26 m",
+    "walk": 29,
+    "faces": "south",
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "right 8 m, right 21 m",
+    "walk": 31,
+    "faces": "east",
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "E": {
+    "turns": "ahead 8 m, right 5 m, left 8 m",
+    "walk": 24,
+    "faces": "west",
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "F": {
+    "turns": "back 23 m, right 18 m",
+    "walk": 44,
+    "faces": "south",
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   }
+  },
+  "pioneer": {
+   "A": {
+    "turns": "ahead 34 m, left 35 m, left 16 m",
+    "walk": 89,
+    "faces": "east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "ahead 39 m, right 12 m, right 18 m",
+    "walk": 72,
+    "faces": "east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "joo-koon": {
+   "A": {
+    "turns": "ahead 39 m, right 34 m, right 25 m",
+    "walk": 102,
+    "faces": "west",
+    "door": "mapped stairs",
+    "evidence": "map: the whole walk",
+    "sure": "sure"
+   },
+   "B": {
+    "turns": "ahead 46 m, left 15 m, left 17 m",
+    "walk": 81,
+    "faces": "west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "ahead 39 m, right 47 m",
+    "walk": 89,
+    "faces": "south",
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: the whole walk",
+    "sure": "sure"
+   }
+  },
+  "gul-circle": {
+   "A": {
+    "turns": "left 37 m, left 6 m, right 18 m",
+    "walk": 64,
+    "faces": "south-west",
+    "door": "mapped stairs",
+    "evidence": "map: the whole walk",
+    "sure": "sure"
+   },
+   "A-2": {
+    "turns": "left 37 m, left 44 m",
+    "walk": 85,
+    "faces": "north-east",
+    "door": "LTA point only",
+    "evidence": "map: the whole walk",
+    "sure": "sure"
+   },
+   "B": {
+    "turns": "ahead 9 m, right 24 m, left 80 m",
+    "walk": 116,
+    "faces": "south-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "tuas-crescent": {
+   "A": {
+    "turns": "right 35 m, right 32 m, right 30 m, left 5 m, left 25 m",
+    "walk": 130,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 27 m, right 26 m",
+    "walk": 56,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "tuas-west-road": {
+   "A": {
+    "turns": "right 34 m, right 42 m, right 33 m",
+    "walk": 113,
+    "faces": "north-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 28 m, left 15 m, left 24 m",
+    "walk": 70,
+    "faces": "north-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "tuas-link": {
+   "A": {
+    "turns": "right 9 m, right 30 m, left 48 m, right 5 m, right 36 m",
+    "walk": 131,
+    "faces": "south",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 13 m, right 36 m",
+    "walk": 52,
+    "faces": "north",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "expo": {
+   "A": {
+    "turns": "ahead 19 m",
+    "walk": 22,
+    "faces": "north-west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge; map: official station map",
+    "sure": "likely"
+   },
+   "A-2": {
+    "turns": "ahead 7 m",
+    "walk": 10,
+    "faces": "north-west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 32 m, left 22 m, left 17 m",
+    "walk": 74,
+    "faces": "north-east",
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "left 13 m, left 18 m, right 11 m, right 28 m, right 9 m, left 5 m, right 28 m, right 36 m, left 40 m",
+    "walk": 191,
+    "floors": 1,
+    "faces": "north-east",
+    "inside": 0.8,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: official station map",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "left 13 m, left 18 m, right 11 m, right 28 m, right 9 m, left 5 m, right 28 m, right 36 m, left 4 m, right 53 m, right 10 m, left 94 m, right 18 m",
+    "walk": 330,
+    "floors": 1,
+    "faces": "south-west",
+    "inside": 0.86,
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess",
+    "map": "17 m from the official station map"
+   },
+   "E": {
+    "turns": "left 13 m, left 18 m, right 11 m, right 4 m, left 17 m, left 31 m, right 66 m, left 40 m, right 19 m",
+    "walk": 222,
+    "floors": 1,
+    "faces": "south-west",
+    "inside": 0.86,
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "F": {
+    "turns": "left 13 m, left 18 m, right 11 m, right 28 m, right 9 m, left 5 m, right 28 m, right 36 m, left 4 m, right 53 m, right 10 m, left 84 m, right 19 m, left 4 m, right 22 m",
+    "walk": 347,
+    "floors": 1,
+    "faces": "south-west",
+    "inside": 0.87,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "G": {
+    "turns": "left 13 m, left 18 m, right 11 m, right 28 m, right 9 m, left 5 m, right 28 m, right 36 m, left 4 m, right 53 m, right 10 m, left 84 m, right 19 m, left 21 m, left 85 m",
+    "walk": 428,
+    "floors": 1,
+    "faces": "north-east",
+    "inside": 0.75,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess",
+    "map": "63 m from the official station map: the map letters this north door F, see F. Here the passage to ESR BizPark leaves the station; its door is about 60 m further on"
+   }
+  },
+  "changi-airport": {
+   "A": {
+    "turns": "ahead 44 m",
+    "walk": 47,
+    "faces": "south-east",
+    "inside": 0,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "ahead 44 m",
+    "walk": 47,
+    "faces": "north-west",
+    "inside": 0,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "harbourfront": {
+   "A": {
+    "turns": "right 65 m, left 9 m, right 9 m, left 47 m, right 6 m, left 24 m",
+    "walk": 163,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 13 m, right 79 m",
+    "walk": 95,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "23 m from the official station map: the map shows a door towards HarbourFront Centre in the south east corner. OpenStreetMap has stairs and escalators to the street, as in the photo: kept"
+   },
+   "C": {
+    "turns": "left 70 m, left 19 m, right 30 m",
+    "walk": 122,
+    "faces": "east",
+    "inside": 0.24,
+    "door": "mapped entrance",
+    "evidence": "map: door",
+    "sure": "guess",
+    "map": "25 m from the official station map: sign beside the stairs. The shape of the passage (along VivoCity, then towards Telok Blangah Road) is taken over"
+   },
+   "D": {
+    "turns": "right 70 m, right 23 m",
+    "walk": 96,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "23 m from the official station map: sign at the end of the passage. The mapped escalators end 23 m before it: kept"
+   },
+   "E": {
+    "turns": "ahead 12 m",
+    "walk": 15,
+    "faces": "south",
+    "inside": 0.33,
+    "door": "mapped house",
+    "evidence": "photo from the door: the gates stand straight ahead",
+    "sure": "sure",
+    "map": "14 m from the official station map: straight into VivoCity from the side of the hall: taken over"
+   }
+  },
+  "chinatown": {
+   "A": {
+    "turns": "left 8 m, right 5 m, right 19 m, right 12 m, right 42 m, right 4 m, left 14 m, left 87 m",
+    "walk": 194,
+    "floors": 1,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "boards and floor arrows at the Downtown Line gates; from the North East Line gates not seen",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "left 8 m, right 5 m, right 19 m, right 12 m, right 42 m, right 70 m",
+    "walk": 159,
+    "floors": 1,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "first turn: sign at the North East Line gates, film frames",
+    "sure": "sure"
+   },
+   "D": {
+    "turns": "ahead 21 m, right 9 m, left 103 m, left 9 m, right 66 m",
+    "walk": 211,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "first turn: sign at the North East Line gates, film frames",
+    "sure": "sure"
+   },
+   "E": {
+    "turns": "ahead 21 m, right 9 m, left 62 m, right 26 m",
+    "walk": 121,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "first turn: sign at the North East Line gates, film frames",
+    "sure": "sure"
+   },
+   "F": {
+    "turns": "back 23 m, right 7 m, right 24 m",
+    "walk": 57,
+    "faces": "south-east",
+    "inside": 0.67,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "G": {
+    "turns": "right 11 m, left 29 m, right 4 m",
+    "walk": 47,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "first turn: board over the Downtown Line gates, film",
+    "sure": "sure"
+   },
+   "H": {
+    "turns": "ahead 95 m",
+    "walk": 98,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "clarke-quay": {
+   "A": {
+    "turns": "right 11 m, right 6 m, left 71 m, left 20 m, right 97 m",
+    "walk": 208,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 11 m, right 6 m, left 78 m, right 28 m",
+    "walk": 127,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "left 15 m, right 21 m",
+    "walk": 39,
+    "faces": "north",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "E": {
+    "turns": "ahead 29 m, right 44 m",
+    "walk": 76,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "F": {
+    "turns": "ahead 29 m, right 17 m, left 12 m, right 8 m",
+    "walk": 69,
+    "faces": "east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "G": {
+    "turns": "back 21 m, right 8 m, right 21 m",
+    "walk": 53,
+    "faces": "north",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "little-india": {
+   "A": {
+    "turns": "ahead 58 m, left 65 m",
+    "walk": 126,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 10 m, left 37 m",
+    "walk": 50,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "back 32 m, right 36 m",
+    "walk": 71,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "left 10 m, left 13 m, right 7 m, left 25 m, right 19 m",
+    "walk": 77,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "E": {
+    "turns": "right 32 m, left 88 m",
+    "walk": 123,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "F": {
+    "turns": "ahead 15 m, right 18 m, right 9 m, right 5 m, left 9 m, left 28 m",
+    "walk": 87,
+    "floors": 1,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "farrer-park": {
+   "A": {
+    "turns": "right 40 m, right 61 m",
+    "walk": 104,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 40 m, right 4 m, left 68 m, left 40 m, right 21 m",
+    "walk": 177,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "left 30 m, right 17 m, left 86 m",
+    "walk": 136,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "left 30 m, right 17 m, left 63 m, left 16 m, right 30 m, right 60 m, right 12 m, left 27 m",
+    "walk": 257,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "E": {
+    "turns": "left 30 m, right 17 m, left 63 m, left 16 m, right 30 m, right 47 m, left 31 m, right 5 m, left 19 m",
+    "walk": 261,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "F": {
+    "turns": "left 30 m, right 17 m, left 63 m, left 16 m, right 56 m, left 21 m",
+    "walk": 207,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "G": {
+    "turns": "right 40 m, right 36 m, left 8 m, right 92 m, left 41 m",
+    "walk": 219,
+    "faces": "north-east",
+    "inside": 0.96,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "H": {
+    "turns": "right 40 m, right 36 m, left 8 m, right 92 m, left 16 m, right 22 m, left 11 m, right 25 m, left 6 m, right 21 m",
+    "walk": 280,
+    "faces": "east",
+    "inside": 0.97,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "I": {
+    "turns": "right 40 m, right 36 m, left 8 m, right 92 m, left 16 m, right 22 m, left 11 m, right 20 m, right 7 m, left 12 m, left 9 m, right 4 m",
+    "walk": 280,
+    "faces": "south-east",
+    "inside": 0.9,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "boon-keng": {
+   "A": {
+    "turns": "left 37 m, left 40 m, left 7 m, right 33 m",
+    "walk": 120,
+    "faces": "north-west",
+    "inside": 0.85,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 10 m, left 35 m",
+    "walk": 48,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "rider for the U-turn to the bus stop; photo for the way the door faces",
+    "sure": "sure"
+   },
+   "C": {
+    "turns": "right 153 m, left 11 m, right 60 m",
+    "walk": 227,
+    "faces": "south-west",
+    "inside": 0.77,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "potong-pasir": {
+   "A": {
+    "turns": "ahead 9 m, left 34 m, right 67 m, left 13 m, right 46 m",
+    "walk": 171,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "back 30 m, left 10 m, right 19 m",
+    "walk": 62,
+    "faces": "south",
+    "inside": 0.25,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "right 25 m, right 30 m, left 7 m, left 21 m",
+    "walk": 85,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "woodleigh": {
+   "A": {
+    "turns": "left 11 m, left 11 m, right 44 m",
+    "walk": 70,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "ahead 9 m, right 24 m, left 35 m",
+    "walk": 71,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "right 11 m, right 22 m, left 22 m",
+    "walk": 59,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "E": {
+    "turns": "left 11 m, left 11 m, right 21 m, left 18 m",
+    "walk": 65,
+    "faces": "east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "serangoon": {
+   "A": {
+    "turns": "back 20 m, left 21 m, right 27 m",
+    "walk": 70,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "first turn: sign at the North East Line gates, film frames",
+    "sure": "sure"
+   },
+   "B": {
+    "turns": "back 53 m, right 5 m, left 3 m, right 5 m, right 24 m",
+    "walk": 93,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "first turn: sign at the North East Line gates, film frames",
+    "sure": "sure"
+   },
+   "C": {
+    "turns": "left 32 m, right 37 m, left 23 m",
+    "walk": 96,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "first turn: sign at the North East Line gates, film frames",
+    "sure": "sure"
+   },
+   "D": {
+    "turns": "right 13 m, right 12 m, left 36 m",
+    "walk": 64,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "first turn: sign at the North East Line gates, film frames",
+    "sure": "sure"
+   },
+   "E": {
+    "turns": "ahead 41 m, left 28 m",
+    "walk": 72,
+    "faces": "north",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "F": {
+    "turns": "ahead 58 m",
+    "walk": 61,
+    "faces": "west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "G": {
+    "turns": "ahead 33 m, left 20 m, right 3 m, left 4 m",
+    "walk": 64,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "H": {
+    "turns": "back 28 m, right 25 m, left 22 m, right 9 m",
+    "walk": 87,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "first turn: sign at the North East Line gates, film frames",
+    "sure": "sure"
+   }
+  },
+  "kovan": {
+   "A": {
+    "turns": "right 11 m, right 17 m, left 26 m",
+    "walk": 57,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "back 29 m, right 29 m",
+    "walk": 61,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "ahead 18 m, right 26 m",
+    "walk": 48,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "hougang": {
+   "A": {
+    "turns": "ahead 100 m, left 6 m, right 28 m",
+    "walk": 137,
+    "faces": "south",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 70 m",
+    "walk": 73,
+    "faces": "east",
+    "inside": 0.19,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "ahead 9 m, left 17 m, right 13 m, left 19 m",
+    "walk": 61,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "buangkok": {
+   "A": {
+    "turns": "back 21 m, right 11 m, right 19 m",
+    "walk": 54,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 23 m, left 19 m, right 6 m, right 19 m",
+    "walk": 71,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "back 25 m, left 10 m, right 18 m",
+    "walk": 56,
+    "faces": "north",
+    "inside": 0.38,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "sengkang": {
+   "A": {
+    "turns": "ahead 7 m, left 5 m",
+    "walk": 15,
+    "faces": "west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 12 m",
+    "walk": 15,
+    "faces": "east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "ahead 30 m",
+    "walk": 33,
+    "faces": "south",
+    "door": "mapped entrance",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "ahead 74 m",
+    "walk": 77,
+    "faces": "north",
+    "door": "mapped entrance",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   }
+  },
+  "punggol": {
+   "A": {
+    "turns": "ahead 10 m, left 10 m, right 11 m",
+    "walk": 35,
+    "faces": "north-east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "ahead 10 m, right 7 m, left 13 m",
+    "walk": 33,
+    "faces": "north-east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "ahead 10 m, left 7 m, right 30 m",
+    "walk": 51,
+    "faces": "south-west",
+    "door": "mapped house",
+    "evidence": "first turn: sign at the south gates, film frames",
+    "sure": "sure"
+   },
+   "D": {
+    "turns": "ahead 10 m, right 10 m, left 33 m",
+    "walk": 56,
+    "faces": "south-west",
+    "door": "mapped house",
+    "evidence": "first turn: sign at the south gates, film frames",
+    "sure": "sure"
+   }
+  },
+  "punggol-coast": {
+   "1": {
+    "turns": "back 15 m, right 5 m, left 18 m, right 9 m, right 5 m, left 50 m, left 10 m, right 17 m",
+    "walk": 130,
+    "floors": 1,
+    "faces": "west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "back 15 m, right 5 m, left 18 m, right 9 m, right 5 m, left 8 m, left 20 m, left 72 m, left 4 m",
+    "walk": 158,
+    "floors": 1,
+    "faces": "north",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "promenade": {
+   "A": {
+    "turns": "right 23 m, left 93 m, right 3 m, left 19 m",
+    "walk": 142,
+    "faces": "south-west",
+    "inside": 0.91,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 14 m, right 26 m, left 100 m",
+    "walk": 144,
+    "faces": "north-west",
+    "inside": 0.49,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passage",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "left 14 m, right 26 m, left 48 m, right 20 m, left 24 m",
+    "walk": 135,
+    "faces": "north-west",
+    "inside": 0.58,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passage",
+    "sure": "likely"
+   }
+  },
+  "nicoll-highway": {
+   "A": {
+    "turns": "left 15 m, right 5 m, right 21 m, left 7 m, left 9 m, right 19 m",
+    "walk": 79,
+    "floors": 1,
+    "faces": "north",
+    "inside": 0.63,
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 15 m, right 5 m, right 18 m, right 9 m, right 22 m, left 15 m, right 24 m, left 18 m",
+    "walk": 126,
+    "floors": 1,
+    "faces": "east",
+    "inside": 0.83,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "stadium": {
+   "A": {
+    "turns": "ahead 76 m, right 2 m",
+    "walk": 81,
+    "faces": "north-west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "ahead 68 m, left 3 m",
+    "walk": 73,
+    "faces": "north-west",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   }
+  },
+  "mountbatten": {
+   "A": {
+    "turns": "left 10 m, left 19 m, right 6 m, left 19 m",
+    "walk": 58,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "ahead 47 m, right 44 m",
+    "walk": 94,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "dakota": {
+   "A": {
+    "turns": "ahead 9 m, left 10 m, right 53 m, left 19 m",
+    "walk": 94,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 22 m, right 21 m",
+    "walk": 46,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "macpherson": {
+   "A": {
+    "turns": "ahead 15 m, right 18 m, right 63 m, right 2 m, left 7 m, left 19 m",
+    "walk": 126,
+    "floors": 1,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 10 m, left 57 m",
+    "walk": 70,
+    "faces": "east",
+    "inside": 0.67,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "ahead 24 m, right 10 m, left 21 m",
+    "walk": 58,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "ahead 15 m, right 23 m, left 9 m, left 20 m, right 55 m, left 79 m, left 41 m",
+    "walk": 244,
+    "floors": 1,
+    "faces": "south",
+    "inside": 0.99,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passage",
+    "sure": "likely"
+   },
+   "E": {
+    "turns": "ahead 15 m, right 23 m, left 9 m, left 20 m, right 55 m, right 59 m",
+    "walk": 183,
+    "floors": 1,
+    "faces": "north",
+    "inside": 0.89,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passage",
+    "sure": "likely"
+   }
+  },
+  "tai-seng": {
+   "A": {
+    "turns": "right 57 m, left 36 m, right 19 m",
+    "walk": 115,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 24 m, right 34 m, left 61 m",
+    "walk": 122,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "right 34 m, right 22 m",
+    "walk": 59,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "bartley": {
+   "A": {
+    "turns": "right 12 m, right 17 m, left 51 m",
+    "walk": 83,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "ahead 9 m, right 17 m, left 71 m",
+    "walk": 100,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "lorong-chuan": {
+   "A": {
+    "turns": "right 12 m, right 14 m, left 42 m",
+    "walk": 71,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "ahead 9 m, right 16 m, left 104 m",
+    "walk": 131,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "marymount": {
+   "A": {
+    "turns": "left 41 m",
+    "walk": 44,
+    "faces": "west",
+    "inside": 0.67,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 8 m, left 29 m, right 20 m, left 12 m, right 20 m, left 29 m",
+    "walk": 121,
+    "faces": "east",
+    "inside": 0.91,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "caldecott": {
+   "1": {
+    "turns": "right 10 m, right 9 m, left 19 m",
+    "walk": 41,
+    "faces": "south",
+    "inside": 0.54,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "right 19 m, left 5 m, right 12 m, left 25 m",
+    "walk": 64,
+    "faces": "north",
+    "inside": 0.53,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "3": {
+    "turns": "back 37 m, left 24 m, left 24 m",
+    "walk": 88,
+    "faces": "north",
+    "inside": 0.25,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "4": {
+    "turns": "right 13 m, left 45 m, right 26 m",
+    "walk": 87,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "botanic-gardens": {
+   "A": {
+    "turns": "left 24 m, right 23 m, right 20 m",
+    "walk": 70,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 13 m, right 9 m, right 6 m, left 19 m",
+    "walk": 50,
+    "faces": "east",
+    "inside": 0.19,
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "farrer-road": {
+   "A": {
+    "turns": "ahead 9 m, right 26 m, left 25 m",
+    "walk": 63,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "back 18 m, left 5 m, right 22 m",
+    "walk": 48,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "holland-village": {
+   "A": {
+    "turns": "left 11 m, left 22 m, right 38 m, left 46 m, right 20 m",
+    "walk": 140,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 11 m, left 22 m, right 38 m, left 41 m, right 48 m",
+    "walk": 163,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "left 11 m, left 22 m, right 38 m, left 41 m, right 21 m, left 35 m, right 49 m",
+    "walk": 220,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "one-north": {
+   "A": {
+    "turns": "ahead 15 m, right 15 m, right 74 m, right 17 m, left 41 m",
+    "walk": 165,
+    "floors": 1,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "direction: signs in the hall, film frames",
+    "sure": "sure"
+   },
+   "B": {
+    "turns": "ahead 15 m, right 21 m, left 26 m, left 7 m, right 44 m",
+    "walk": 116,
+    "floors": 1,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "direction: signs in the hall, film frames",
+    "sure": "sure"
+   },
+   "C": {
+    "turns": "right 9 m, right 6 m",
+    "walk": 19,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "direction: signs in the hall, film frames",
+    "sure": "sure"
+   },
+   "D": {
+    "turns": "ahead 15 m, right 21 m, left 30 m, right 25 m, left 5 m, left 30 m",
+    "walk": 129,
+    "floors": 1,
+    "faces": "north-west",
+    "inside": 0.7,
+    "door": "LTA point only",
+    "evidence": "direction: signs in the hall, film frames",
+    "sure": "sure"
+   }
+  },
+  "kent-ridge": {
+   "A": {
+    "turns": "left 3 m, right 27 m",
+    "walk": 33,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "walk described by a daily passenger; OpenStreetMap",
+    "sure": "sure"
+   },
+   "B": {
+    "turns": "left 104 m, right 39 m",
+    "walk": 146,
+    "floors": 1,
+    "faces": "south-west",
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passage and both flights",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "right 10 m",
+    "walk": 13,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "walk described by a daily passenger; OpenStreetMap",
+    "sure": "sure"
+   },
+   "D": {
+    "turns": "left 11 m, right 5 m",
+    "walk": 19,
+    "faces": "east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "E": {
+    "turns": "left 113 m",
+    "walk": 116,
+    "floors": 1,
+    "faces": "south-east",
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "haw-par-villa": {
+   "A": {
+    "turns": "right 61 m, left 33 m",
+    "walk": 97,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the whole walk",
+    "sure": "sure"
+   }
+  },
+  "pasir-panjang": {
+   "A": {
+    "turns": "ahead 50 m",
+    "walk": 53,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "labrador-park": {
+   "A": {
+    "turns": "left 38 m, right 6 m, right 20 m",
+    "walk": 67,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "telok-blangah": {
+   "A": {
+    "turns": "left 20 m, right 7 m, right 20 m",
+    "walk": 50,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "keppel": {
+   "1": {
+    "turns": "right 13 m, right 8 m, left 71 m",
+    "walk": 95,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "right 13 m, right 8 m, left 23 m, right 51 m, right 16 m, left 21 m",
+    "walk": 136,
+    "faces": "north-west",
+    "inside": 0.88,
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "3": {
+    "turns": "left 13 m, left 8 m, right 60 m",
+    "walk": 83,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "cantonment": {
+   "1": {
+    "turns": "ahead 8 m, left 5 m, left 34 m, left 37 m, right 82 m, left 55 m, right 9 m, left 16 m",
+    "walk": 250,
+    "floors": 1,
+    "faces": "south",
+    "inside": 0.98,
+    "door": "mapped entrance",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "ahead 8 m, left 5 m, left 34 m, left 37 m, right 66 m, right 152 m",
+    "walk": 305,
+    "floors": 1,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "ahead 8 m, left 5 m, left 34 m, left 43 m, left 53 m, left 38 m, right 161 m",
+    "walk": 345,
+    "floors": 1,
+    "faces": "east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   },
+   "4": {
+    "turns": "ahead 8 m, left 5 m, left 34 m, left 43 m, left 110 m",
+    "walk": 202,
+    "floors": 1,
+    "faces": "east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   }
+  },
+  "prince-edward-road": {
+   "1": {
+    "turns": "ahead 103 m, right 28 m, left 71 m, right 25 m, right 4 m, right 24 m",
+    "walk": 257,
+    "faces": "south-east",
+    "inside": 0.91,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "ahead 8 m, right 32 m",
+    "walk": 43,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "bayfront": {
+   "A": {
+    "turns": "left 98 m, left 32 m, right 18 m",
+    "walk": 151,
+    "faces": "south-west",
+    "inside": 0.98,
+    "door": "LTA point only",
+    "evidence": "first turn: boards over the gates, photo of 8 November 2023 and film",
+    "sure": "sure"
+   },
+   "B": {
+    "turns": "right 107 m, right 26 m",
+    "walk": 136,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "first turn: boards over the gates, photo of 8 November 2023 and film",
+    "sure": "sure"
+   },
+   "C": {
+    "turns": "right 100 m, right 20 m, left 15 m, left 48 m",
+    "walk": 186,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "first turn: boards over the gates, photo of 8 November 2023 and film",
+    "sure": "sure"
+   },
+   "D": {
+    "turns": "right 103 m, left 7 m",
+    "walk": 112,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "first turn: boards over the gates, photo of 8 November 2023 and film",
+    "sure": "sure"
+   }
+  },
+  "bras-basah": {
+   "A": {
+    "turns": "left 11 m, left 6 m, right 47 m, left 23 m",
+    "walk": 90,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 11 m, left 6 m, right 33 m, right 99 m, right 14 m",
+    "walk": 167,
+    "faces": "north-west",
+    "inside": 0.96,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "left 5 m, left 14 m",
+    "walk": 22,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "ahead 21 m, left 7 m, right 11 m, right 17 m, left 27 m",
+    "walk": 86,
+    "faces": "north-west",
+    "inside": 0.96,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "E": {
+    "turns": "ahead 25 m, right 31 m",
+    "walk": 59,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "esplanade": {
+   "A": {
+    "turns": "right 10 m, right 5 m, right 18 m, right 11 m, right 56 m, left 70 m",
+    "walk": 172,
+    "floors": 1,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 10 m, right 5 m, right 18 m, right 11 m, right 58 m, right 4 m, left 11 m, left 8 m, right 4 m",
+    "walk": 131,
+    "floors": 1,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "21 m from the official station map: agrees within the 9 m shift of this map"
+   },
+   "C": {
+    "turns": "right 10 m, right 5 m, right 18 m, right 11 m, right 58 m, right 32 m, right 7 m, right 19 m",
+    "walk": 162,
+    "floors": 1,
+    "faces": "north-east",
+    "inside": 0.97,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "right 10 m, right 5 m, right 18 m, right 11 m, right 58 m, right 28 m, left 7 m, right 12 m, right 7 m, left 4 m",
+    "walk": 163,
+    "floors": 1,
+    "faces": "south-west",
+    "inside": 0.87,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess",
+    "map": "18 m from the official station map: agrees within the 9 m shift of this map"
+   },
+   "E": {
+    "turns": "right 10 m, right 5 m, right 22 m, left 32 m, left 7 m, left 19 m",
+    "walk": 97,
+    "floors": 1,
+    "faces": "north-east",
+    "inside": 0.9,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess",
+    "map": "29 m from the official station map: the end of the passage. The mapped house has its stairs coming back towards the station: kept, but which end is the door is a guess"
+   },
+   "F": {
+    "turns": "ahead 17 m, right 23 m, left 33 m",
+    "walk": 77,
+    "faces": "north-west",
+    "inside": 0.93,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages; map: official station map",
+    "sure": "likely"
+   },
+   "G": {
+    "turns": "right 10 m, right 5 m, right 18 m, right 11 m, right 4 m, left 7 m, left 120 m, left 3 m, right 4 m",
+    "walk": 184,
+    "floors": 1,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely",
+    "map": "15 m from the official station map: on the side of Beach Road, as on OpenStreetMap: moved there"
+   }
+  },
+  "bukit-panjang": {
+   "A-4": {
+    "turns": "right 14 m, right 28 m, right 2 m",
+    "walk": 47,
+    "faces": "south",
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "A1": {
+    "turns": "left 15 m, left 15 m, right 8 m, right 12 m, left 16 m, left 4 m, right 24 m",
+    "walk": 98,
+    "floors": 1,
+    "faces": "north-west",
+    "inside": 0.44,
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "A2": {
+    "turns": "left 15 m, left 15 m, right 8 m, right 12 m, left 16 m, left 22 m, left 7 m, left 18 m",
+    "walk": 117,
+    "floors": 1,
+    "faces": "north-east",
+    "inside": 0.62,
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 15 m, left 15 m, right 8 m, right 12 m, left 16 m, left 18 m, right 28 m, left 42 m, left 15 m, right 20 m",
+    "walk": 192,
+    "floors": 1,
+    "faces": "south-west",
+    "inside": 0.8,
+    "door": "mapped house",
+    "evidence": "map: door; map: official station map",
+    "sure": "likely"
+   },
+   "B-2": {
+    "turns": "left 14 m, left 36 m, left 6 m",
+    "walk": 59,
+    "faces": "north",
+    "door": "LTA point only",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "left 17 m, right 2 m",
+    "walk": 22,
+    "faces": "north",
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: official station map",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "right 19 m, left 3 m",
+    "walk": 25,
+    "faces": "north",
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess",
+    "map": "12 m from the official station map"
+   },
+   "DTL-D": {
+    "turns": "left 15 m, left 15 m, right 8 m, right 8 m, right 21 m, left 31 m",
+    "walk": 102,
+    "floors": 1,
+    "faces": "east",
+    "inside": 0.34,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "cashew": {
+   "A": {
+    "turns": "ahead 8 m, right 24 m, left 32 m, left 18 m",
+    "walk": 86,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "hillview": {
+   "A": {
+    "turns": "right 17 m, right 30 m, left 7 m, left 21 m",
+    "walk": 78,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 15 m, left 40 m, right 6 m, left 24 m",
+    "walk": 88,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "hume": {
+   "1": {
+    "turns": "left 10 m, left 16 m, right 42 m",
+    "walk": 72,
+    "faces": "north",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "left 10 m, left 31 m, right 19 m",
+    "walk": 63,
+    "faces": "north",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "beauty-world": {
+   "A": {
+    "turns": "left 25 m, left 75 m, right 5 m, left 22 m",
+    "walk": 129,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "photo of the board at the gates",
+    "sure": "sure"
+   },
+   "B": {
+    "turns": "right 16 m, right 82 m, left 9 m, right 31 m",
+    "walk": 140,
+    "faces": "north",
+    "inside": 0.95,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "photo of the board at the gates",
+    "sure": "sure"
+   },
+   "C": {
+    "turns": "left 17 m, right 92 m, right 79 m",
+    "walk": 191,
+    "faces": "west",
+    "inside": 0.99,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "rider; photo of the board at the gates; map: outline",
+    "sure": "sure"
+   },
+   "D": {
+    "turns": "left 17 m, right 7 m, left 14 m",
+    "walk": 41,
+    "faces": "east",
+    "inside": 0.93,
+    "door": "mapped entrance",
+    "evidence": "rider; photo of the board at the gates; map: outline",
+    "sure": "sure"
+   }
+  },
+  "king-albert-park": {
+   "A": {
+    "turns": "left 13 m, left 18 m, right 17 m, right 19 m, left 35 m, right 34 m, right 24 m",
+    "walk": 163,
+    "floors": 1,
+    "faces": "north",
+    "inside": 0.99,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 13 m, left 18 m, right 17 m, right 43 m, right 76 m, right 15 m",
+    "walk": 185,
+    "floors": 1,
+    "faces": "east",
+    "inside": 0.8,
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "sixth-avenue": {
+   "A": {
+    "turns": "ahead 8 m, right 5 m, left 21 m, left 27 m, left 23 m, right 7 m, right 19 m",
+    "walk": 112,
+    "floors": 1,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "ahead 8 m, right 5 m, left 21 m, left 27 m, left 21 m, left 86 m, left 13 m",
+    "walk": 184,
+    "floors": 1,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "tan-kah-kee": {
+   "A": {
+    "turns": "left 13 m, left 5 m, right 18 m, right 9 m, right 23 m, left 50 m, right 10 m, left 7 m, left 18 m",
+    "walk": 155,
+    "floors": 1,
+    "faces": "north-east",
+    "inside": 0.82,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 13 m, left 5 m, right 18 m, right 9 m, right 23 m, left 50 m, left 13 m, left 75 m, left 13 m",
+    "walk": 221,
+    "floors": 1,
+    "faces": "north-west",
+    "inside": 0.57,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "stevens": {
+   "1": {
+    "turns": "right 31 m, left 22 m",
+    "walk": 56,
+    "faces": "north",
+    "inside": 0.3,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "ahead 62 m, left 42 m, left 6 m, left 24 m",
+    "walk": 137,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "left 12 m, left 35 m, right 38 m",
+    "walk": 88,
+    "faces": "west",
+    "inside": 0.88,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "4": {
+    "turns": "left 19 m, right 44 m, left 7 m, right 32 m, left 20 m, right 38 m",
+    "walk": 162,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "5": {
+    "turns": "left 19 m, right 44 m, left 7 m, right 36 m, right 37 m",
+    "walk": 145,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "rochor": {
+   "A": {
+    "turns": "left 12 m, left 18 m, right 9 m, right 5 m, left 31 m, right 19 m, left 13 m, left 19 m",
+    "walk": 128,
+    "floors": 1,
+    "faces": "north",
+    "inside": 0.4,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 12 m, left 18 m, right 9 m, right 5 m, left 27 m, left 11 m, right 20 m, left 63 m, right 12 m, left 4 m, left 17 m",
+    "walk": 201,
+    "floors": 1,
+    "faces": "north-west",
+    "inside": 0.58,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "downtown": {
+   "A": {
+    "turns": "back 20 m, left 5 m, left 20 m",
+    "walk": 48,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "back 33 m, left 4 m",
+    "walk": 40,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "C": {
+    "turns": "back 28 m, right 15 m, right 20 m",
+    "walk": 65,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "right 15 m, right 4 m, left 4 m",
+    "walk": 26,
+    "faces": "south-west",
+    "inside": 0.87,
+    "door": "mapped entrance",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "E": {
+    "turns": "right 15 m, right 70 m",
+    "walk": 87,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "F": {
+    "turns": "ahead 26 m",
+    "walk": 29,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "G": {
+    "turns": "ahead 19 m, left 18 m, right 7 m",
+    "walk": 46,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "telok-ayer": {
+   "A": {
+    "turns": "right 33 m, left 14 m, left 19 m",
+    "walk": 69,
+    "faces": "north-east",
+    "inside": 0.75,
+    "door": "mapped entrance",
+    "evidence": "first turn: boards outside the gates, film",
+    "sure": "sure"
+   },
+   "B": {
+    "turns": "left 37 m",
+    "walk": 40,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "first turn: boards outside the gates, film",
+    "sure": "sure"
+   },
+   "C": {
+    "turns": "left 34 m, right 16 m, right 17 m",
+    "walk": 71,
+    "faces": "south-west",
+    "inside": 0.68,
+    "door": "mapped entrance",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "right 31 m, left 6 m, left 20 m",
+    "walk": 60,
+    "faces": "south-west",
+    "inside": 0,
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "E": {
+    "turns": "ahead 63 m",
+    "walk": 66,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "fort-canning": {
+   "A": {
+    "turns": "right 5 m, right 5 m, right 20 m",
+    "walk": 34,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 13 m, left 72 m, left 27 m",
+    "walk": 115,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "bencoolen": {
+   "A": {
+    "turns": "ahead 8 m, left 5 m, left 24 m, left 5 m, right 90 m, right 37 m, right 6 m, right 19 m",
+    "walk": 197,
+    "floors": 1,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "ahead 8 m, left 5 m, left 24 m, left 5 m, right 4 m, left 15 m, left 72 m, right 4 m, left 25 m",
+    "walk": 165,
+    "floors": 1,
+    "faces": "south-west",
+    "inside": 0.98,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "ahead 8 m, left 5 m, left 24 m, left 5 m, right 4 m, left 15 m, left 68 m, left 23 m, right 92 m, right 18 m",
+    "walk": 264,
+    "floors": 1,
+    "faces": "north-west",
+    "inside": 0.95,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "jalan-besar": {
+   "A": {
+    "turns": "left 13 m, left 55 m, left 4 m, right 44 m, left 44 m, left 5 m, left 18 m",
+    "walk": 185,
+    "floors": 1,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 13 m, left 18 m, right 9 m, right 5 m, left 28 m",
+    "walk": 75,
+    "floors": 1,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "bendemeer": {
+   "A": {
+    "turns": "ahead 17 m, right 19 m, right 24 m, right 37 m, right 4 m, right 17 m",
+    "walk": 121,
+    "floors": 1,
+    "faces": "south-east",
+    "inside": 0.93,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "ahead 17 m, right 19 m, right 11 m, left 25 m, left 26 m",
+    "walk": 101,
+    "floors": 1,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   }
+  },
+  "geylang-bahru": {
+   "A": {
+    "turns": "left 11 m, right 17 m, right 11 m, right 5 m, left 22 m, left 18 m",
+    "walk": 88,
+    "floors": 1,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 11 m, right 17 m, right 11 m, right 10 m, right 21 m",
+    "walk": 73,
+    "floors": 1,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "mattar": {
+   "A": {
+    "turns": "left 14 m, left 18 m, right 12 m, right 15 m, right 9 m, left 20 m, right 8 m, left 18 m, right 19 m",
+    "walk": 136,
+    "floors": 1,
+    "faces": "north-east",
+    "inside": 0.72,
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 14 m, left 18 m, right 12 m, right 15 m, right 9 m, left 20 m, right 8 m, left 4 m, right 22 m, right 119 m, right 25 m, left 18 m",
+    "walk": 286,
+    "floors": 1,
+    "faces": "south-east",
+    "inside": 0.89,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "ubi": {
+   "A": {
+    "turns": "left 14 m, left 8 m, left 4 m, right 45 m, right 21 m, left 31 m",
+    "walk": 125,
+    "faces": "north-east",
+    "inside": 0.9,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "ahead 23 m, right 11 m, left 30 m",
+    "walk": 67,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "first turn: board over the gates, photo",
+    "sure": "sure"
+   }
+  },
+  "kaki-bukit": {
+   "A": {
+    "turns": "right 9 m, left 24 m, left 39 m, right 40 m",
+    "walk": 114,
+    "floors": 1,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 9 m, left 17 m, right 11 m, right 39 m, right 8 m, right 19 m",
+    "walk": 106,
+    "floors": 1,
+    "faces": "east",
+    "inside": 0.78,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "bedok-north": {
+   "A": {
+    "turns": "right 9 m, right 22 m, left 7 m, left 9 m, right 25 m, right 20 m",
+    "walk": 96,
+    "floors": 1,
+    "faces": "east",
+    "inside": 0.69,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 9 m, right 197 m, right 7 m, right 16 m",
+    "walk": 231,
+    "floors": 1,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "right 9 m, right 19 m, right 40 m, right 19 m",
+    "walk": 90,
+    "floors": 1,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   }
+  },
+  "bedok-reservoir": {
+   "A": {
+    "turns": "ahead 8 m, right 5 m, left 18 m, right 27 m, left 22 m",
+    "walk": 81,
+    "floors": 1,
+    "faces": "east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "ahead 8 m, right 5 m, left 18 m, right 15 m, left 97 m, left 3 m, right 8 m, left 9 m, left 19 m",
+    "walk": 183,
+    "floors": 1,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "tampines-west": {
+   "A": {
+    "turns": "right 10 m, right 72 m",
+    "walk": 85,
+    "faces": "north",
+    "inside": 0.89,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 66 m",
+    "walk": 69,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "tampines-east": {
+   "A": {
+    "turns": "left 24 m, left 94 m",
+    "walk": 120,
+    "faces": "west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 61 m, right 23 m",
+    "walk": 88,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "right 38 m, left 40 m, right 35 m",
+    "walk": 117,
+    "faces": "south",
+    "inside": 0.91,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "left 19 m, right 40 m, left 76 m",
+    "walk": 138,
+    "faces": "north",
+    "inside": 0.9,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "upper-changi": {
+   "A-2": {
+    "turns": "left 11 m, left 5 m, left 60 m, left 60 m, right 8 m, right 20 m",
+    "walk": 167,
+    "floors": 1,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "left 11 m, left 5 m, left 27 m, right 17 m, right 57 m",
+    "walk": 119,
+    "floors": 1,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "C": {
+    "turns": "left 11 m, left 5 m, left 60 m, left 4 m, right 65 m, right 10 m, right 19 m",
+    "walk": 176,
+    "floors": 1,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "D": {
+    "turns": "left 11 m, left 5 m, left 27 m, right 17 m, right 33 m, right 39 m, left 38 m, right 10 m, left 21 m",
+    "walk": 203,
+    "floors": 1,
+    "faces": "south",
+    "inside": 0.96,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "E": {
+    "turns": "left 11 m, left 5 m, left 27 m, right 17 m, right 33 m, right 39 m, left 32 m, left 89 m, left 2 m, right 4 m",
+    "walk": 261,
+    "floors": 1,
+    "faces": "east",
+    "inside": 0.86,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "xilin": {
+   "1": {
+    "turns": "ahead 34 m, right 40 m, right 21 m, left 23 m",
+    "walk": 122,
+    "faces": "west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "ahead 34 m, right 40 m, right 14 m, left 24 m, right 68 m",
+    "walk": 183,
+    "faces": "north",
+    "inside": 0.79,
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "3": {
+    "turns": "left 13 m, left 7 m, left 3 m, right 26 m, right 43 m",
+    "walk": 95,
+    "faces": "east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "sungei-bedok": {
+   "1": {
+    "turns": "ahead 161 m, left 16 m, right 32 m",
+    "walk": 212,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "ahead 148 m, right 41 m, left 48 m",
+    "walk": 241,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "3": {
+    "turns": "ahead 49 m, left 49 m, right 6 m, right 22 m",
+    "walk": 130,
+    "faces": "south-east",
+    "inside": 0.83,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "woodlands-north": {
+   "1": {
+    "turns": "right 52 m",
+    "walk": 55,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "ahead 28 m, left 29 m",
+    "walk": 60,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "woodlands-south": {
+   "1": {
+    "turns": "ahead 39 m, left 33 m, right 11 m, right 23 m",
+    "walk": 109,
+    "faces": "north-east",
+    "inside": 0.73,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "ahead 35 m, right 26 m, left 34 m",
+    "walk": 98,
+    "faces": "north-west",
+    "inside": 0.97,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "ahead 32 m, left 69 m, right 4 m, right 24 m",
+    "walk": 131,
+    "faces": "south",
+    "inside": 0.78,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "4": {
+    "turns": "ahead 67 m, right 17 m, left 10 m, right 4 m, right 22 m",
+    "walk": 124,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "5": {
+    "turns": "ahead 57 m, right 72 m, left 14 m, right 20 m, left 10 m, right 26 m, left 4 m",
+    "walk": 206,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "springleaf": {
+   "1": {
+    "turns": "right 12 m, right 5 m, left 59 m, right 8 m, right 21 m",
+    "walk": 107,
+    "faces": "south",
+    "inside": 0.72,
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "ahead 33 m, left 19 m, left 26 m",
+    "walk": 80,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "ahead 18 m, right 82 m, left 7 m, left 31 m",
+    "walk": 141,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "lentor": {
+   "1": {
+    "turns": "ahead 96 m, left 66 m, right 15 m, right 22 m",
+    "walk": 202,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "ahead 100 m, right 33 m, left 11 m, left 21 m",
+    "walk": 167,
+    "faces": "south-west",
+    "inside": 0.96,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "right 13 m, left 31 m, left 31 m, right 4 m, left 33 m",
+    "walk": 115,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "4": {
+    "turns": "right 13 m, left 31 m, right 52 m, left 44 m, right 12 m, left 68 m, left 2 m, left 37 m",
+    "walk": 261,
+    "faces": "north",
+    "inside": 0.83,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "5": {
+    "turns": "right 13 m, left 38 m, right 34 m",
+    "walk": 88,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "mayflower": {
+   "1": {
+    "turns": "left 25 m, right 11 m, right 40 m",
+    "walk": 79,
+    "faces": "north",
+    "inside": 0.2,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "right 131 m, left 6 m, right 67 m, right 10 m, right 56 m",
+    "walk": 273,
+    "faces": "south",
+    "inside": 0.63,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "3": {
+    "turns": "right 131 m, left 6 m, right 44 m, right 52 m, right 52 m",
+    "walk": 289,
+    "faces": "south",
+    "inside": 0.57,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "4": {
+    "turns": "left 136 m, left 25 m",
+    "walk": 165,
+    "faces": "east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "5": {
+    "turns": "left 129 m, left 21 m, right 33 m, left 11 m, right 47 m",
+    "walk": 244,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "6": {
+    "turns": "left 125 m, right 31 m, left 21 m, left 14 m, right 51 m, left 11 m, right 22 m",
+    "walk": 277,
+    "faces": "south",
+    "inside": 0.97,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "7": {
+    "turns": "left 132 m, right 10 m, left 7 m, right 26 m",
+    "walk": 177,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "bright-hill": {
+   "1": {
+    "turns": "ahead 17 m, right 20 m",
+    "walk": 40,
+    "faces": "south",
+    "inside": 0.81,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "ahead 16 m, left 53 m, left 5 m, left 22 m",
+    "walk": 99,
+    "faces": "north",
+    "inside": 0.86,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "3": {
+    "turns": "ahead 16 m, left 4 m, right 73 m, right 4 m, left 68 m, left 71 m, right 3 m, right 30 m",
+    "walk": 272,
+    "faces": "west",
+    "inside": 0.89,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "4": {
+    "turns": "ahead 16 m, left 4 m, right 73 m, right 65 m, left 30 m",
+    "walk": 191,
+    "faces": "south-west",
+    "inside": 0.75,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "upper-thomson": {
+   "1": {
+    "turns": "ahead 56 m, left 38 m, right 27 m, right 3 m, right 30 m",
+    "walk": 156,
+    "faces": "east",
+    "inside": 0.57,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "direction: signs in the hall, film frames",
+    "sure": "sure"
+   },
+   "2": {
+    "turns": "ahead 56 m, left 4 m, right 7 m, right 16 m, left 16 m, right 13 m, left 16 m, right 13 m, left 14 m, right 39 m",
+    "walk": 197,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "direction: signs in the hall, film frames",
+    "sure": "sure"
+   },
+   "3": {
+    "turns": "ahead 93 m, left 7 m, right 18 m, left 21 m",
+    "walk": 142,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "direction: signs in the hall, film frames",
+    "sure": "sure"
+   },
+   "4": {
+    "turns": "ahead 89 m, right 36 m, left 25 m, right 5 m, left 21 m",
+    "walk": 178,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "direction: signs in the hall, film frames",
+    "sure": "sure"
+   },
+   "5": {
+    "turns": "left 12 m, left 41 m",
+    "walk": 55,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "direction: signs in the hall, film frames",
+    "sure": "sure"
+   }
+  },
+  "napier": {
+   "1": {
+    "turns": "left 15 m, right 49 m",
+    "walk": 67,
+    "faces": "east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "right 46 m, left 34 m, right 5 m, left 21 m",
+    "walk": 109,
+    "faces": "east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "orchard-boulevard": {
+   "1": {
+    "turns": "right 51 m, right 7 m, left 27 m, right 5 m, left 23 m, right 15 m, left 50 m, right 6 m, right 22 m",
+    "walk": 209,
+    "faces": "south",
+    "inside": 0.98,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "back 14 m, left 4 m, right 38 m",
+    "walk": 59,
+    "faces": "west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "great-world": {
+   "1": {
+    "turns": "ahead 103 m, left 18 m, right 7 m, right 24 m",
+    "walk": 155,
+    "faces": "south-west",
+    "inside": 0.97,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "ahead 77 m, right 105 m, left 37 m, right 18 m, left 22 m",
+    "walk": 263,
+    "faces": "south-east",
+    "inside": 0.96,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "ahead 77 m, right 98 m, right 70 m",
+    "walk": 248,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   },
+   "4": {
+    "turns": "ahead 95 m, left 24 m, right 32 m",
+    "walk": 154,
+    "faces": "north",
+    "inside": 0.81,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "5": {
+    "turns": "ahead 91 m, right 14 m, left 48 m, right 7 m, left 36 m",
+    "walk": 199,
+    "faces": "north",
+    "inside": 0.97,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "6": {
+    "turns": "ahead 77 m, right 98 m, right 44 m, left 6 m, left 46 m, right 4 m",
+    "walk": 278,
+    "faces": "west",
+    "inside": 0.84,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "havelock": {
+   "1": {
+    "turns": "ahead 57 m, right 4 m, left 17 m, left 19 m, right 15 m, left 11 m, right 37 m",
+    "walk": 164,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "ahead 57 m, right 12 m, left 39 m",
+    "walk": 112,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "left 11 m, left 15 m, right 47 m",
+    "walk": 76,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "4": {
+    "turns": "ahead 16 m, left 6 m, right 118 m, right 4 m, left 7 m, left 4 m, right 68 m, right 56 m, right 23 m",
+    "walk": 305,
+    "faces": "south",
+    "inside": 0.99,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "5": {
+    "turns": "ahead 16 m, left 6 m, right 118 m, right 50 m",
+    "walk": 192,
+    "faces": "east",
+    "inside": 0.87,
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "maxwell": {
+   "1": {
+    "turns": "ahead 16 m, left 38 m, right 22 m",
+    "walk": 79,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "ahead 16 m, left 13 m, right 81 m, left 2 m, left 24 m",
+    "walk": 139,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "ahead 48 m",
+    "walk": 51,
+    "faces": "west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   }
+  },
+  "shenton-way": {
+   "1": {
+    "turns": "ahead 49 m, left 32 m, right 64 m, left 31 m",
+    "walk": 179,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "ahead 53 m, right 34 m",
+    "walk": 90,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "ahead 22 m, left 22 m, left 28 m",
+    "walk": 75,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "4": {
+    "turns": "ahead 49 m, left 27 m, left 24 m, right 4 m",
+    "walk": 106,
+    "faces": "north",
+    "inside": 0.96,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "5": {
+    "turns": "ahead 49 m, left 32 m, right 60 m, right 7 m, left 16 m, left 7 m, right 4 m",
+    "walk": 178,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "6": {
+    "turns": "ahead 22 m, left 8 m, right 12 m",
+    "walk": 45,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped entrance",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "gardens-by-the-bay": {
+   "1": {
+    "turns": "ahead 93 m, left 5 m, right 24 m, right 7 m, right 20 m",
+    "walk": 152,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "ahead 24 m, left 24 m",
+    "walk": 51,
+    "faces": "south-east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "3": {
+    "turns": "ahead 17 m, right 8 m, left 78 m, right 13 m, left 26 m",
+    "walk": 146,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "tanjong-rhu": {
+   "1": {
+    "turns": "left 51 m, left 12 m, left 30 m",
+    "walk": 96,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "right 51 m, right 10 m, left 30 m, right 24 m, left 6 m, left 19 m",
+    "walk": 143,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "katong-park": {
+   "1": {
+    "turns": "right 11 m, right 13 m, left 4 m, right 16 m, left 26 m",
+    "walk": 74,
+    "faces": "east",
+    "inside": 0.63,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "right 11 m, right 6 m, left 100 m, right 15 m, left 21 m, right 7 m, right 21 m",
+    "walk": 184,
+    "faces": "east",
+    "inside": 0.83,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "tanjong-katong": {
+   "1": {
+    "turns": "right 15 m, left 8 m, left 27 m",
+    "walk": 53,
+    "faces": "south",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "back 28 m, right 32 m, right 5 m, right 22 m",
+    "walk": 90,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "left 106 m",
+    "walk": 109,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "marine-parade": {
+   "1": {
+    "turns": "right 14 m, left 15 m, left 19 m, right 4 m, left 82 m, left 29 m",
+    "walk": 166,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "right 14 m, left 20 m, right 16 m, left 24 m",
+    "walk": 76,
+    "faces": "south-west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "ahead 26 m, left 24 m",
+    "walk": 53,
+    "faces": "north-west",
+    "inside": 1,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "4": {
+    "turns": "ahead 19 m, right 9 m, left 186 m, left 23 m, right 26 m",
+    "walk": 266,
+    "faces": "north-east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "5": {
+    "turns": "ahead 19 m, right 9 m, left 190 m, right 3 m, left 168 m, right 10 m, left 52 m, left 34 m",
+    "walk": 489,
+    "faces": "south-east",
+    "inside": 0.94,
+    "door": "LTA point only",
+    "evidence": "map: outline of the passages",
+    "sure": "guess"
+   },
+   "6": {
+    "turns": "ahead 19 m, right 9 m, left 190 m, right 42 m, left 7 m, left 23 m",
+    "walk": 293,
+    "faces": "north-west",
+    "inside": 0.89,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "marine-terrace": {
+   "1": {
+    "turns": "ahead 68 m, left 35 m, right 6 m, right 22 m",
+    "walk": 135,
+    "faces": "north",
+    "inside": 0.85,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door",
+    "sure": "guess"
+   },
+   "2": {
+    "turns": "ahead 61 m, right 18 m, left 202 m, left 43 m, right 20 m, left 25 m",
+    "walk": 372,
+    "faces": "south",
+    "inside": 0.98,
+    "door": "mapped house",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "ahead 61 m, right 18 m, left 206 m, right 14 m, left 20 m, right 26 m, left 7 m, left 27 m",
+    "walk": 382,
+    "faces": "south",
+    "inside": 0.91,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "4": {
+    "turns": "ahead 61 m, right 25 m, left 26 m",
+    "walk": 115,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "5": {
+    "turns": "right 14 m, left 40 m, left 30 m, right 40 m",
+    "walk": 126,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "6": {
+    "turns": "right 14 m, left 44 m, right 28 m",
+    "walk": 89,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "siglap": {
+   "1": {
+    "turns": "ahead 48 m, left 21 m, right 9 m, left 45 m",
+    "walk": 127,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "right 11 m, right 13 m, left 37 m",
+    "walk": 64,
+    "faces": "west",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "ahead 142 m, right 4 m, left 35 m, left 18 m, right 14 m, left 10 m, right 40 m, left 7 m, left 25 m",
+    "walk": 297,
+    "faces": "west",
+    "inside": 0.91,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "4": {
+    "turns": "ahead 142 m, right 14 m, left 25 m",
+    "walk": 184,
+    "faces": "east",
+    "inside": 0.97,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   }
+  },
+  "bayshore": {
+   "1": {
+    "turns": "ahead 89 m, left 49 m, left 9 m, right 50 m",
+    "walk": 201,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "ahead 89 m, left 53 m, right 46 m, right 31 m",
+    "walk": 222,
+    "faces": "north",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "ahead 85 m, right 22 m, left 4 m, right 54 m, right 8 m, left 46 m, right 10 m, right 21 m",
+    "walk": 253,
+    "faces": "south",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "4": {
+    "turns": "ahead 26 m, left 27 m, right 37 m",
+    "walk": 93,
+    "faces": "east",
+    "inside": 1,
+    "door": "mapped house, stairs or path, read by hand",
+    "evidence": "map: door; map: outline of the passages",
+    "sure": "likely"
+   },
+   "5": {
+    "turns": "right 30 m, left 45 m",
+    "walk": 78,
+    "faces": "east",
+    "inside": 0.27,
+    "door": "mapped house",
+    "evidence": "map: door",
+    "sure": "guess"
+   }
+  },
+  "bedok-south": {
+   "1": {
+    "turns": "left 23 m, left 94 m, back 5 m, back 33 m",
+    "walk": 158,
+    "faces": "east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   },
+   "2": {
+    "turns": "left 10 m, right 49 m, left 95 m, left 82 m",
+    "walk": 239,
+    "faces": "east",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   },
+   "3": {
+    "turns": "left 10 m, right 49 m, left 89 m, right 18 m, right 68 m",
+    "walk": 237,
+    "faces": "west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   },
+   "4": {
+    "turns": "right 9 m, right 16 m, left 98 m, left 51 m",
+    "walk": 177,
+    "faces": "west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   },
+   "5": {
+    "turns": "right 9 m, right 16 m, left 160 m, left 34 m",
+    "walk": 222,
+    "faces": "west",
+    "inside": 1,
+    "door": "LTA point only",
+    "evidence": "map: the passages on the wall map of the station and in the outline",
+    "sure": "likely"
+   }
+  },
+  "south-view": {
+   "A": {
+    "turns": "left 5 m, right 3 m",
+    "walk": 10,
+    "faces": "north-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "keat-hong": {
+   "A": {
+    "turns": "right 5 m, left 6 m",
+    "walk": 15,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "teck-whye": {
+   "A": {
+    "turns": "right 7 m, left 4 m, right 4 m",
+    "walk": 18,
+    "faces": "south",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "phoenix": {
+   "A": {
+    "turns": "right 7 m, left 9 m",
+    "walk": 20,
+    "faces": "south",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "petir": {
+   "A": {
+    "turns": "right 6 m, left 6 m",
+    "walk": 15,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "pending": {
+   "A": {
+    "turns": "left 4 m, right 3 m",
+    "walk": 9,
+    "faces": "north-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "bangkit": {
+   "A": {
+    "turns": "right 7 m, left 3 m",
+    "walk": 12,
+    "faces": "south",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "fajar": {
+   "A": {
+    "turns": "right 7 m, left 7 m",
+    "walk": 17,
+    "faces": "south-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "segar": {
+   "A": {
+    "turns": "left 8 m, right 3 m",
+    "walk": 13,
+    "faces": "north-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "jelapang": {
+   "A": {
+    "turns": "right 5 m, left 4 m",
+    "walk": 11,
+    "faces": "north-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "senja": {
+   "A": {
+    "turns": "right 5 m, left 4 m",
+    "walk": 12,
+    "faces": "south-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "compassvale": {
+   "A": {
+    "turns": "left 11 m, left 32 m",
+    "walk": 46,
+    "faces": "east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 12 m, right 27 m",
+    "walk": 42,
+    "faces": "east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "rumbia": {
+   "A": {
+    "turns": "left 13 m, left 19 m",
+    "walk": 35,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 12 m, right 17 m",
+    "walk": 32,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "bakau": {
+   "A": {
+    "turns": "left 13 m, left 7 m, right 4 m, right 17 m",
+    "walk": 44,
+    "faces": "north-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 14 m, right 17 m",
+    "walk": 35,
+    "faces": "south-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "kangkar": {
+   "A": {
+    "turns": "left 7 m, right 11 m, left 7 m, left 17 m",
+    "walk": 45,
+    "faces": "south-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 17 m, right 24 m",
+    "walk": 44,
+    "faces": "south-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "ranggung": {
+   "A": {
+    "turns": "left 14 m, left 4 m, right 4 m, right 17 m",
+    "walk": 42,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 13 m, right 6 m, left 4 m, left 17 m",
+    "walk": 43,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "cheng-lim": {
+   "A": {
+    "turns": "left 14 m, left 21 m",
+    "walk": 38,
+    "faces": "west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 17 m, right 22 m",
+    "walk": 42,
+    "faces": "west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "farmway": {
+   "A": {
+    "turns": "left 12 m, left 7 m, right 5 m, right 18 m",
+    "walk": 44,
+    "faces": "east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 12 m, right 17 m",
+    "walk": 32,
+    "faces": "west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "kupang": {
+   "A": {
+    "turns": "left 14 m, left 16 m",
+    "walk": 33,
+    "faces": "west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 11 m, right 18 m",
+    "walk": 32,
+    "faces": "west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "thanggam": {
+   "A": {
+    "turns": "left 11 m, left 22 m",
+    "walk": 36,
+    "faces": "south",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 11 m, right 20 m",
+    "walk": 34,
+    "faces": "south",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "fernvale": {
+   "A": {
+    "turns": "right 10 m, left 4 m, right 3 m",
+    "walk": 20,
+    "faces": "north-east",
+    "door": "mapped house",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "guess"
+   }
+  },
+  "layar": {
+   "A": {
+    "turns": "left 11 m, left 31 m",
+    "walk": 45,
+    "faces": "east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 17 m, right 28 m",
+    "walk": 47,
+    "faces": "east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "tongkang": {
+   "A": {
+    "turns": "left 13 m, left 32 m",
+    "walk": 48,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 12 m, right 30 m",
+    "walk": 45,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "renjong": {
+   "A": {
+    "turns": "left 12 m, left 10 m, right 5 m, right 18 m",
+    "walk": 48,
+    "faces": "west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 12 m, right 12 m, left 4 m, left 17 m",
+    "walk": 48,
+    "faces": "west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "cove": {
+   "A": {
+    "turns": "left 15 m, left 34 m",
+    "walk": 52,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 13 m, right 54 m",
+    "walk": 70,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "meridian": {
+   "A": {
+    "turns": "left 14 m, left 31 m",
+    "walk": 48,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 10 m, right 22 m, left 4 m, left 18 m",
+    "walk": 57,
+    "faces": "north-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "coral-edge": {
+   "A": {
+    "turns": "left 15 m, left 18 m",
+    "walk": 36,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 11 m, right 17 m",
+    "walk": 31,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "riviera": {
+   "A": {
+    "turns": "left 13 m, left 17 m, right 5 m, right 18 m",
+    "walk": 56,
+    "faces": "south-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 18 m, right 19 m, left 5 m, left 16 m",
+    "walk": 60,
+    "faces": "south-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "kadaloor": {
+   "A": {
+    "turns": "left 15 m, left 36 m",
+    "walk": 54,
+    "faces": "north-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 11 m, right 27 m, left 4 m, left 17 m",
+    "walk": 63,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "oasis": {
+   "A": {
+    "turns": "left 15 m, left 33 m",
+    "walk": 51,
+    "faces": "north-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 12 m, right 24 m, left 4 m, left 17 m",
+    "walk": 60,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "damai": {
+   "A": {
+    "turns": "left 11 m, left 21 m, right 5 m, right 20 m",
+    "walk": 59,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 13 m, right 23 m, left 4 m, left 17 m",
+    "walk": 60,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "sam-kee": {
+   "A": {
+    "turns": "right 17 m, right 4 m",
+    "walk": 24,
+    "faces": "south-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "left 14 m, left 5 m",
+    "walk": 22,
+    "faces": "south-west",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "D": {
+    "turns": "left 9 m, right 14 m",
+    "walk": 26,
+    "faces": "south-east",
+    "door": "door in a building; which wall is a choice of ours",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "teck-lee": {
+   "A": {
+    "turns": "left 15 m, left 32 m",
+    "walk": 50,
+    "faces": "north-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   },
+   "B": {
+    "turns": "right 15 m, right 23 m",
+    "walk": 41,
+    "faces": "north-east",
+    "door": "LTA point only",
+    "evidence": "none",
+    "sure": "guess"
+   }
+  },
+  "punggol-point": {
+   "A": {
+    "turns": "left 12 m, left 19 m, right 4 m, right 17 m",
+    "walk": 55,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 12 m, right 22 m, left 5 m, left 17 m",
+    "walk": 59,
+    "faces": "south-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "samudera": {
+   "A": {
+    "turns": "left 18 m, left 31 m",
+    "walk": 52,
+    "faces": "south-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 12 m, right 22 m, left 4 m, left 17 m",
+    "walk": 58,
+    "faces": "north-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "nibong": {
+   "A": {
+    "turns": "left 19 m, left 33 m",
+    "walk": 55,
+    "faces": "south-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 14 m, right 24 m, left 5 m, left 17 m",
+    "walk": 62,
+    "faces": "north-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "sumang": {
+   "A": {
+    "turns": "left 16 m, left 30 m",
+    "walk": 49,
+    "faces": "south-west",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 11 m, right 22 m, left 5 m, left 18 m",
+    "walk": 59,
+    "faces": "north-east",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  },
+  "soo-teck": {
+   "A": {
+    "turns": "left 16 m, left 31 m",
+    "walk": 50,
+    "faces": "south",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   },
+   "B": {
+    "turns": "right 13 m, right 22 m, left 4 m, left 17 m",
+    "walk": 59,
+    "faces": "north",
+    "door": "mapped stairs",
+    "evidence": "map: door; open walk or bridge",
+    "sure": "likely"
+   }
+  }
+ }
+}

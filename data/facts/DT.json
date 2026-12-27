@@ -1,0 +1,4013 @@
+{
+ "bukit-panjang": {
+  "name": "Bukit Panjang",
+  "zh": "武吉班让",
+  "ta": "புக்கிட் பாஞ்சாங்",
+  "ms": null,
+  "code": "DT1",
+  "opened": "2015-12-27",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -18.8,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate: escalator times in three films give about 10 m from the street to the gates and 6.5 m from there to the platform."
+  },
+  "levels": [
+   {
+    "id": "L2 (BPLRT)",
+    "what": "LRT Platform 1 (Bukit Panjang LRT Services A & B towards Choa Chu Kang); LRT Platform 2 (Bukit Panjang LRT Service A via Senja; Bukit Panjang LRT Service B via Petir)"
+   },
+   {
+    "id": "M (BPLRT)",
+    "what": "Mezzanine (Transfer area, Faregates, Ticketing Service Kiosk, Access to Hillion Mall (L1),; Link bridge between Bukit Panjang LRT (BPLRT) and Downtown Line (DTL))"
+   },
+   {
+    "id": "L2 (DTL)",
+    "what": "Link Bridge (Link bridge between Bukit Panjang LRT (BPLRT) and Downtown Line (DTL))"
+   },
+   {
+    "id": "L1",
+    "what": "LRT Concourse (Faregates, Ticketing Service Kiosks, Retail Shop); Street Level (Bus stops, Taxi stand, pick-up/drop-off point)"
+   },
+   {
+    "id": "B2 (DTL)",
+    "what": "MRT Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, SimplyGo Ticketing Service Centre, Retail Shops, Access to Hillion Mall (B3))"
+   },
+   {
+    "id": "B3 (DTL)",
+    "what": "DTL Platform A (Downtown Line towards Sungei Bedok); DTL Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Double-height void over the platform lined both sides with vertical folded aluminium fins, dark charcoal with staggered patches of navy, cobalt and pale sky blue, like rippling water; beige granite wall panels at platform end and concourse",
+   "wallHex": "#3A3F4A",
+   "accentHex": "#2E63B8",
+   "floor": "Polished beige-tan granite, random large tiles in two close tones",
+   "floorHex": "#B9A584",
+   "ceiling": "Platform void: flat off-white perforated metal panels with slim linear lights. Concourse: white coffered grid of deep rectangular recesses",
+   "ceilingHex": "#D8D5CC",
+   "columns": null,
+   "roof": "Low pavilion with a large tilted, off-white soffit canopy that oversails the walls",
+   "roofHex": "#D9DCD2",
+   "entrance": "Pavilion beside a park connector: raking flat canopy, dark-navy glazed corner posts, side walls of vertical slats in charcoal and blues, steps and ramp up from the pavement, dark-teal header sign"
+  },
+  "feature": "The blue 'waterfall' of staggered vertical fins beside the escalators; walking out over the linkbridge to the LRT",
+  "art": {
+   "title": "Punctum of the Long Hills",
+   "artist": "John Clang",
+   "where": "Platform level",
+   "what": "Black-and-white and muted photo mural: a long skyline row of tall HDB slab blocks standing in for the hills, with two giant boys peeking round the blocks"
+  },
+  "exits": [
+   {
+    "code": "A1",
+    "to": [
+     "Upp Bt Timah Rd (Southbound)",
+     "Bukit Panjang Bus Interchange",
+     "Hillion Mall and Residences",
+     "Maysprings Condo",
+     "Bukit Panjang Plaza",
+     "Bukit Panjang Public Library",
+     "Fajar Secondary School"
+    ]
+   },
+   {
+    "code": "A2",
+    "to": [
+     "Upp Bt Timah Rd (Southbound)",
+     "Bukit Panjang Bus Interchange",
+     "Hillion Mall and Residences",
+     "Maysprings Condo",
+     "Bukit Panjang Plaza",
+     "Bukit Panjang Public Library",
+     "Fajar Secondary School"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Upp Bt Timah Rd (Northbound)",
+     "Lor Ah Thia",
+     "Sri Murugan Hill Temple",
+     "Econ Medicare Centre",
+     "Junction 10"
+    ]
+   },
+   {
+    "code": "DTL-C",
+    "to": [
+     "Bukit Panjang Rd",
+     "An-le Memorial Hall",
+     "Bukit Panjang Park",
+     "Cycling Path and Park Connector",
+     "Pacific Healthcare Nursing Home II",
+     "Senja – Cashew Community Club",
+     "Senja Soka Centre",
+     "West View Primary School"
+    ]
+   },
+   {
+    "code": "DTL-D",
+    "to": [
+     "Hillion Mall",
+     "Hillion Mall (B3)"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Panjang_MRT/LRT_station",
+   "https://landtransportguru.net/bukit-panjang-station/",
+   "https://commons.wikimedia.org/wiki/Category:Bukit_Panjang_MRT/LRT_Station"
+  ]
+ },
+ "cashew": {
+  "name": "Cashew",
+  "zh": "凯秀",
+  "ta": "கேஷ்யூ",
+  "ms": null,
+  "code": "DT2",
+  "opened": "2015-12-27",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -16,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B1",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B2",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Double-height platform void lined with terracotta-orange metal panels whose top edge is cut into narrow leaf-like slits and folded tabs; pale grey panels lower down and in the concourse",
+   "wallHex": "#A5533A",
+   "accentHex": "#D9703F",
+   "floor": "Polished granite in broad cross-bands of warm yellow-beige, sand and blue-grey",
+   "floorHex": "#C2A57A",
+   "ceiling": "Flat cream metal panels with short recessed strip lights, black reveal lines",
+   "ceilingHex": "#D9D3BE",
+   "columns": null,
+   "roof": "Flat metal-edged roof slabs at stepped heights",
+   "roofHex": "#A9ADB0",
+   "entrance": "One low building clad in orange-terracotta panels, a grey flat canopy, vertical orange-brown fins on the vent block and the yellow MRT logo standing on top"
+  },
+  "feature": "Orange-terracotta folded wall with a row of dark slits; only one exit",
+  "art": {
+   "title": "Project Eden",
+   "artist": "Donna Ong",
+   "where": "Concourse/platform walls",
+   "what": "Collage garden: flowers, grasses and hedges built from close-up photos of everyday plastic and household objects, bright colours, symmetrical and layered"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Upper Bukit Timah Rd (Southbound)",
+     "Assumption English School",
+     "Assumption Pathway School",
+     "Bukit Panjang Primary School",
+     "Cashew Park Condo",
+     "Cashew Road Park",
+     "Central Manpower Base",
+     "CHIJ Primary School",
+     "ESPA Residence",
+     "Fajar Secondary School",
+     "Hazel Park Condo",
+     "MINDEF Gombak Base"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cashew_MRT_station",
+   "https://landtransportguru.net/cashew-station/",
+   "https://commons.wikimedia.org/wiki/Category:Cashew_MRT_Station"
+  ]
+ },
+ "hillview": {
+  "name": "Hillview",
+  "zh": "山景",
+  "ta": "ஹில்வியூ",
+  "ms": null,
+  "code": "DT3",
+  "opened": "2015-12-27",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -21,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B1",
+    "what": "Transfer Level (Escalators & Lifts between Exit A & Ticket Concourse Level); Transfer Level (Escalators between Exit B & Ticket Concourse Level)"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Double-height platform void clad in dark maroon-brown ribbed/folded metal panels in long horizontal boards; pale grey-white panels in the concourse",
+   "wallHex": "#5B3A35",
+   "accentHex": "#7A3B32",
+   "floor": "Light grey speckled granite with scattered long planks of dark red-brown granite, thick at the platform edge",
+   "floorHex": "#B8B4AC",
+   "ceiling": "Flat pale metal panels with round downlights and short strip lights; recessed dark-framed panels over the void",
+   "ceilingHex": "#CFCDC4",
+   "columns": null,
+   "roof": "Flat grey canopy over the linkway beside a tall windowless block",
+   "roofHex": "#8F8F90",
+   "entrance": "Tall box clad in vertical mauve-grey corrugated metal with the orange MRT logo on top and a long flat linkway canopy at its foot"
+  },
+  "feature": "Scattered dark red floor planks like railway sleepers; photographs of the vanished KTM railway along the concourse",
+  "art": {
+   "title": "What Remains",
+   "artist": "Darren Soh",
+   "where": "Concourse wall",
+   "what": "Long panoramic colour photographs of the old KTM railway corridor: rails, sleepers, truss bridges and level crossings swallowed by dark green undergrowth"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Upper Bukit Timah Rd (Southbound)",
+     "Dairy Farm Road",
+     "Bukit Panjang Methodist Church",
+     "John Wesley Centre",
+     "Methodist School of Music",
+     "MOE Dairy Farm Adventure Centre",
+     "Praisehaven The Salvation Army",
+     "Saint Francis Methodist School",
+     "Trinity Theological College",
+     "The Rail Mall"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Upper Bukit Timah Rd (Northbound)",
+     "Hillview Road",
+     "HillV2",
+     "Hillview Community Club"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hillview_MRT_station",
+   "https://landtransportguru.net/hillview-station/",
+   "https://commons.wikimedia.org/wiki/Category:Hillview_MRT_Station"
+  ]
+ },
+ "hume": {
+  "name": "Hume",
+  "zh": "谦道",
+  "ta": "ஹியூம்",
+  "ms": null,
+  "code": "DT4",
+  "opened": "2025-02-28",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -16,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L2",
+    "what": "Hume Avenue (Exit 2 to Hume Avenue)"
+   },
+   {
+    "id": "L1",
+    "what": "Upper Bukit Timah Road (Exit 1 to Upper Bukit Timah Road,)"
+   },
+   {
+    "id": "B1",
+    "what": "Ticket Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B2",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Glossy white wall panels with black skirting; over the escalator void one wall of vertical stripes in white, mustard yellow, charcoal and moss green that folds over onto the ceiling; the entrance hall is clad in golden-beige travertine-like stone",
+   "wallHex": "#E8E6DF",
+   "accentHex": "#E0A92B",
+   "floor": "White-grey terrazzo/granite with wide charcoal bands crossing at intervals",
+   "floorHex": "#C9C7C1",
+   "ceiling": "Void: striped flat panels (cream, yellow, green, grey). Elsewhere dark grey metal panels with linear lights, and hybrid cooling fans over the platform",
+   "ceilingHex": "#5A5A58",
+   "columns": "Square columns by the platform edge clad in white panels",
+   "roof": "Long flat roof with solar panels",
+   "roofHex": "#8C8C88",
+   "entrance": "Rectangular beige stone and grey-panel building set into a slope, with black cladding stripes; Exit 1 at the main road, Exit 2 one level up on Hume Avenue (stairs and lift only)"
+  },
+  "feature": "Green, yellow and white striped ceiling over the escalators; the first underground station fitted out inside a shell left on a running line",
+  "art": {
+   "title": "Continuity",
+   "artist": "Andre Wee",
+   "where": "Two walls in the unpaid concourse",
+   "what": "Isometric game-style cutaway of the Former Ford Factory: one panel in lush greens with the roof lifted off to show rooms and fire, one in grey-sepia showing the building today; trees, clouds, tiny cars and people"
+  },
+  "exits": [
+   {
+    "code": "1",
+    "to": [
+     "Upper Bukit Timah Road",
+     "Bukit Batok Nature Park",
+     "Bukit Timah Nature Reserve",
+     "Former Ford Factory",
+     "The Rail Mall"
+    ]
+   },
+   {
+    "code": "2",
+    "to": [
+     "Hume Avenue",
+     "Lam Soon Industrial Building"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hume_MRT_station",
+   "https://landtransportguru.net/hume-station/",
+   "https://commons.wikimedia.org/wiki/Category:Hume_MRT_Station"
+  ]
+ },
+ "beauty-world": {
+  "name": "Beauty World",
+  "zh": "美世界",
+  "ta": "பியூட்டி வோர்ல்ட்",
+  "ms": null,
+  "code": "DT5",
+  "opened": "2015-12-27",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -16,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B1",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, Retail Shops)"
+   },
+   {
+    "id": "B2",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "One side of the high platform void is large leather-brown metal panels set in shallow angled folds, the other pale grey-beige panels; sand-coloured mosaic/stone in the concourse",
+   "wallHex": "#8A5A3C",
+   "accentHex": "#C9BFA8",
+   "floor": "Cream terrazzo with bold winding black ribbons (three or four parallel curves) running the length of the station; black granite strip along the platform doors",
+   "floorHex": "#D3CDBF",
+   "ceiling": "Black open slat ceiling with small spotlights",
+   "ceilingHex": "#1E1F21",
+   "columns": "Glazed steel lift tower in the void",
+   "roof": "Faceted grey roof with triangular glazing",
+   "roofHex": "#A3A7A8",
+   "entrance": "Exit B is a sharply angled concrete-grey folded building: slanted walls, triangular windows and a big tilted canopy; the other exits are plainer"
+  },
+  "feature": "Black river-like lines winding across the cream floor under a black ceiling",
+  "art": {
+   "title": "Asemic Lines",
+   "artist": "Boedi Widjaja",
+   "where": "Floor and walls",
+   "what": "Flowing abstract strokes that look like handwriting in no known language, mixing the feel of Chinese, Tamil, Malay and Latin scripts; long looping black lines"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Upper Bukit Timah Rd (Northbound)",
+     "Beauty World Centre",
+     "Bukit Timah & Rifle Range Nature Reserve",
+     "Bukit Timah Shopping Centre",
+     "UOB Centre"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Upper Bukit Timah Rd (Southbound)",
+     "Banyan Tree",
+     "Beeh Low See Buddhist Temple",
+     "Bukit Timah Community Club",
+     "Bukit Timah Market & Hawker Centre",
+     "Bukit Timah Tua Pek Kong Temple",
+     "Chun Tin Road",
+     "Courts Bukit Timah",
+     "Dimensions Intl College (Bt. Timah Campus)",
+     "Invictus International School",
+     "Mahabodhi Monastry",
+     "Sim Lian Building"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Jalan Jurong Kechil",
+     "Bukit Timah Plaza",
+     "Glory Presbyterian Church",
+     "Ngee Ann Polytechnic",
+     "Pei Hwa Presbyterian Primary School",
+     "Upper Bukit Timah Road"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "The LINQ at Beauty World (Basement)"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beauty_World_MRT_station",
+   "https://landtransportguru.net/beauty-world-station/",
+   "https://commons.wikimedia.org/wiki/Category:Beauty_World_MRT_Station"
+  ]
+ },
+ "king-albert-park": {
+  "name": "King Albert Park",
+  "zh": "阿尔柏王园",
+  "ta": "கிங் ஆல்பர்ட் பார்க்",
+  "ms": null,
+  "code": "DT6",
+  "opened": "2015-12-27",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -21,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L2",
+    "what": "Overhead Bridge (Across Dunearn Road & Bukit Timah Road)"
+   },
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Double-height void: one long wall of vertical turquoise and teal metal fins of varied depth with a wavy dark-navy band rippling through them, opposite wall of clear and pale-blue tinted glass; light grey panels elsewhere",
+   "wallHex": "#1F6E8C",
+   "accentHex": "#1B94B8",
+   "floor": "Pale cream-grey terrazzo, darker grey strip by the doors",
+   "floorHex": "#CFCAC0",
+   "ceiling": "White perforated metal trays floating at different heights with black gaps and strip lights",
+   "ceilingHex": "#DDDDD8",
+   "columns": null,
+   "roof": "Long flat steel roof over a two-storey glazed bridge landing",
+   "roofHex": "#B8BCBE",
+   "entrance": "Exit A is a long glazed pavilion on Bukit Timah Road whose escalators climb on to the covered bridge across the canal to Exit B on Dunearn Road"
+  },
+  "feature": "Turquoise ripple wall; little bronze fantasy creatures hiding in corners of the platform",
+  "art": {
+   "title": "The Natural History of Singapore's Mythical Botanic Creatures",
+   "artist": "The Artists Caravan (Chan Mei Hsien, Long Yinghan, Soh Pei Ling Joey)",
+   "where": "Platform corners and glass panels on the bridge",
+   "what": "Small bronze statuettes, each half animal and half plant, sitting on ledges and floor; sketchbook drawings of the creatures printed on the bridge glass"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bukit Timah Road",
+     "Bukit Timah Railway Station",
+     "Bukit Timah Railway Bridge",
+     "Floridian",
+     "Covenant Community Methodist Church",
+     "KAP Residences",
+     "King Albert Park",
+     "King Albert Lodge",
+     "Maple Woods",
+     "Methodist Girls' School",
+     "The Nexus",
+     "The Sterling"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Dunearn Road",
+     "Jardin",
+     "Mayfair Gardens",
+     "The Blossomvale",
+     "Dunearn Village",
+     "Yarwood Avenue"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/King_Albert_Park_MRT_station",
+   "https://landtransportguru.net/king-albert-park-station/",
+   "https://commons.wikimedia.org/wiki/Category:King_Albert_Park_MRT_Station"
+  ]
+ },
+ "sixth-avenue": {
+  "name": "Sixth Avenue",
+  "zh": "第六道",
+  "ta": "சிக்ஸ்த் அவென்யூ",
+  "ms": null,
+  "code": "DT7",
+  "opened": "2015-12-27",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -21,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L2",
+    "what": "Overhead Bridge (Across Dunearn Road & Bukit Timah Road)"
+   },
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "One void wall in deep royal blue enamel covered by a swarm of projecting wooden-brown blocks that thin out along a curve; the opposite wall a staggered chequer of navy, cobalt and white rectangular panels, repeated on the entrance",
+   "wallHex": "#1E3F96",
+   "accentHex": "#8C6B53",
+   "floor": "Pale cream-grey terrazzo with grey border",
+   "floorHex": "#CFCBC1",
+   "ceiling": "Off-white perforated metal trays separated by black channels, strip lights",
+   "ceilingHex": "#D5D3C7",
+   "columns": null,
+   "roof": "Flat white roof on white columns, high clerestory of blue-tinted glass",
+   "roofHex": "#D8DADA",
+   "entrance": "Exit A is a big open-sided hall behind steps, white square columns, blue/navy/white chequered walls, with escalators up to the bridge across Bukit Timah and Dunearn Roads to Exit B"
+  },
+  "feature": "Brown 3D blocks flying across a bright blue wall. The only DTL station without an Art in Transit work",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bukit Timah Road",
+     "Fifth Avenue Condo",
+     "Guthrie House",
+     "Royalville",
+     "Second Avenue Junction",
+     "Sixth Avenue Centre",
+     "Sixth Avenue Ville",
+     "Soo's Nursing Home"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Dunearn Road",
+     "Eton House Pre-School",
+     "Jalan Naga Sari",
+     "Nanyang Girls' High School",
+     "Vanda Estate"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sixth_Avenue_MRT_station",
+   "https://landtransportguru.net/sixth-avenue-station/",
+   "https://commons.wikimedia.org/wiki/Category:Sixth_Avenue_MRT_Station"
+  ]
+ },
+ "tan-kah-kee": {
+  "name": "Tan Kah Kee",
+  "zh": "陈嘉庚",
+  "ta": "டான் கா கீ",
+  "ms": null,
+  "code": "DT8",
+  "opened": "2015-12-27",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -21,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L2",
+    "what": "Overhead Bridge (Across Dunearn Road & Bukit Timah Road)"
+   },
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "One void wall is a full-height field of orange-red square ceramic tiles speckled with yellow and white; the opposite wall the same small square grid in pale pinkish-white; white square tiles in the concourse",
+   "wallHex": "#D9472B",
+   "accentHex": "#F0A63A",
+   "floor": "Speckled light grey granite, brown strip at the door line",
+   "floorHex": "#B9B2A6",
+   "ceiling": "White perforated panels crossed by a criss-cross of timber-coloured beams",
+   "ceilingHex": "#D3CFC4",
+   "columns": null,
+   "roof": "Timber-look canopy planes at angles",
+   "roofHex": "#B79A72",
+   "entrance": "Exit A sits at the gate of Hwa Chong Institution: an overarching angular canopy, green geometric panels, planters and vertical planting, blocks stacked like Jenga; a covered bridge crosses to Exit B on Dunearn Road"
+  },
+  "feature": "The blazing orange-red tiled wall, which is thousands of handwritten words when you get close",
+  "art": {
+   "title": "Gratitude (饮水思源) and Resilience (自强不息)",
+   "artist": "Students of Hwa Chong Institution",
+   "where": "The two long walls above the platform",
+   "what": "Handwritten text tiled across the walls: Resilience dissolves into bands of white, yellow and orange-red like a blazing sun; Gratitude reads as pale stormy waves"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bukit Timah Road",
+     "Coronation Arcade",
+     "Coronation Shopping Plaza",
+     "Crown Centre",
+     "Hwa Chong Institution",
+     "King's Arcade"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Dunearn Road",
+     "Bougainvillea Park",
+     "Nanyang Girls' High School",
+     "National Junior College",
+     "Poh Ming Tse Temple",
+     "Raffles Girls' Primary School",
+     "Watten Estate"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tan_Kah_Kee_MRT_station",
+   "https://landtransportguru.net/tan-kah-kee-station/",
+   "https://commons.wikimedia.org/wiki/Category:Tan_Kah_Kee_MRT_Station"
+  ]
+ },
+ "botanic-gardens": {
+  "name": "Botanic Gardens",
+  "zh": "植物园",
+  "ta": "பூமலை",
+  "ms": "Kebun Bunga",
+  "code": "DT9",
+  "opened": "2015-12-27",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -22,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L2",
+    "what": "Overhead Bridge (Overhead bridge across Dunearn Road & Bukit Timah Road)"
+   },
+   {
+    "id": "L1",
+    "what": "Street level (Bus stops, Taxi stands, Pick-up/drop-off points)"
+   },
+   {
+    "id": "B1",
+    "what": "CCL Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, Retail Shop); Transfer Linkway (Paid Link between CCL and DTL stations); DTL Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, Retail Shop)"
+   },
+   {
+    "id": "B2",
+    "what": "CCL Platform A (Circle Line (Anticlockwise ↺) via Buona Vista); CCL Platform B (Circle Line (Clockwise ↻) via Caldecott); Staff (DTL) (Restricted Access)"
+   },
+   {
+    "id": "B3",
+    "what": "DTL Platform A (Downtown Line towards Bukit Panjang); DTL Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Pale yellow-green and beige square panels rising up the escalator shafts; concourse pillars and walls wrapped in green and yellow leaf-pattern mosaic; otherwise beige stone",
+   "wallHex": "#B9BC8C",
+   "accentHex": "#7F9B3E",
+   "floor": "Polished golden-brown granite with speckle",
+   "floorHex": "#B49A72",
+   "ceiling": "Dark bronze-black metal panels over the platform with slot lights; black slats in the concourse; a green-lit cove along the shaft edge",
+   "ceilingHex": "#33312D",
+   "columns": "Big raking concrete-clad supports beneath the escalators land on the platform",
+   "roof": "Glass and steel box with a skylight",
+   "roofHex": "#9BA5A0",
+   "entrance": "Exit B is a long transparent box on Bukit Timah Road: slim white steel frame, clear glass on three sides, a rectangular skylight above the escalators"
+  },
+  "feature": "Dim, garden-green station with leaf mosaics, crossing below the Circle Line; quotations about trees cut into the floor",
+  "art": {
+   "title": "What is a Tree?",
+   "artist": "Shirley Soh",
+   "where": "DTL concourse wall, glass, floor and platform",
+   "what": "One Tembusu tree shown three ways: a copper-coloured metal line engraving of its bare branching trunk, a sandblasted white silhouette on glass with birds and insects, and a photograph; short quotes etched into floor stones"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Cluny Park Road",
+     "Adam Road Food Centre",
+     "Cluny Court",
+     "Cluny Park Residences",
+     "College Green Hostel",
+     "Embassy of France",
+     "Gospel Light Christian Church",
+     "Masjid Ba'alwie Mosque",
+     "MOE Co-Curricular Activities Branch",
+     "National University of Singapore (Bukit Timah Campus)",
+     "Serene Centre",
+     "Singapore Botanic Gardens"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Bukit Timah Road"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Botanic_Gardens_MRT_station",
+   "https://landtransportguru.net/botanic-gardens-station/",
+   "https://commons.wikimedia.org/wiki/Category:Botanic_Gardens_MRT_Station"
+  ]
+ },
+ "stevens": {
+  "name": "Stevens",
+  "zh": "史蒂芬",
+  "ta": "ஸ்டீவன்ஸ்",
+  "ms": null,
+  "code": "DT10",
+  "opened": "2015-12-27",
+  "structure": "underground",
+  "platform": {
+   "layout": "stacked",
+   "level": "B1/B3",
+   "depth": -31,
+   "doors": "full",
+   "cars": 3,
+   "note": "Two single side platforms on different floors: Platform B (to Sungei Bedok) at B1, Platform A (to Bukit Panjang) at B3. Tracks lie one above the other. Depth is an estimate: the tracks of the TEL pass between the two, and the published 34.2 m of the TEL station is taken for the hall level with Platform A, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L2",
+    "what": "Overhead Bridge (Overhead Bridge across Whitley Road)"
+   },
+   {
+    "id": "L1",
+    "what": "Street Level (Bus Stops, Taxi stand, Pick-up/drop-off point)"
+   },
+   {
+    "id": "B1",
+    "what": "TEL Ticket Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre (TEL)); TEL Link / Underpass (Unpaid link to Exits 4 & 5 / Exit 1, DTL, Unpaid Transfer Link to TEL); DTL Upper Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre (DTL)); DTL Platform B (Downtown Line towards Sungei Bedok)"
+   },
+   {
+    "id": "BM",
+    "what": "Underpass (Underpass beneath Dunearn Road / Bukit Timah Road to Exits 4 & 5 / Exit 1; Link to DTL & TEL)"
+   },
+   {
+    "id": "B2",
+    "what": "TEL Upper Transfer (Paid Transfer Link between DTL Platform B & TEL); DTL Link (Escalators / Lift between DTL Platform A and B, Underpass Link to Exits 4 & 5, DTL)"
+   },
+   {
+    "id": "B3",
+    "what": "TEL Platform C (Thomson-East Coast Line towards Sungei Bedok); TEL Platform D (Thomson-East Coast Line towards Woodlands North); DTL Lower Concourse (Faregates, Ticketing Service Kiosks); DTL Platform A (Downtown Line towards Bukit Panjang)"
+   },
+   {
+    "id": "B4",
+    "what": "TEL Lower Transfer (Paid Transfer Link between DTL Platform A & TEL)"
+   }
+  ],
+  "look": {
+   "walls": "DTL: beige-gold square stone tiles and speckled brown granite dado. The 2019 underpass and Exits 4 and 5 are terracotta-orange panels in running bond with black skirting",
+   "wallHex": "#C9B690",
+   "accentHex": "#C4532F",
+   "floor": "Polished golden-beige granite (DTL); dark grey stone with white cross bands (underpass)",
+   "floorHex": "#C2A67A",
+   "ceiling": "Olive-cream perforated metal panels, slightly folded, slot lights",
+   "ceilingHex": "#B7AE8C",
+   "columns": "Square, stone-clad",
+   "roof": "Low flat steel roofs",
+   "roofHex": "#8A8F90",
+   "entrance": "Exit 1 is a small glazed box by the canal below the Wayang Satu flyover; Exits 4 and 5 are long, low steel and louvre pavilions with orange panels"
+  },
+  "feature": "Two single-sided platforms on different floors (Expo-bound at B1, Bukit Panjang-bound at B3), each with its own gates right beside the platform doors",
+  "art": {
+   "title": "PIN-23040",
+   "artist": "Om Mee Ai",
+   "where": "DTL entrance/upper concourse",
+   "what": "A 24 m band made of a 480 by 48 grid of hand-stamped nutmeg and rubber-seed shapes in stone grey, timber brown and olive green, glazed to a soft shimmer"
+  },
+  "exits": [
+   {
+    "code": "1",
+    "to": [
+     "Bukit Timah Road / Stevens Road",
+     "Alocassia",
+     "Leng Kwang Baptist Church",
+     "Masjid Ba'alwie",
+     "Metropolitan YMCA",
+     "Raffles Town Club"
+    ]
+   },
+   {
+    "code": "2",
+    "to": [
+     "Stevens Road & Robin Close",
+     "Metropolitan YMCA"
+    ]
+   },
+   {
+    "code": "3",
+    "to": [
+     "Stevens Road",
+     "Bukit Timah Road",
+     "Masjid Ba'alwie"
+    ]
+   },
+   {
+    "code": "4",
+    "to": [
+     "Whitley Road",
+     "CPIB Corruption Reporting & Heritage Centre",
+     "Malcolm Park",
+     "Raffles Town Club",
+     "St. Joseph's Institution",
+     "Tanglin Community Club"
+    ]
+   },
+   {
+    "code": "5",
+    "to": [
+     "Dunearn Road",
+     "Singapore Chinese Girls' School"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stevens_MRT_station",
+   "https://landtransportguru.net/stevens-station/",
+   "https://commons.wikimedia.org/wiki/Category:Stevens_MRT_Station"
+  ]
+ },
+ "newton": {
+  "name": "Newton",
+  "zh": "纽顿",
+  "ta": "நியூட்டன்",
+  "ms": null,
+  "code": "DT11",
+  "opened": "2015-12-27",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -23,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street Level (Bus stops, Taxi stand, pick-up/drop-off point)"
+   },
+   {
+    "id": "B1",
+    "what": "NSL Ticket Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre (NSL), Retail Shops); Transfer Linkway (Faregates to/from DTL Station; Unpaid link to NSL Station); DTL Ticket Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre (DTL), Retail Shops)"
+   },
+   {
+    "id": "B2",
+    "what": "Transfer Linkway (Transfer Linkway between NSL & DTL); NSL Platform A (North South Line towards Jurong East); NSL Platform B (North South Line towards Marina South Pier)"
+   },
+   {
+    "id": "B3",
+    "what": "DTL Platform A (Downtown Line towards Bukit Panjang); DTL Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "White vitreous panels with thin vertical green stripes at irregular spacing and black skirting",
+   "wallHex": "#ECECE8",
+   "accentHex": "#3E8F6A",
+   "floor": "Broad alternating stripes of light speckled and dark charcoal granite across the station",
+   "floorHex": "#8E8E8C",
+   "ceiling": "Flat white metal panels; over the gates a big round recess filled with black slats",
+   "ceilingHex": "#DADCDA",
+   "columns": "Round concourse drum around the passenger service centre",
+   "roof": "Round domed roof wrapped in undulating aluminium bands",
+   "roofHex": "#C5C9CB",
+   "entrance": "Exit C is a circular pavilion by Newton Circus: curved glass wall below a rounded roof of stacked aluminium bands with shadow gaps, lit at night"
+  },
+  "feature": "Black and white striped floor and the round, banded entrance next to the flyover; changing to the NSL means tapping out and walking 56 m",
+  "art": {
+   "title": "Newton",
+   "artist": "Tan Zi Xi (Messymsxi)",
+   "where": "Concourse wall",
+   "what": "Dense black-and-white line drawing of Singapore in the year 2200: new towers stacked on old shophouses above ground, coral-like organic buildings under water below"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Scotts Road (Northbound)",
+     "Alliance Française De Singapour",
+     "Anglo-Chinese Primary School",
+     "Anglo-Chinese School (Barker Road)",
+     "Barker Road Methodist Church",
+     "Balmoral Plaza",
+     "Goldbell Towers",
+     "Prudential@Scotts",
+     "Sheraton Towers Singapore",
+     "The Church of Jesus Christ of Latter-day Saints"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Scotts Road (Southbound)",
+     "Cairnhill Community Club",
+     "Newton Food Centre"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Bukit Timah Road",
+     "Alliance Française De Singapour",
+     "Balmoral Plaza",
+     "Beulah House",
+     "Dunearn Gardens",
+     "Gilstead Two",
+     "Far Eastern Bible College",
+     "Liberté @ Sarkies",
+     "Life Bible-Presbyterian Church",
+     "Newton One",
+     "Portofino",
+     "Rising Suites"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Newton_MRT_station",
+   "https://landtransportguru.net/newton-station/",
+   "https://commons.wikimedia.org/wiki/Category:Newton_MRT_Station"
+  ]
+ },
+ "little-india": {
+  "name": "Little India",
+  "zh": "小印度",
+  "ta": "லிட்டில் இந்தியா",
+  "ms": null,
+  "code": "DT12",
+  "opened": "2015-12-27",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -22,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level (Bus stops, Taxi stand, pick-up/drop-off point)"
+   },
+   {
+    "id": "B1",
+    "what": "NEL Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, Retail Shops); Transfer Linkway (Paid Transfer between NEL Concourse & DTL Concourse)"
+   },
+   {
+    "id": "B2",
+    "what": "NEL Platform A (North East Line towards HarbourFront); NEL Platform B (North East Line towards Punggol Coast); DTL Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "DTL Platform A (Downtown Line towards Bukit Panjang); DTL Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Double-height void whose side wall is a curtain of hundreds of white vertical slats that bend over at the top and run on across the ceiling like pleated cloth; plain white panels below",
+   "wallHex": "#D9D9D6",
+   "accentHex": "#B8B6BC",
+   "floor": "Grey-white granite with large and small rectangles of deep red-brown granite, especially in front of the doors",
+   "floorHex": "#A9A5A2",
+   "ceiling": "White linear slats (the wall slats carried over), strip lights",
+   "ceilingHex": "#D2D2CE",
+   "columns": "White-clad columns standing in line with the platform doors",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Shared with the North East Line: glass and steel shelters around Buffalo Road, Race Course Road and Rochor Canal"
+  },
+  "feature": "White curtain wall that folds into the ceiling, with a glittering metal frieze of triangles across it",
+  "art": {
+   "title": "Woven Field",
+   "artist": "Grace Tan (kwodrent)",
+   "where": "Across the slats high above the DTL platform",
+   "what": "A long horizontal frieze (15.9 by 2.8 m) of about a thousand small folded metal triangles in three greys and silvers, clustered like woven cloth"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bukit Timah Road",
+     "Mackenzie Car Mall",
+     "Mackenzie Regency",
+     "Mackenzie Road",
+     "Rex Cinema",
+     "Selegie Centre"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Bukit Timah Road",
+     "Tekka Market"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Tekka Centre",
+     "Tekka Market",
+     "The Verge"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Race Course Road",
+     "Foochow Methodist Church",
+     "Grand Imperial Hotel",
+     "Kerbau Hotel",
+     "Land Transport Authority Headquarters",
+     "Shree Lakshminarayan Temple",
+     "Tekka Centre",
+     "Tekka Market"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "Buffalo Road",
+     "Gholia's Village",
+     "Grand Imperial Hotel",
+     "Shree Lakshmi Narayan Temple",
+     "Sri Veerama Kaliamman Temple"
+    ]
+   },
+   {
+    "code": "F",
+    "to": [
+     "Bukit Timah Road",
+     "Farrer Park Swimming Complex",
+     "Farrer Park Tennis Centre",
+     "Kampong Java Park",
+     "KK Woman's & Children's Hospital",
+     "Land Transport Authority Headquarters",
+     "Tanglin Police Division Headquarters"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Little_India_MRT_station",
+   "https://landtransportguru.net/little-india-station/",
+   "https://commons.wikimedia.org/wiki/Category:Little_India_MRT_Station"
+  ]
+ },
+ "rochor": {
+  "name": "Rochor",
+  "zh": "梧槽",
+  "ta": "ரோச்சோர்",
+  "ms": null,
+  "code": "DT13",
+  "opened": "2015-12-27",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -22,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Double-height void lined in glossy white panels cut by black lines that run down in parallel, jog at 45 degrees and fan out like printed-circuit tracks, continuing over the ceiling; one lift shaft wrapped in circuit-board green",
+   "wallHex": "#E4E4E1",
+   "accentHex": "#1C8A4B",
+   "floor": "Cream-grey terrazzo with black granite blocks at every door and thin black dashes along the centre",
+   "floorHex": "#C4BEB2",
+   "ceiling": "White linear slats and white panels split by the same black tracks",
+   "ceilingHex": "#D9D9D6",
+   "columns": "White-clad rectangular columns in line with the platform doors",
+   "roof": "Oval green-glass roof (Exit B)",
+   "roofHex": "#8FA9A2",
+   "entrance": "Exit A is a glazed box by Sungei Road and Rochor Canal; Exit B on Perak Road is a small oval building reached by lifts only"
+  },
+  "feature": "Black circuit tracks over white walls and a green lift shaft that looks like a giant circuit board",
+  "art": {
+   "title": "Tracing Memories",
+   "artist": "LASALLE College of the Arts students (Alvin, Ang Hui Bin and others)",
+   "where": "The lift shaft from concourse to platform",
+   "what": "Green motherboard-like panel on which old objects from the Sungei Road flea market (radios, telephones, watches, toys) are arranged like chips and linked by circuit lines"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Rochor Canal Road",
+     "Albert Centre",
+     "Albert Complex",
+     "Burlington Square",
+     "Fu Lu Shou Complex",
+     "Hotel G",
+     "Ibis Singapore on Bencoolen",
+     "LASALLE College of The Arts",
+     "Sim Lim Square",
+     "The Bencoolen"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Sungei Road",
+     "Masjid Abdul Gafoor",
+     "Rochor Centre",
+     "Sim Lim Tower",
+     "Singapore After-Care Association",
+     "The Verge"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rochor_MRT_station",
+   "https://landtransportguru.net/rochor-station/",
+   "https://commons.wikimedia.org/wiki/Category:Rochor_MRT_Station"
+  ]
+ },
+ "bugis": {
+  "name": "Bugis",
+  "zh": "武吉士",
+  "ta": "பூகிஸ்",
+  "ms": null,
+  "code": "DT14",
+  "opened": "2013-12-22",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B5",
+   "depth": -26,
+   "doors": "full",
+   "cars": 3,
+   "note": "Published depth is 26 m for the station."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level (Bus stops, Taxi stand, pick-up/drop-off point)"
+   },
+   {
+    "id": "B1",
+    "what": "Underpass (Underpass (Linking Exit D / DTL Ticket Concourse) / Exit E / Exit G); EWL Ticket Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre (EWL), Retail Shops, SimplyGo Ticket Office; Unpaid transfer link to DTL Ticket Concourse)"
+   },
+   {
+    "id": "B2",
+    "what": "EWL Platform A (East West Line towards Pasir Ris); EWL Platform B (East West Line towards Tuas Link); DTL Ticket Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre (DTL), Retail Shops; Unpaid transfer link to EWL Ticket Concourse)"
+   },
+   {
+    "id": "B3",
+    "what": "Linkway (Paid Transfer Linkway between EWL & DTL)"
+   },
+   {
+    "id": "B5",
+    "what": "DTL Platform A (Downtown Line towards Bukit Panjang); DTL Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Tall narrow atrium: grey-beige panel walls with a thin horizontal louvre band, polished stainless steel at the escalators; concourse walls white with thin turquoise-green vertical stripes; black diamond-lattice screen wall at one end",
+   "wallHex": "#BDB9AE",
+   "accentHex": "#4FA58F",
+   "floor": "Polished beige and warm-grey granite",
+   "floorHex": "#B5A890",
+   "ceiling": "Atrium top: black diamond-faceted panels with spotlights. Platform: flat white-grey metal panels with downlights",
+   "ceilingHex": "#CFCCC2",
+   "columns": null,
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Exits A and B are on Victoria Street and C joins Bugis Junction; the DTL side comes up at Tan Quee Lan Street (D), in the DUO tower basements (E and F) and in Guoco Midtown (G)"
+  },
+  "feature": "Four-storey atrium with bridges and escalators criss-crossing above the DTL island and a black diamond-lattice wall; a long travelator links it to the East West Line",
+  "art": {
+   "title": "Ephemeral",
+   "artist": "Patrick Chia",
+   "where": "Travelator linkway wall between the two lines",
+   "what": "Frosted glass wall with soft discs of colour behind it (yellow, orange, pink, green, blue) that blur, overlap and change as you ride past"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Victoria Street (Northbound)",
+     "Queen Street Bus Terminal",
+     "Albert Centre Market & Food Centre",
+     "Bugis Street",
+     "Church of Our Lady Lordes",
+     "Fu Lu Shou Complex",
+     "OG Albert Complex",
+     "Rochor Road",
+     "Stamford Primary School",
+     "The Bencoolen"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Victoria Street (Southbound)",
+     "Istana Kampong Glam",
+     "Malay Heritage Centre",
+     "Masjid Sultan",
+     "Parkview Square",
+     "Raffles Hospital",
+     "Raffles Specialist Centre",
+     "Rochor Road",
+     "The Gateway",
+     "The Golden Landmark",
+     "Village Hotel Bugis"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Bugis Junction (Level 1 / Basement 1)",
+     "Albert Centre Market & Food Centre",
+     "Bernhard Schulte House",
+     "BOC Plaza",
+     "Bugis Cube",
+     "Bugis Junction Towers",
+     "Bugis Point",
+     "Bugis Street",
+     "Bugis+",
+     "Bulkhaul House",
+     "Bylands Building",
+     "Chan Brother Building"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Tan Quee Lan Street",
+     "Bugis Cube",
+     "Bugis Point",
+     "Bulkhaul House",
+     "Chan Brother Building",
+     "Milieu at Middle Road",
+     "North Bridge Road",
+     "Shaw Towers",
+     "Wisma Alsagoff"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "Duo (Basement 1)",
+     "Andaz Singapore",
+     "Duo (Galleria & Tower)",
+     "Fraser Street",
+     "Istana Kampong Glam",
+     "Malay Heritage Centre",
+     "Masjid Sultan",
+     "North Bridge Road",
+     "Parkroyal on Beach Road",
+     "Parkview Square",
+     "Rochor Road",
+     "The Gateway"
+    ]
+   },
+   {
+    "code": "F",
+    "to": [
+     "Duo (Basement 2)",
+     "Andaz Singapore",
+     "Duo (Galleria & Tower)"
+    ]
+   },
+   {
+    "code": "G",
+    "to": [
+     "Guoco Midtown (Basement 1)",
+     "Guoco Midtown",
+     "Guoco Midtown II"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bugis_MRT_station",
+   "https://landtransportguru.net/bugis-station/",
+   "https://commons.wikimedia.org/wiki/Category:Bugis_MRT_Station"
+  ]
+ },
+ "promenade": {
+  "name": "Promenade",
+  "zh": "宝门廊",
+  "ta": "புரொமனாட்",
+  "ms": null,
+  "code": "DT15",
+  "opened": "2013-12-22",
+  "structure": "underground",
+  "platform": {
+   "layout": "stacked",
+   "level": "B6/B7",
+   "depth": -42,
+   "doors": "full",
+   "cars": 3,
+   "note": "Platform D (to Sungei Bedok) at B6, Platform C (to Bukit Panjang) at B7, both single-sided, directly below the Circle Line's own pair at B2 and B4. 42 m is the published depth of the station (Wikipedia); that is the lower platform, B7. The upper one, B6, is one storey (about 6 m, estimated) higher."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street Level (Bus stops, Taxi stand, pick-up/drop-off point)"
+   },
+   {
+    "id": "B1",
+    "what": "CCL Concourse (Faregates, Ticketing Service Kiosks, CCL Passenger Service Centre, Retail Shops)"
+   },
+   {
+    "id": "B2",
+    "what": "CCL Platform B (Circle Line (Clockwise ↻); towards Dhoby Ghaut; via Bayfront)"
+   },
+   {
+    "id": "B4",
+    "what": "DTL Concourse (DTL Passenger Service Centre, Transfer concourse to Downtown Line platforms); CCL Platform A (Circle Line (Anticlockwise ↺) via Paya Lebar)"
+   },
+   {
+    "id": "B6",
+    "what": "DTL Platform D (Downtown Line towards Sungei Bedok)"
+   },
+   {
+    "id": "B7",
+    "what": "DTL Platform C (Downtown Line towards Bukit Panjang)"
+   }
+  ],
+  "look": {
+   "walls": "Warm golden-yellow curved panels in the concourse and escalator shaft; grey-taupe panels over the doors; the back wall of each platform is a full-length band of thin multicoloured stripes",
+   "wallHex": "#C9A45A",
+   "accentHex": "#7A2E26",
+   "floor": "Light speckled grey terrazzo with cross-bands of terracotta-orange tile, dark grey at the door line",
+   "floorHex": "#B3ADA4",
+   "ceiling": "White square metal grid tiles with round downlights; black slats beside the escalators",
+   "ceilingHex": "#C2C1BC",
+   "columns": "Rectangular taupe panel-clad columns on terracotta bases, in line with the doors",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Exit A on Raffles Boulevard, B by Centennial Tower and Millenia Walk, C on Temasek Avenue by Suntec City: thin sharp roof lines and glazed sides"
+  },
+  "feature": "Very long escalator ride down past the Circle Line, then a wall that looks like slices of kueh lapis",
+  "art": {
+   "title": "Earthcake",
+   "artist": "Ana Prvacki",
+   "where": "Full length of the back wall on both DTL platforms",
+   "what": "Horizontal wavy strata in many colours (brown, orange, red, black, cream, blue, green), like rock layers or a sliced layer cake, about 2 m tall and as long as the train"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Raffles Boulevard",
+     "Parkroyal Collection Marina Bay Hotel",
+     "Mandarin Oriental Singapore",
+     "Marina Promenade",
+     "Marina Square",
+     "Singapore Flyer",
+     "The Float @ Marina Bay",
+     "The Helix",
+     "The Pan Pacific Hotel S'pore",
+     "The Ritz-Carlton Millenia Singapore"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Centennial Tower",
+     "Conrad Centennial Singapore",
+     "Millenia Tower",
+     "Millenia Walk"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Temasek Avenue",
+     "Suntec City"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Promenade_MRT_station",
+   "https://landtransportguru.net/promenade-station/",
+   "https://commons.wikimedia.org/wiki/Category:Promenade_MRT_Station"
+  ]
+ },
+ "bayfront": {
+  "name": "Bayfront",
+  "zh": "海湾舫",
+  "ta": "பேஃபிரண்ட்",
+  "ms": null,
+  "code": "DT16",
+  "opened": "2013-12-22",
+  "structure": "underground",
+  "platform": {
+   "layout": "cross-platform",
+   "level": "B2/B3",
+   "depth": -20,
+   "doors": "full",
+   "cars": 3,
+   "note": "Two stacked islands shared with the Circle Line. B2: A = DTL to Sungei Bedok, B = CCL clockwise. B3: C = DTL to Bukit Panjang, D = CCL anticlockwise. The two lines share each island, same direction side by side. Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level (, Marina Bay Sands)"
+   },
+   {
+    "id": "B1",
+    "what": "Ticket Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, SimplyGo Ticket Office, Retail Shops); Underpass (Underpass to Gardens By The Bay (Bay South))"
+   },
+   {
+    "id": "B2",
+    "what": "Platform A (Downtown Line towards Sungei Bedok); Platform B (Circle Line (Clockwise ↻) via Marina Bay)"
+   },
+   {
+    "id": "B3",
+    "what": "Platform C (Downtown Line towards Bukit Panjang); Platform D (Circle Line (Anticlockwise ↺) via Promenade)"
+   }
+  ],
+  "look": {
+   "walls": "Pale grey and white panels; columns clad in grey mosaic-like speckled granite; blue-lit feature walls in the concourse",
+   "wallHex": "#CFCFCB",
+   "accentHex": "#6C7C93",
+   "floor": "White terrazzo with large dark chips, black granite blocks beside the doors",
+   "floorHex": "#CFC9BF",
+   "ceiling": "Dark grey perforated metal panels with recessed downlights and a white reveal over the doors",
+   "ceilingHex": "#77787A",
+   "columns": "Square columns clad in grey-white speckled stone in line with the doors",
+   "roof": "Low glass canopies",
+   "roofHex": "#A8B4B8",
+   "entrance": "Low glazed shelters at street level, with subways straight into Marina Bay Sands and towards Gardens by the Bay"
+  },
+  "feature": "Walk across the platform to change between the Downtown and Circle Lines; one direction on each floor",
+  "art": {
+   "title": "When the Ship Comes In",
+   "artist": "Lee Wen",
+   "where": "Concourse walls (enamel panels)",
+   "what": "Dozens of children's drawings of ships, boats and sea creatures, in bright crayon and felt-pen lines on white, sailing along a long wall"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bayfront Avenue",
+     "Bayfront Link"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Marina Bay Sands Hotel",
+     "Sands SkyPark",
+     "Bayfront Avenue",
+     "Sheares Link",
+     "Gardens by the Bay (Bay South)",
+     "Marina Bay Sands (Staff Entrance)"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Marina Bay Sands",
+     "The Shoppes",
+     "Theaters",
+     "ArtScience Museum",
+     "Hotel",
+     "Sands SkyPark",
+     "Coach Terminal"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Marina Bay Sands",
+     "The Shoppes",
+     "Theaters",
+     "ArtScience Museum",
+     "Sands Expo and Convention Centre",
+     "The Helix Bridge"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "Marina Bay Sands",
+     "Sands Expo and Convention Centre",
+     "Bayfront Link",
+     "Marina Bay City Gallery",
+     "The Promontory @ Marina Bay"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bayfront_MRT_station",
+   "https://landtransportguru.net/bayfront-station/",
+   "https://commons.wikimedia.org/wiki/Category:Bayfront_MRT_Station"
+  ]
+ },
+ "downtown": {
+  "name": "Downtown",
+  "zh": "市中心",
+  "ta": "டௌன்டவுன்",
+  "ms": null,
+  "code": "DT17",
+  "opened": "2013-12-22",
+  "structure": "underground",
+  "platform": {
+   "layout": "side",
+   "level": "B2",
+   "depth": -17,
+   "doors": "full",
+   "cars": 3,
+   "note": "Tracks in the middle, a platform on each outer side, under one tall open volume seen from the B1 concourse. Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street Level (Bus stops, Pick-up/drop-off point)"
+   },
+   {
+    "id": "B1",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B2",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   },
+   {
+    "id": "B3",
+    "what": "Staff Only (Restricted Access)"
+   }
+  ],
+  "look": {
+   "walls": "Cream-white rectangular vitreous panels; the outer platform walls are pale pinkish-grey mosaic tile with six huge green leaves",
+   "wallHex": "#E4DFD0",
+   "accentHex": "#5E7F4C",
+   "floor": "Cream speckled terrazzo with broad diagonal bands of dark moss green",
+   "floorHex": "#CFC5AE",
+   "ceiling": "Off-white perforated metal panels with long diagonal strip lights",
+   "ceilingHex": "#C9C6B8",
+   "columns": "Large square columns, cream panels with black corner lines, standing beside the platform doors",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Surface exits A (Marina View), C (Straits View) and E (Central Boulevard) are glazed shelters; B, D, F and G come up inside office tower basements"
+  },
+  "feature": "Giant mosaic bamboo leaves sweeping up beside the escalators; one tall open hall with the trains in the middle",
+  "art": {
+   "title": "Leaves",
+   "artist": "Jason Lim",
+   "where": "The two long platform walls",
+   "what": "Six oversized bamboo leaves, each about 6 to 10 m long, made of small square mosaic tiles in shades of green on a pale pinkish-white ground, pixelated when seen close"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Marina View (Street Level)",
+     "Central Boulevard",
+     "Hong Leong Building",
+     "Lau Pa Sat",
+     "Marina Bay Suites",
+     "One Marina Boulevard (NTUC Centre)",
+     "One Raffles Quay",
+     "The Lawn @ Marina Bay",
+     "The Promontory @ Marina Bay",
+     "The Sail @ Marina Bay"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Marina Bay Link Mall (Basement 2)",
+     "Marina Bay Financial Centre (MBFC)",
+     "One Raffles Quay"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Straits View (Street Level)",
+     "Marina Bay Financial Centre (MBFC)",
+     "Marina Bay Residences",
+     "The Lawn @ Marina Bay",
+     "The Promontory @ Marina Bay"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Marina Bay Link Mall (Basement 2)",
+     "Marina Bay Financial Centre (MBFC)"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "Central Boulevard (Street Level)",
+     "Asia Square / The Westin Singapore",
+     "IOI Central Boulevard Towers",
+     "Lau Pa Sat",
+     "Marina One",
+     "Marina One Residences",
+     "Marina View",
+     "One Shenton",
+     "SGX Centre",
+     "Shenton House",
+     "Straits View"
+    ]
+   },
+   {
+    "code": "F",
+    "to": [
+     "Marina Bay Suites (Basement 2)"
+    ]
+   },
+   {
+    "code": "G",
+    "to": [
+     "IOI Central Boulevard Towers (Basement)",
+     "Asia Square"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Downtown_MRT_station",
+   "https://landtransportguru.net/downtown-station/",
+   "https://commons.wikimedia.org/wiki/Category:Downtown_MRT_Station"
+  ]
+ },
+ "telok-ayer": {
+  "name": "Telok Ayer",
+  "zh": "直落亚逸",
+  "ta": "தெலுக் ஆயர்",
+  "ms": null,
+  "code": "DT18",
+  "opened": "2013-12-22",
+  "structure": "underground",
+  "platform": {
+   "layout": "side",
+   "level": "B2",
+   "depth": -17,
+   "doors": "full",
+   "cars": 3,
+   "note": "Tracks in the middle, a platform on each outer side. Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B1",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B2",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Pale cream-yellow panels along the outer platform walls; white curved surfaces round every opening; curving concourse wall with colourful abstract figures",
+   "wallHex": "#E2DDB8",
+   "accentHex": "#5A3A2A",
+   "floor": "Light grey terrazzo with darker, shadow-shaped patches under the columns",
+   "floorHex": "#B9B5AD",
+   "ceiling": "Smooth white curved ceiling with raised oval coves and downlights",
+   "ceilingHex": "#E2E1DC",
+   "columns": "Bulging barrel-shaped columns clad in dark brown timber-like panels in the concourse",
+   "roof": "Curved oval glass and steel roofs",
+   "roofHex": "#A9B7BA",
+   "entrance": "Oval-plan glazed pavilions along Cross Street, matching the ellipses inside"
+  },
+  "feature": "Everything is an ellipse: round glass lift, oval openings, and fat brown columns shaped like boulders with fake shadows on the floor",
+  "art": {
+   "title": "Charm of Bay",
+   "artist": "Lim Shing Ee",
+   "where": "Concourse columns, floor and walls",
+   "what": "Barrel-like brown 'rocks' round the columns, dark elliptical shadows laid in the floor, and white walls with simple bright shapes on thin branching lines: red, yellow, brown and black dots and figures"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Cross Street",
+     "Amoy Street Food Court",
+     "BEA Building",
+     "City House",
+     "Cecil Court",
+     "Eagles Centre",
+     "Far Eastern Bank Building",
+     "Finexis Building",
+     "Keck Seng Tower",
+     "LKN Building",
+     "MND Building",
+     "Lau Pa Sat Festival Market"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Telok Ayer Street",
+     "AIA Tower",
+     "Amoy Hotel",
+     "Ascott Raffles Place Singapore",
+     "ASO Building",
+     "Bank of Singapore Centre",
+     "Bharat Building",
+     "CapitaGreen",
+     "Capital Square",
+     "China Court",
+     "China Square Central",
+     "China Square Food Centre"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "PWC Building"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Far East Square",
+     "Amoy Hotel",
+     "Fuk Tak Chi Museum",
+     "The Clan Hotel",
+     "Ying Fo Fui Kun"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "ICON Link@ClubStreet",
+     "Mercure ICON Singapore Hotel City Centre"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Telok_Ayer_MRT_station",
+   "https://landtransportguru.net/telok-ayer-station/",
+   "https://commons.wikimedia.org/wiki/Category:Telok_Ayer_MRT_Station"
+  ]
+ },
+ "chinatown": {
+  "name": "Chinatown",
+  "zh": "牛车水",
+  "ta": "சைனாடவுன்",
+  "ms": null,
+  "code": "DT19",
+  "opened": "2013-12-22",
+  "structure": "underground",
+  "platform": {
+   "layout": "side",
+   "level": "B2",
+   "depth": -16,
+   "doors": "full",
+   "cars": 3,
+   "note": "DTL platforms C (to Bukit Panjang) and D (to Sungei Bedok) are side platforms at DTL B2, which is the same height as the NEL concourse (NEL B1). Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L2",
+    "what": "Garden Bridge (Overhead Bridge across Eu Tong Sen Street & New Bridge Road)"
+   },
+   {
+    "id": "L1",
+    "what": "Street level (Bus Stops, Taxi Stand, Pick-Up/Drop-Off point)"
+   },
+   {
+    "id": "B1 (DTL)",
+    "what": "DTL Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B1 (NEL)",
+    "what": "NEL Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, SimplyGo Ticket Office)"
+   },
+   {
+    "id": "B2 (DTL)",
+    "what": "Transfer Linkway (Paid Link between DTL Platform C (B2) & NEL Platforms (B2) via Escalators); Platform C (Downtown Line towards Bukit Panjang); Platform D (Downtown Line towards Sungei Bedok); Transfer Linkway (Paid Link between DTL Platform D (B2) & NEL Concourse (B1))"
+   },
+   {
+    "id": "B2 (NEL)",
+    "what": "Platform A (North East Line towards HarbourFront); Platform B (North East Line towards Punggol Coast); Transfer Linkway (Paid link between NEL Platforms (B2) & Downtown Line Platform C (B2) via Escalators)"
+   }
+  ],
+  "look": {
+   "walls": "Glossy red wall panels at the ends and around openings, white-cream panels between them; red glowing walls in the concourse",
+   "wallHex": "#A8231F",
+   "accentHex": "#C9A227",
+   "floor": "Polished golden-beige granite",
+   "floorHex": "#B99C70",
+   "ceiling": "Dark brown-black perforated metal ceiling with downlights and one light line along the doors",
+   "ceilingHex": "#3A302B",
+   "columns": null,
+   "roof": "Elliptical glass roof (DTL); tilted glass canopy on white steel (Exit A)",
+   "roofHex": "#9FC3BE",
+   "entrance": "The DTL street entrance is an elliptical glass-and-steel building; Exit A at Pagoda Street is an open transparent roof on two white pillars above the escalators"
+  },
+  "feature": "Red walls, dark ceiling, and clothes on poles that seem to flap as you walk past",
+  "art": {
+   "title": "Flying Colours (飞舞)",
+   "artist": "Cheo Chai Hiang",
+   "where": "DTL concourse",
+   "what": "Lenticular panels of laundry hung on bamboo poles: shirts, trousers and cloths in bright colours that appear to move"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Pagoda Street",
+     "Buddha Tooth Relic Temple & Museum",
+     "Chinatown Complex (Market & Food Centre)",
+     "Chinatown Heritage Centre",
+     "Chinatown Visitor Centre",
+     "Kreta Ayer Community Club",
+     "Kreta Ayer People's Theatre",
+     "Lucky Chinatown",
+     "Masjid Jamae (Chulia)",
+     "Sri Mariamman Temple",
+     "The URA Centre",
+     "New Bridge Road"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "People's Park Complex",
+     "OG Building",
+     "Pearl's Hill City Park",
+     "The Majestic",
+     "Yue Hwa Building"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "People's Park Centre",
+     "Family Justice Courts",
+     "Furama City Centre & Shopping Centre",
+     "Ministry of Manpower Building",
+     "State Courts"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "Chinatown Point",
+     "Fook Hai Building",
+     "Hong Lim Complex",
+     "Counselling & Care Centre"
+    ]
+   },
+   {
+    "code": "F",
+    "to": [
+     "Hong Lim Complex",
+     "Buddha Tooth Relic Temple & Museum",
+     "Chinatown Point",
+     "China Square Central",
+     "Chinatown Complex (Market & Food Centre)",
+     "Chinatown Heritage Centre",
+     "Fook Hai Building",
+     "Great Eastern Centre",
+     "Hong Lim Park (Speaker's Corner)",
+     "Marsh & McLennan Centre",
+     "Masjid Jamae (Chulia)",
+     "One Upper Pickering"
+    ]
+   },
+   {
+    "code": "G",
+    "to": [
+     "Chinatown Point (Basement 1)",
+     "Chinatown Point"
+    ]
+   },
+   {
+    "code": "H",
+    "to": [
+     "ICON Link@ClubStreet"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chinatown_MRT_station",
+   "https://landtransportguru.net/chinatown-station/",
+   "https://commons.wikimedia.org/wiki/Category:Chinatown_MRT_Station"
+  ]
+ },
+ "fort-canning": {
+  "name": "Fort Canning",
+  "zh": "福康宁",
+  "ta": "ஃபோர்ட் கெனிங்",
+  "ms": null,
+  "code": "DT20",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -17.5,
+   "doors": "full",
+   "cars": 3,
+   "note": "Two hidden stabling sidings run outside the platform tracks behind a concrete wall, so the box is four tracks wide. 17.5 m is the published depth."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B1",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, Retail Shops)"
+   },
+   {
+    "id": "B2",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Upper walls of horizontal folded metal slats in fresh lime green, darkening to black at the ends; lower walls and columns in polished black panels; carved grey stone walls at the entrance",
+   "wallHex": "#4FA03C",
+   "accentHex": "#141414",
+   "floor": "White-grey terrazzo sides with a wide dark charcoal carpet strip down the centre edged by thin timber-gold lines",
+   "floorHex": "#CFCFCB",
+   "ceiling": "Bronze-brown metal tiles in a gentle arch, with linear lights and downlights",
+   "ceilingHex": "#6B5B4B",
+   "columns": "Pairs of rectangular black glossy columns with a gold vertical line",
+   "roof": "Long shallow roof with timber-look soffit and louvred glass sides",
+   "roofHex": "#8A6B4B",
+   "entrance": "Exit A faces Jubilee Park up a broad flight of granite steps: white portal frames, bronze-brown cladding; Exit B on River Valley Road has a green stone wall and slatted glazing"
+  },
+  "feature": "Lime-green slats and glossy black, with the park right outside; the platform is wide because sidings hide behind both walls",
+  "art": {
+   "title": "Through His Eyes",
+   "artist": "Lim Tze Peng",
+   "where": "Paid concourse wall",
+   "what": "Five framed ink-and-wash paintings on back-lit cream glass: bumboats crowded on the old Singapore River, shophouses and people, in loose black strokes with rust red and pale blue"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "River Valley Road / Clarke Quay",
+     "Clemenceau Ave",
+     "Merchant Court",
+     "Novotel S'pore Clarke Quay",
+     "Robertson Quay",
+     "Robertson Walk",
+     "Shell House",
+     "Singapore Repertory Theatre",
+     "UE Shopping Mall / Square",
+     "ITS Centre"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "River Valley Road / Fort Canning Park",
+     "Clemenceau Ave",
+     "Church of the Sacred Heart",
+     "Fort Canning Arts Centre",
+     "Hotel Fort Canning",
+     "SHRM College",
+     "The Foothills",
+     "The Legends",
+     "Sri Thendayuthapani Temple",
+     "Teochew Building",
+     "Battlebox"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fort_Canning_MRT_station",
+   "https://landtransportguru.net/fort-canning-station/",
+   "https://commons.wikimedia.org/wiki/Category:Fort_Canning_MRT_Station"
+  ]
+ },
+ "bencoolen": {
+  "name": "Bencoolen",
+  "zh": "明古连",
+  "ta": "பென்கூலன்",
+  "ms": null,
+  "code": "DT21",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B6",
+   "depth": -43,
+   "doors": "full",
+   "cars": 3,
+   "note": "43 m is the published depth, the deepest station on the network at opening."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B1",
+    "what": "Linkway (Underpass, Unpaid link to CC2 Bras Basah via Exit C)"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "Staff / Intermediate (Escalators between Concourse & Platforms, Staff Area / Service Corridor)"
+   },
+   {
+    "id": "B4",
+    "what": "Staff (Staff Area / Service Corridor)"
+   },
+   {
+    "id": "B5",
+    "what": "Staff / Intermediate (Escalators between Concourse & Platforms, Staff Area / Service Corridor)"
+   },
+   {
+    "id": "B6",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Curved canyon walls of large tilted enamel panels in burnt orange, amber and yellow, over a base of striped sand-coloured stone; yellow panels above the doors; dark grey stone at the platform ends",
+   "wallHex": "#C9692B",
+   "accentHex": "#E0B04A",
+   "floor": "Pale grey terrazzo with thin charcoal cross-lines; brown-beige blocks upstairs",
+   "floorHex": "#BDB8AE",
+   "ceiling": "Flat white-grey metal panels with downlights; black slats in the concourse",
+   "ceilingHex": "#CDCDCA",
+   "columns": null,
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Exit A is built into the Nanyang Academy of Fine Arts block: steps under a white building with orange and blue fins and the yellow logo fixed on the wall; Exit C is in Hotel Rendezvous"
+  },
+  "feature": "Riding four long banks of escalators down an orange canyon to the deepest platform in Singapore",
+  "art": {
+   "title": "Tracing Memories",
+   "artist": "NAFA students and alumni",
+   "where": "Concourse wall",
+   "what": "Curved white illuminated wall with six life-size walking figures made from hundreds of tiny coloured photographs, joined by one wavering black thread of small pictures and words"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bencoolen Street",
+     "V Hotel Bencoolen",
+     "Middle Road",
+     "Cathedral of the Good Shepherd",
+     "China Cultural Centre",
+     "Church of Saint Joseph",
+     "Church of Saints Peter & Paul",
+     "Fortune Centre",
+     "Maghain Aboth Synagogue",
+     "Lazada One",
+     "Nanyang Academy of Fine Arts (NAFA Campus)",
+     "Singapore Council of Women's Organizations"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Bras Basah Road / Bencoolen Street",
+     "Hotel Mi",
+     "Masjid Bencoolen",
+     "National Museum of Singapore",
+     "Orchard Presbyterian Church",
+     "Parklane Shopping Centre",
+     "Peace Centre",
+     "GR.iD",
+     "Prinsep House",
+     "Rendezvous Hotel",
+     "School of the Arts (SOTA)",
+     "Selegie Arts Centre"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "SMU Underpass",
+     "Singapore Management University (SMU)",
+     "CC2 Bras Basah",
+     "Recognition & Awards",
+     "Extracted from IES released documents",
+     "Linking the Fort Canning and Bencoolen MRT stations",
+     "at 8m and 3m respectively"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bencoolen_MRT_station",
+   "https://landtransportguru.net/bencoolen-station/",
+   "https://commons.wikimedia.org/wiki/Category:Bencoolen_MRT_Station"
+  ]
+ },
+ "jalan-besar": {
+  "name": "Jalan Besar",
+  "zh": "惹兰勿刹",
+  "ta": "ஜாலான் புசார்",
+  "ms": null,
+  "code": "DT22",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B4",
+   "depth": -28,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B1",
+    "what": "Underpass (Linkway, Retail Shops, Faregates)"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "Intermediate (Escalators between Concourse & Platforms, Service Corridor)"
+   },
+   {
+    "id": "B4",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Four-storey void: one side dark copper-brown metal panels, the other pale blue-green glass panels with vertical brown stripes; plain grey-white panels in the concourse",
+   "wallHex": "#4A2F24",
+   "accentHex": "#A9C0B8",
+   "floor": "Big sweeping curves of charcoal, white-grey and pale yellow-beige terrazzo",
+   "floorHex": "#8F8F8C",
+   "ceiling": "Dark charcoal linear metal ceiling with strip lights",
+   "ceilingHex": "#3C3D40",
+   "columns": null,
+   "roof": "White flat roof with a patterned metal screen",
+   "roofHex": "#D9DBDA",
+   "entrance": "Exits A and B: wide granite steps or ramp under a white flat roof, with a perforated bronze lattice screen echoing old window grilles, and pinkish stone walls"
+  },
+  "feature": "Copper-brown canyon with yellow and black curves swirling over the floor",
+  "art": {
+   "title": "A Kaleidoscopic World",
+   "artist": "Lydia Wong",
+   "where": "High wall at the end of the platform",
+   "what": "Graphic mural of deep violet, white and ochre bands cut from shophouse roofs and facades, mirrored left and right, with a circle at the centre holding a black drawing of old shopfronts and street life"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Jalan Besar / Weld Road",
+     "Albert Complex",
+     "Auston Institute of Management",
+     "Madrasah Aljunied Al-Islamiah",
+     "Queen Street Bus Terminal",
+     "Sim Lim Square",
+     "Sim Lim Tower",
+     "Stamford Primary School"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Jalan Besar / Upper Weld Road",
+     "Veerasamy Road",
+     "Church of the True Light",
+     "Kg Kapor Methodist Church",
+     "Masjid Abdul Gafoor",
+     "Singapore Aftercare Association",
+     "The Verge"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jalan_Besar_MRT_station",
+   "https://landtransportguru.net/jalan-besar-station/",
+   "https://commons.wikimedia.org/wiki/Category:Jalan_Besar_MRT_Station"
+  ]
+ },
+ "bendemeer": {
+  "name": "Bendemeer",
+  "zh": "明地迷亚",
+  "ta": "பெண்டிமியர்",
+  "ms": null,
+  "code": "DT23",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B4",
+   "depth": -28,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B1",
+    "what": "Linkway (Underpass, Retail Shops)"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B4",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Tall void with one wall of overlapping 3D boxes in crimson, magenta, purple, light blue and grey, the other a flat patchwork of grey, white, charcoal and dusty pink rectangles",
+   "wallHex": "#8E1F45",
+   "accentHex": "#C2479B",
+   "floor": "Dark and mid grey polished granite with light grey bands",
+   "floorHex": "#77777A",
+   "ceiling": "Dark grey metal with small spotlights",
+   "ceilingHex": "#2F2F33",
+   "columns": null,
+   "roof": "Flat canopy with skylight squares",
+   "roofHex": "#B9BDC0",
+   "entrance": "Exits A and B: steps up under a flat canopy between bronze-grey metal panel walls with a tall blue glass window; blocks of dusty pink, white and grey behind"
+  },
+  "feature": "Jumble of crimson, magenta and purple boxes bursting out of the wall, seen from the bridges above",
+  "art": {
+   "title": "And A New World",
+   "artist": "Cristene Chang",
+   "where": "Concourse wall",
+   "what": "A long slanted strip of cream mosaic with embroidered-looking peonies, phoenix, waves and birds in coral, turquoise and navy, broken into leaning segments"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Kallang Bahru / Jalan Lembah Kallang",
+     "BS Bendeemer Centre",
+     "Holy Trinity Church",
+     "Jalan Besar Sports Centre",
+     "Jalan Besar Stadium / Swimming Complex",
+     "Singapore Casket",
+     "Singapore Post Kallang Delivery Base"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Kallang Bahru / Kallang Avenue",
+     "Banchong Building",
+     "CT Hub",
+     "Pek Chuan Building",
+     "Vanguard Campus"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bendemeer_MRT_station",
+   "https://landtransportguru.net/bendemeer-station/",
+   "https://commons.wikimedia.org/wiki/Category:Bendemeer_MRT_Station"
+  ]
+ },
+ "geylang-bahru": {
+  "name": "Geylang Bahru",
+  "zh": "芽笼峇鲁",
+  "ta": "கேலாங் பாரு",
+  "ms": null,
+  "code": "DT24",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -22,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B1",
+    "what": "Linkway (Underpass, Retail Shops)"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Cream-white horizontal panels with thin dark grooves; grey angular facets round the oval opening; brownish-pink granite at street level",
+   "wallHex": "#D8D2C2",
+   "accentHex": "#8A6034",
+   "floor": "Cream terrazzo with large overlapping circles and curves drawn in maroon and tan",
+   "floorHex": "#CDBFA6",
+   "ceiling": "A giant timber-brown leaf hangs under a black ceiling over the escalators; white panels with a triangular grid in the concourse",
+   "ceilingHex": "#1F1F22",
+   "columns": "Round white columns at the entrances",
+   "roof": "White flat canopy",
+   "roofHex": "#E3E3E0",
+   "entrance": "Exits A and B: pink-brown stone steps, round white posts, white canopy, brick-coloured stone lift block"
+  },
+  "feature": "Leaf-shaped oval opening with a big brown ribbed leaf ceiling floating above it",
+  "art": {
+   "title": "Constructed Memories",
+   "artist": "Marienne Yang",
+   "where": "Concourse and platform walls",
+   "what": "Everyday HDB flat objects (clocks, bowls, chairs, lamps, plants) photographed or modelled and placed in neat groups as if on household shelves"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Kallang Bahru / Geylang Bahru",
+     "Automobile Association of Singapore (AAS)",
+     "Baptist Golden Age Home",
+     "GB Point",
+     "Geylang Bahru Market & Hawker Ctr",
+     "Jalan Besar Town Council",
+     "Kallang Bahru Swimming Complex",
+     "Kolam Ayer CC",
+     "Kolam Ayer NPP",
+     "MOM Services Centre",
+     "Singapore College of Traditional Chinese Medicine",
+     "S'pore Life Saving Society"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Kallang Bahru / Geylang Bahru Terrace",
+     "Ace SHRM College",
+     "Geylang Bahru Ind Estate",
+     "Geylang West CC",
+     "Kallang Distripark"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geylang_Bahru_MRT_station",
+   "https://landtransportguru.net/geylang-bahru-station/",
+   "https://commons.wikimedia.org/wiki/Category:Geylang_Bahru_MRT_Station"
+  ]
+ },
+ "mattar": {
+  "name": "Mattar",
+  "zh": "玛达",
+  "ta": "மாத்தார்",
+  "ms": null,
+  "code": "DT25",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B4",
+   "depth": -30,
+   "doors": "full",
+   "cars": 3,
+   "note": "Two hidden sidings run outside the platform tracks behind a concrete wall. Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, Retail Shops)"
+   },
+   {
+    "id": "B3",
+    "what": "Staff (Service Corridor)"
+   },
+   {
+    "id": "B4",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "High void clad in brushed aluminium-champagne panels that lean inwards; white panels lower down and brown ones at the street",
+   "wallHex": "#A9A28F",
+   "accentHex": "#8A5636",
+   "floor": "Beige-gold granite in staggered plank blocks with dark grey blocks at the doors",
+   "floorHex": "#C4AA82",
+   "ceiling": "Champagne-coloured aluminium panels with short strip lights and downlights; brown slats in one strip",
+   "ceilingHex": "#BDB29A",
+   "columns": "Chunky rectangular black granite columns on the platform and in the concourse",
+   "roof": "Long flat overhanging roof with stacked slatted boxes above",
+   "roofHex": "#B9B7AE",
+   "entrance": "Exit B is a low, flat-roofed glazed pavilion in a green field by Merpati Road, topped by a slatted brown-and-white box, orange-brown steps, dark-teal header sign"
+  },
+  "feature": "Pieces of agarwood the size of a bus floating on pale walls beside the escalators",
+  "art": {
+   "title": "Agar Panel",
+   "artist": "Genevieve Chua",
+   "where": "Walls flanking the escalators above the platform",
+   "what": "133 enamel panels: enormous torn shards of brown agarwood floating on a pale lilac-grey space sprinkled with tiny blue dots and white specks"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Merpati Road",
+     "Canossa Convent",
+     "Canossa Catholic Primary School",
+     "Canossaville Children's Home",
+     "Canossian School"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Mattar Road",
+     "Andrew & Grace Home",
+     "Church of Saint Stephen",
+     "Circuit Road Food Centre",
+     "Darul Ihsan Orphanage",
+     "Grace Baptist Church",
+     "Home United Youth Football Academy",
+     "MacPherson Primary School",
+     "Masjid Sallim Mattar"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mattar_MRT_station",
+   "https://landtransportguru.net/mattar-station/",
+   "https://commons.wikimedia.org/wiki/Category:Mattar_MRT_Station"
+  ]
+ },
+ "macpherson": {
+  "name": "MacPherson",
+  "zh": "麦波申",
+  "ta": "மெக்பர்சன்",
+  "ms": null,
+  "code": "DT26",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "side",
+   "level": "B4",
+   "depth": -30,
+   "doors": "full",
+   "cars": 3,
+   "note": "Side platforms C (to Bukit Panjang) and D (to Sungei Bedok), below and across the Circle Line island at B2. Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level (Bus stops, Taxi stand, pick-up/drop-off point)"
+   },
+   {
+    "id": "B1",
+    "what": "CCL Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre,; Unpaid Link between Circle Line & Downtown Line Stations)"
+   },
+   {
+    "id": "B2",
+    "what": "Platform A (Circle Line (Anticlockwise ↺) via Serangoon); Platform B (Circle Line (Clockwise ↻) via Paya Lebar); DTL Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, Retail Shops; Unpaid Link between Circle Line & Downtown Line Stations)"
+   },
+   {
+    "id": "B4",
+    "what": "Platform C (Downtown Line towards Bukit Panjang); Platform D (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Glossy white panels in the DTL shafts and platforms; a wall of saturated red and orange-red glass panels in a slanted, broken pattern beside the eastbound escalators; white walls with thin red horizontal lines in the linkway",
+   "wallHex": "#E9E8E4",
+   "accentHex": "#C2301E",
+   "floor": "Warm beige-pink granite, orange-tan in the linkway, charcoal blocks at the doors",
+   "floorHex": "#CDB297",
+   "ceiling": "White linear metal strips and perforated trays with black gaps",
+   "ceilingHex": "#DCDCD8",
+   "columns": "Black granite-clad rectangular columns in the concourse",
+   "roof": "Thin white roof with rounded overhanging edge",
+   "roofHex": "#D6D8D6",
+   "entrance": "Exit D: small glass box with a flat overhanging roof beside the canal; Exit E: glass hall next to a big vent building clad in white horizontal strips and black louvres"
+  },
+  "feature": "A red shard wall beside the escalators and white-and-red word walls; DTL platforms sit either side of and below the Circle Line",
+  "art": {
+   "title": "Trail of Thoughts",
+   "artist": "Aminah Mohd Sa'at (Neng)",
+   "where": "Linkway wall",
+   "what": "Words in several languages in grey and white, some raised in 3D letters (\"What Makes...\", 'kampong feeling'), running on white panels ruled with red lines"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Paya Lebar Road / Circuit Link",
+     "AZ @ Paya Lebar",
+     "Da Sheng Kong Chinese Temple",
+     "Fang Huo Yuan Temple",
+     "Kampong Ubi Industrial Estate",
+     "Tien Seng Tua Temple",
+     "Traffic Police",
+     "Trinity Christian Centre"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Paya Lebar Road / Arumugam Road",
+     "Aztech",
+     "Cheng Hong Siang Tng Temple",
+     "Kim Hong Temple",
+     "Paya Ubi Industrial Park",
+     "Public Transport Security Command",
+     "Seng Hong Temple",
+     "Society of Sheng Hong Welfare Services",
+     "Ubi Techpark"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Paya Lebar Road"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Circuit Road / Pipit Road",
+     "MacPherson NPP",
+     "MacPherson Moral & Family Service Centre"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "Circuit Link / Circuit Road",
+     "Circuit Road Market & Food Centre"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/MacPherson_MRT_station",
+   "https://landtransportguru.net/macpherson-station/",
+   "https://commons.wikimedia.org/wiki/Category:MacPherson_MRT_Station"
+  ]
+ },
+ "ubi": {
+  "name": "Ubi",
+  "zh": "乌美",
+  "ta": "உபி",
+  "ms": null,
+  "code": "DT27",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -21,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Void wall of glossy navy-to-royal blue rectangular panels broken by short vertical dashes of green and white; opposite walls white with thin horizontal green lines",
+   "wallHex": "#223B8F",
+   "accentHex": "#3C8A43",
+   "floor": "Beige-grey terrazzo with charcoal blocks at the doors and a black-and-white dashed band across the hall",
+   "floorHex": "#BDB3A4",
+   "ceiling": "Flat white metal panels with round downlights, black gaps at the edges",
+   "ceilingHex": "#DCDBD7",
+   "columns": "Rectangular columns clad in black sparkly granite",
+   "roof": "Flat roof over triangulated metal screen walls",
+   "roofHex": "#A08F7B",
+   "entrance": "Exits A and B: pinkish-brown stone and beige metal walls with a triangle-lattice screen, wide steps, teal header sign, next to the yellow-banded Wangi industrial building"
+  },
+  "feature": "Deep blue wall flecked with green, glass lift box in the middle of the platform",
+  "art": {
+   "title": "Staple",
+   "artist": "Zainudin Samsuri",
+   "where": "Stone wall above the escalators and at several spots in the station",
+   "what": "Large wall-mounted line sculptures in bent stainless-steel tube, tracing a faceted wire outline of the tapioca plant: a curling root, leaves and flowers"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Ubi Ave 2 (Westbound) / Ubi Ave 1",
+     "CES Building",
+     "Excalibur Centre",
+     "Hola Centre",
+     "Maha Bodhi School",
+     "Manjusri Secondary School",
+     "Techniques Centre",
+     "Ubi Techpark"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Ubi Ave 2 (Eastbound) / Ubi Rd 3",
+     "Automobile Megamart",
+     "Boon Teck Home",
+     "E-Park @ Ubi",
+     "Frontier",
+     "Focus One",
+     "Fulco Building",
+     "Kah Motors",
+     "Kai Lim @ Ubi",
+     "Kampong Ubi Industrial Estate",
+     "Olympia Industrial Building",
+     "Pioneers & Leaders Centre"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ubi_MRT_station",
+   "https://landtransportguru.net/ubi-station/",
+   "https://commons.wikimedia.org/wiki/Category:Ubi_MRT_Station"
+  ]
+ },
+ "kaki-bukit": {
+  "name": "Kaki Bukit",
+  "zh": "加基武吉",
+  "ta": "காக்கி புக்கிட்",
+  "ms": null,
+  "code": "DT28",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -22,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B1",
+    "what": "Intermediate (Stairs between Street Level & Concourse Level)"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Light grey panels in long staggered horizontal strips separated by thin navy lines; a deep blue-violet feature wall and soffit over the lift",
+   "wallHex": "#B9BABA",
+   "accentHex": "#2A2C86",
+   "floor": "Light grey speckled terrazzo with charcoal blocks at the doors",
+   "floorHex": "#C3C1BB",
+   "ceiling": "Flat grey-white panels with short strip lights; dark blue panels over the void",
+   "ceilingHex": "#C5C5C3",
+   "columns": "Large rectangular columns clad in dark grey flamed granite, like cut rock",
+   "roof": "Flat metal canopy",
+   "roofHex": "#B5B8BA",
+   "entrance": "Exits A and B: open-sided halls with grey stone steps, grey block walls and white soffits, teal header sign"
+  },
+  "feature": "Quarry-like grey stone and layered strips against an indigo wall; three small screens keep writing 'Welcome to Kaki Bukit' by hand",
+  "art": {
+   "title": "Welcome to Kaki Bukit",
+   "artist": "Hans Tan",
+   "where": "Platform information kiosks and concourse",
+   "what": "Dark upright kiosk with three stacked white screens on which strangers' handwriting slowly writes 'welcome', 'to' and 'Kaki Bukit' in different languages"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Kaki Bukit Avenue 1 (Eastbound)",
+     "Eunos Techpark",
+     "Kaki Bukit Industrial Estate",
+     "Kaki Bukit Techpark I",
+     "Kaki Bukit Techpark II",
+     "Masjid Alkaff Kampong Melayu",
+     "Shun Li Industrial Park"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Kaki Bukit Avenue 1 (Westbound) / Jalan Damai",
+     "Chong Teck Siang Tng Temple",
+     "Teck Hai Keng Temple",
+     "Telok Kurau Primary School"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaki_Bukit_MRT_station",
+   "https://landtransportguru.net/kaki-bukit-station/",
+   "https://commons.wikimedia.org/wiki/Category:Kaki_Bukit_MRT_Station"
+  ]
+ },
+ "bedok-north": {
+  "name": "Bedok North",
+  "zh": "勿洛北",
+  "ta": "பிடோக் நார்த்",
+  "ms": null,
+  "code": "DT29",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B4",
+   "depth": -28,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B4",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Four-storey void: one wall white and pale grey-green panels in tall slanted wedge-shaped stripes, the other a wall of projecting dark copper-brown boxes with green edges",
+   "wallHex": "#DEDED9",
+   "accentHex": "#5B3423",
+   "floor": "Pale beige-pink granite with thin dark grey cross-lines and grey blocks at the doors",
+   "floorHex": "#C6BCAF",
+   "ceiling": "White metal ceiling with fine line pattern, gently folded",
+   "ceilingHex": "#E0E0DD",
+   "columns": "Free-standing steel-framed lift tower rising the full height of the void",
+   "roof": "Folded grey metal roofs over red-brown louvre boxes",
+   "roofHex": "#8C9093",
+   "entrance": "Low pavilions on a grassy slope: angular grey metal roof, red-brown terracotta slats, white posts, long covered linkway"
+  },
+  "feature": "Copper boxes pushing out from one wall, painted umbrella-tree leaves drifting up the other",
+  "art": {
+   "title": "Dedaun Masa (Leaves of Time)",
+   "artist": "Ahmad Abu Bakar",
+   "where": "Underpass wall and platform void",
+   "what": "Clusters of long-fingered umbrella-tree leaves in dark green, bright green and dried brown scattered over white walls, as if blown along"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bedok North Road (Northbound)",
+     "Advanex",
+     "Bedok Industrial Park C",
+     "Dou Yee Building"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Bedok North Road (Southbound)",
+     "Bedok Town Park",
+     "Damai Primary School",
+     "Siglap Park Connector"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Bedok North Housing Estate",
+     "Church of Christ",
+     "Eunos NPP"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bedok_North_MRT_station",
+   "https://landtransportguru.net/bedok-north-station/",
+   "https://commons.wikimedia.org/wiki/Category:Bedok_North_MRT_Station"
+  ]
+ },
+ "bedok-reservoir": {
+  "name": "Bedok Reservoir",
+  "zh": "勿洛蓄水池",
+  "ta": "பிடோக் ரெசவோர்",
+  "ms": null,
+  "code": "DT30",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -22,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "One void wall in dark brown square panels that tilt out like fish scales, with turquoise squares showing between them; the other of light silver-grey panels with slanted joints; a turquoise strip above the doors",
+   "wallHex": "#3E2F29",
+   "accentHex": "#5FB5BE",
+   "floor": "Cream-beige polished terrazzo on the platform; dark grey stone with white scattered dashes in the underpass; rings in the concourse floor",
+   "floorHex": "#CFC5B4",
+   "ceiling": "Silver-white metal panel grid; concourse ceiling in concentric circles like ripples",
+   "ceilingHex": "#CDCED0",
+   "columns": null,
+   "roof": "Flat white canopy",
+   "roofHex": "#DADCDD",
+   "entrance": "Exits A and B: white soffit over broad pale steps, grey posts, full-height glazing"
+  },
+  "feature": "Turquoise and dark brown scales on the wall and a bubble-shaped mirror-steel bench",
+  "art": {
+   "title": "Somewhere Else",
+   "artist": "Ng Chee Yong",
+   "where": "Lift shaft on the platform, floor and bench",
+   "what": "Lift shaft in grey steel with bright blue dripping capital letters: 'What matters is not where you're going but where your dreams are headed'; droplet circles in the floor and a chrome bench of fused droplets"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bedok North Avenue 3 (Northbound)",
+     "Bedok Park Connector",
+     "Bedok Town Park",
+     "Muhammadiyah Welfare Home",
+     "Yu Neng Primary School"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Bedok North Avenue 3 (Southbound)",
+     "Bedok Green Secondary School",
+     "Bedok Park Connector",
+     "Bedok Reservoir Park",
+     "Red Swastika"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bedok_Reservoir_MRT_station",
+   "https://landtransportguru.net/bedok-reservoir-station/",
+   "https://commons.wikimedia.org/wiki/Category:Bedok_Reservoir_MRT_Station"
+  ]
+ },
+ "tampines-west": {
+  "name": "Tampines West",
+  "zh": "淡滨尼西",
+  "ta": "தெம்பினிஸ் வெஸ்ட்",
+  "ms": null,
+  "code": "DT31",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -24,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B1",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Three-storey void with leaning trapezoid panels of pale yellow ribbed glass and white, framed in burnt orange",
+   "wallHex": "#D6C79A",
+   "accentHex": "#C2661C",
+   "floor": "White-grey terrazzo with a dark grey slate strip along the platform doors",
+   "floorHex": "#CDCBC6",
+   "ceiling": "White linear and panel ceiling with rows of lights",
+   "ceilingHex": "#DDDCD8",
+   "columns": "One concrete column holding up a round balcony; glazed orange lift tower",
+   "roof": "White soffit on orange pillars",
+   "roofHex": "#E3E3DF",
+   "entrance": "Exits A and B: big square pillars and walls in glossy bright orange on white stone bases, grey steps"
+  },
+  "feature": "Orange everywhere, and a huge crowd mural spilling down the void wall",
+  "art": {
+   "title": "Welcome to Jingapore!",
+   "artist": "Jing Quek",
+   "where": "High void wall over the escalators",
+   "what": "Huge photo collage of hundreds of local people cut out and heaped together with bits of HDB blocks, in bright colours on white"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Tampines Avenue 4",
+     "Saint Hilda's Primary School",
+     "Saint Hilda's Secondary School",
+     "S'pore SOKA Association HQ",
+     "Tampines Park Connector",
+     "Tampines West Community Club",
+     "Temasek Polytechnic"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Tampines Avenue 1",
+     "Chapel of Christ the Redeemer",
+     "Jamiyah Home for the Aged (Darul Takrim)",
+     "Junyuan Primary School",
+     "Pathlight School (Tampines)",
+     "SAFRA Tampines",
+     "Tampines NPC",
+     "Tampines Park Connector",
+     "Tampines SOKA Centre",
+     "Future underpass to Tampines Street 94",
+     "As specified in HDB tender documents"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tampines_West_MRT_station",
+   "https://landtransportguru.net/tampines-west-station/",
+   "https://commons.wikimedia.org/wiki/Category:Tampines_West_MRT_Station"
+  ]
+ },
+ "tampines": {
+  "name": "Tampines",
+  "zh": "淡滨尼",
+  "ta": "தெம்பனிஸ்",
+  "ms": null,
+  "code": "DT32",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -24,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L2",
+    "what": "EWL Platform A (East West Line towards Pasir Ris); EWL Platform B (East West Line towards Tuas Link)"
+   },
+   {
+    "id": "L1",
+    "what": "EWL Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, SimplyGo Ticket Office, Retail Shops); Street Level (Tampines Bus Interchange, Tampines Concourse Bus Interchange, Bus stops, Taxi stand, pick-up/drop-off point, Retail Shops,; Public Transfer Area between East West Line & Downtown Line)"
+   },
+   {
+    "id": "B1",
+    "what": "Subway (Underpass, Retail Shops, Wellness Village)"
+   },
+   {
+    "id": "B2",
+    "what": "DTL Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "DTL Platform A (Downtown Line towards Bukit Panjang); DTL Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Black glossy panels at the ends, one long amber-brown wall of large metal panels, pale grey-white panels and brushed steel escalator undersides; white panels in the underpass",
+   "wallHex": "#B87525",
+   "accentHex": "#1D1D1F",
+   "floor": "Mid-grey granite with white and charcoal planks",
+   "floorHex": "#A2A19F",
+   "ceiling": "White faceted folded panels over the void; grey metal with downlights over the platform; fine white ribs in the underpass",
+   "ceilingHex": "#D3D3D0",
+   "columns": "Large round columns clad in dark grey",
+   "roof": "Curved steel-ribbed tube with louvres (Exit E)",
+   "roofHex": "#8D9296",
+   "entrance": "DTL Exit E is a tubular shell of curved white ribs with orange end panels by Tampines Concourse; the EWL half is an elevated station under a curved roof"
+  },
+  "feature": "A giant white circle on one black wall facing a giant orange capsule on the other",
+  "art": {
+   "title": "The Big Round & The Tall Long",
+   "artist": "Studio Juju (Timo Wong and Priscilla Lui)",
+   "where": "Two opposite black walls at the ends of the DTL platform void",
+   "what": "A plain cream-white disc 7 m across, facing an upright orange-red bar 9 m high with fully rounded ends; both slightly raised with a soft fabric-like surface"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bus Interchange",
+     "Tampines Bus Interchange",
+     "Tampines Concourse Bus Interchange",
+     "AIA Tampines",
+     "Asia Green",
+     "Hitachi Square",
+     "OCBC Tampines Centre One",
+     "Sun Plaza Park",
+     "Tampines Central Post Office (Telepark)",
+     "TeleparkOur Tampines Hub",
+     "Hawker Centre",
+     "HDB Tampines Branch Office"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Tampines Central 4 / Tampines One",
+     "Kheng Chiu Happy Lodge",
+     "Tampines One",
+     "Tampines Polyclinic"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Tampines Central 5 / Tampines Mall",
+     "Century Square",
+     "CPF Tampines Building",
+     "NTUC Income@Tampines Junction",
+     "NTUC Income@Tampines Point",
+     "OCBC Tampines Centre Two",
+     "Tampines Mall",
+     "Tampines Plaza 1",
+     "Tampines Plaza 2",
+     "UOB Tampines Centre"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Tampines Central 1 / Bus Interchange",
+     "Tampines Bus Interchange",
+     "Century Square",
+     "Cycling Path & Park Connector",
+     "Eastlink Mall",
+     "Sun Plaza Park",
+     "Tampines Mall",
+     "Tampines North Community Centre",
+     "Tampines One",
+     "Tampines Polyclinic"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "Tampines Concourse",
+     "Tampines Concourse Bus Interchange",
+     "British Council (Tampines)",
+     "Hitachi"
+    ]
+   },
+   {
+    "code": "F",
+    "to": [
+     "Tampines Central 1 / Bus Interchange",
+     "Abacus Plaza",
+     "AIA Tampines",
+     "CPF Tampines Building",
+     "Income at Tampines Junction",
+     "Income at Tampines Point",
+     "Masjid Darul Ghufran",
+     "OCBC Tampines Centre One",
+     "OCBC Tampines Centre Two",
+     "Our Tampines Hub",
+     "Tampines Bus Interchange",
+     "Tampines Plaza"
+    ]
+   },
+   {
+    "code": "G",
+    "to": [
+     "Tampines Central 1 / Bus Interchange"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tampines_MRT_station",
+   "https://landtransportguru.net/tampines-station/",
+   "https://commons.wikimedia.org/wiki/Category:Tampines_MRT_Station"
+  ]
+ },
+ "tampines-east": {
+  "name": "Tampines East",
+  "zh": "淡滨尼东",
+  "ta": "தெம்பினிஸ் ஈஸ்ட்",
+  "ms": null,
+  "code": "DT33",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -24,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level"
+   },
+   {
+    "id": "B1",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, Retail Shop)"
+   },
+   {
+    "id": "B3",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "Three-storey void with leaning trapezoid panels in grey-white and ribbed lilac, framed in strong purple",
+   "wallHex": "#B9B8BD",
+   "accentHex": "#5E3A8C",
+   "floor": "White-grey terrazzo with a dark grey slate strip along the platform doors",
+   "floorHex": "#C9C8C5",
+   "ceiling": "White-grey perforated panels with strip lights and thin purple lines",
+   "ceilingHex": "#CFCFD1",
+   "columns": "Dark blue-purple glass lift tower",
+   "roof": "Shallow sloping metal roof, dark soffit",
+   "roofHex": "#8B8E93",
+   "entrance": "Exits A to D: purple-tiled walls and pillars; Exit D has a purple tower with a pale blue glass lantern carrying the yellow MRT logo"
+  },
+  "feature": "The purple twin of Tampines West, with its own giant crowd collage",
+  "art": {
+   "title": "Welcome to Jingapore!",
+   "artist": "Jing Quek",
+   "where": "High void wall",
+   "what": "A fan-shaped burst of hundreds of cut-out residents, flats, palm trees, slippers and street signs on a white panel lit by six spotlights"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Tampines Avenue 7",
+     "Tampines North Park",
+     "Gongshang Primary School",
+     "HDB Blks 44x—46x"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Tampines Avenue 2",
+     "Tampines East CC",
+     "Tampines N2 Market",
+     "Tampines Street 23/24",
+     "HDB Blks 20x—22x"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Tampines Avenue 2",
+     "Cycling Path and Park Connector",
+     "Ngee Ann Secondary School",
+     "HDB Blks 30x—31x",
+     "HDB Blks 37x—39x"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Tampines Avenue 9",
+     "Dunman Secondary School",
+     "HDB Blks 48x—49x"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tampines_East_MRT_station",
+   "https://landtransportguru.net/tampines-east-station/",
+   "https://commons.wikimedia.org/wiki/Category:Tampines_East_MRT_Station"
+  ]
+ },
+ "upper-changi": {
+  "name": "Upper Changi",
+  "zh": "樟宜上段",
+  "ta": "அப்பர் சாங்கி",
+  "ms": null,
+  "code": "DT34",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B4",
+   "depth": -28,
+   "doors": "full",
+   "cars": 3,
+   "note": "Depth is an estimate from the number of levels, not a published figure."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level (Bus stops, Taxi stand, pick-up/drop-off point)"
+   },
+   {
+    "id": "B2",
+    "what": "Underpass (Underpass to SUTD, Retail Shops)"
+   },
+   {
+    "id": "B3",
+    "what": "Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, Retail Shops)"
+   },
+   {
+    "id": "B4",
+    "what": "Platform A (Downtown Line towards Bukit Panjang); Platform B (Downtown Line towards Sungei Bedok)"
+   }
+  ],
+  "look": {
+   "walls": "White glossy panels crossed by thin orange-red lines that run parallel, turn corners and step down the walls like a maze",
+   "wallHex": "#E6E4DF",
+   "accentHex": "#D3541F",
+   "floor": "White-pale grey terrazzo with charcoal blocks and strips",
+   "floorHex": "#CDCBC7",
+   "ceiling": "White metal panels in long bays with rows of small lights and thin black gaps",
+   "ceilingHex": "#DAD9D5",
+   "columns": "Black granite lift core in the middle of the platform",
+   "roof": "Wide grey canopy edged with an orange line",
+   "roofHex": "#8E9194",
+   "entrance": "Exit A is a long low grey pavilion with an orange-trimmed canopy by the Simei houses; Exit E opens into the SUTD campus through curved glass"
+  },
+  "feature": "Orange lines wrapping the white hall; close to SUTD and Changi Prison",
+  "art": {
+   "title": "I Am Anonymous",
+   "artist": "Boo Junfeng",
+   "where": "Linkway wall at concourse level",
+   "what": "A long band of about 60 black square panels, each the enlarged white-on-black texture of a fingerprint, so the wall reads as fine whorls and ridges"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Jalan Pergam",
+     "Tropicana Condo",
+     "East View Gdn"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Upper Changi Rd East (Westbound)",
+     "Singapore University of Technology and Design (SUTD)",
+     "Somapah Road"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Upper Changi Rd East (Westbound)",
+     "Changi Bethany Church",
+     "Changi Court",
+     "SIA Training Centre"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Jalan Tiga Ratus",
+     "Tropicana Condo",
+     "Golden Shower Pk",
+     "Meragi Rd",
+     "Meragi Terrace"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "SUTD (via SUTD Level B1 Underpass)",
+     "Singapore University of Technology and Design"
+    ]
+   },
+   {
+    "code": "E1",
+    "to": [
+     "SUTD (via SUTD Level B1 Underpass)",
+     "Singapore University of Technology and Design"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Upper_Changi_MRT_station",
+   "https://landtransportguru.net/upper-changi-station/",
+   "https://commons.wikimedia.org/wiki/Category:Upper_Changi_MRT_Station"
+  ]
+ },
+ "expo": {
+  "name": "Expo",
+  "zh": "博览",
+  "ta": "எக்ஸ்போ",
+  "ms": null,
+  "code": "DT35",
+  "opened": "2017-10-21",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -25,
+   "doors": "full",
+   "cars": 3,
+   "note": "25 m is the published depth of the DTL platform."
+  },
+  "levels": [
+   {
+    "id": "L2",
+    "what": "Platform A (East West Line towards Tanah Merah); Platform B (East West Line towards Changi Airport); Lift Lobby (Faregates, Lift to ground level)"
+   },
+   {
+    "id": "L1",
+    "what": "EWL Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre, Lift to EWL Platform, Station Exits); Street Level (Bus stops, Taxi stand, pick-up/drop-off point, Retail Shops)"
+   },
+   {
+    "id": "B1",
+    "what": "Subway (Underpass, Retail Shops); Transfer Linkway (Paid Transfer Link between EWL & DTL Stations)"
+   },
+   {
+    "id": "B2",
+    "what": "DTL Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B3",
+    "what": "Platform C (Downtown Line towards Bukit Panjang); Platform D (Downtown Line terminating trains, alighting only)"
+   }
+  ],
+  "look": {
+   "walls": "One long royal blue panel wall with ghosted capital letters in a slightly darker blue; the other light grey with big slanted letters cut in grey; terracotta-orange louvre wall spelling EXPO in the unpaid link",
+   "wallHex": "#26409A",
+   "accentHex": "#B5632C",
+   "floor": "Mid-grey granite with white and charcoal planks",
+   "floorHex": "#A6A5A3",
+   "ceiling": "White folded faceted panels with black slits, perforated squares",
+   "ceilingHex": "#D2D2CF",
+   "columns": "Large rectangular grey-white column holding the lift",
+   "roof": "EWL: Foster and Partners' titanium-clad ellipse on two pairs of columns; DTL exits: plain flat canopies",
+   "roofHex": "#A9ADAE",
+   "entrance": "Exit A is beside the Singapore EXPO halls, B on Changi South Avenue 1 and C on Expo Drive, near the big elevated East West Line roof; D to G serve Changi Business Park and Changi City Point"
+  },
+  "feature": "Mirror-ball sculpture bulging out of a blue wall beside the escalators; the elevated EWL half is the famous titanium saucer",
+  "art": {
+   "title": "A Banquet",
+   "artist": "Yeo Chee Kiong",
+   "where": "Blue wall beside the unpaid-area escalators",
+   "what": "Two flat mirror-polished chairs drawn in skewed perspective and a cluster of about twenty chrome balls forming a speech bubble, mounted high on a royal blue wall"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Singapore Expo",
+     "Expo Drive",
+     "Upper Changi Road",
+     "Singapore Expo (Halls 1 – 6 and 7 – 9)",
+     "The Max Pavilion",
+     "Max Atria"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Changi South Avenue 1",
+     "Changi Business Park",
+     "Changi City",
+     "Changi City Point",
+     "Capri by Fraser Changi City",
+     "Park Avenue Changi",
+     "ESR BizPark @ Changi",
+     "The Signature",
+     "Standard Chartered @ Changi",
+     "The IBM Place",
+     "Plaza 8 @ CBP",
+     "DBS Asia Hub"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Expo Drive",
+     "Expo Halls 7 – 9",
+     "Singapore University of Technology and Design (SUTD)",
+     "The Max Pavilion"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Changi Business Park",
+     "Capri by Fraser: Changi City",
+     "Changi City Point",
+     "DBS Asia Hub",
+     "Eightrium@CBP",
+     "One@Changi City",
+     "IBP Place",
+     "Plaza8 @ CBP",
+     "Park Avenue Changi",
+     "The Signature",
+     "ESR BizPark @ Changi"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "Changi South Avenue 1",
+     "Capri by Fraser: Changi City",
+     "Changi City Point",
+     "Citi",
+     "DBS Asia Hub",
+     "DBS Schenker Logistics Centre",
+     "One@Changi City",
+     "Thyssen Haniel Logistics Centre",
+     "U-Freight Logistics Centre",
+     "Yusen Logistics"
+    ]
+   },
+   {
+    "code": "F",
+    "to": [
+     "Changi City Point (via B1)",
+     "Changi City Point"
+    ]
+   },
+   {
+    "code": "G",
+    "to": [
+     "ESR BizPark @ Changi (via B1)",
+     "ESR BizPark @ Changi"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Expo_MRT_station",
+   "https://landtransportguru.net/expo-station/",
+   "https://commons.wikimedia.org/wiki/Category:Expo_MRT_Station"
+  ]
+ },
+ "xilin": {
+  "name": "Xilin",
+  "zh": "锡林",
+  "ta": "ஸீலின்",
+  "ms": null,
+  "code": "DT36",
+  "opened": "2026-12-26",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -25,
+   "doors": "full",
+   "cars": 3,
+   "note": "25 m is the published depth."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street level: Xilin Avenue, Changi South Avenue 3, Laguna Golf Green"
+   },
+   {
+    "id": "B1",
+    "what": "Landing on the way to Exit 1"
+   },
+   {
+    "id": "B2",
+    "what": "Concourse (faregates at both ends, Passenger Service Centre), open to the platform below"
+   },
+   {
+    "id": "B3",
+    "what": "DTL Platforms A and B (island)"
+   }
+  ],
+  "look": {
+   "walls": "Long wall of white rounded-square panels in a black grid under a black slope with a line of light, five long curved gold bands on it; glossy bright yellow walls along the concourse walkway opposite and up the exit stairs, with slanted light boxes",
+   "wallHex": "#E2E1DC",
+   "accentHex": "#E3B800",
+   "floor": "Pale grey terrazzo with charcoal chequer blocks near the doors",
+   "floorHex": "#C6C5C1",
+   "ceiling": "The same white rounded squares in a black grid, with thin strip lights between",
+   "ceilingHex": "#DDDCD7",
+   "columns": "Glass lift tower framed in bright yellow",
+   "roof": "Flat dark grey roof with a deep overhang",
+   "roofHex": "#4C4F52",
+   "entrance": "Exit 3 by Xilin Avenue: a tall block of perforated grey metal with yellow squares, over a dark canopy that is yellow underneath. Exits 1 and 2: long glazed pavilions under flat dark roofs with a yellow end wall"
+  },
+  "feature": "Black-and-white rounded squares on wall and ceiling, yellow walkway and yellow lift tower",
+  "art": {
+   "title": null,
+   "artist": null,
+   "where": "White grid wall above the platform",
+   "what": "Five long curved bands made of overlapping small gold-coloured metal scales, set at different heights like the sails of sampans or a wave; inspired by the area's coastal past"
+  },
+  "exits": [
+   {
+    "code": "1",
+    "to": [
+     "Laguna Golf Green",
+     "East Coast Integrated Depot (ECID)",
+     "Laguna National Golf Club"
+    ]
+   },
+   {
+    "code": "2",
+    "to": [
+     "Changi South Avenue 3",
+     "AEI Distribution Centre",
+     "Circle Concord Districentre",
+     "DB Schenker SLC 2",
+     "ebm-papst",
+     "Longxiang Building",
+     "Mapletree Logistics",
+     "U-Freight Logistics Centre",
+     "Xilin Districentre A-D"
+    ]
+   },
+   {
+    "code": "3",
+    "to": [
+     "Xilin Avenue",
+     "AIMS APAC REIT",
+     "ALOG Changi Districentre",
+     "Freight Links Express Districentre",
+     "Hitachi Transport System (Asia)",
+     "Kian Ho Bearings",
+     "Kintetsu World Express",
+     "Makita Singapore",
+     "Mapletree Logistics Trust",
+     "STRIDES Premier",
+     "The Reserve Vault",
+     "UPS House"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "photo",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Xilin_MRT_station",
+   "https://landtransportguru.net/xilin-station/",
+   "https://commons.wikimedia.org/wiki/Category:Xilin_MRT_Station",
+   "https://mothership.sg/2026/12/dtl-tel-bedok-south-sungei-bedok-xilin-stations/",
+   "https://mustsharenews.com/baey-new-mrt-stations/",
+   "https://mustsharenews.com/lta-interiors-new-mrt-stations/"
+  ]
+ },
+ "sungei-bedok": {
+  "name": "Sungei Bedok",
+  "zh": "双溪勿洛",
+  "ta": "சுங்கை பிடோக்",
+  "ms": null,
+  "code": "DT37",
+  "opened": "2026-12-26",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -27,
+   "doors": "full",
+   "cars": 3,
+   "note": "DTL Platforms A and B, one island directly below the TEL island at B2. Terminus; a depot reception track runs parallel to the Platform A track. 27 m is the published depth of the station, taken as the lower (DTL) platform."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "Street Level (Bus Stops, Taxi stand, Pick-up/drop-off point)"
+   },
+   {
+    "id": "B1",
+    "what": "Bicycle Park (Underground Bicycle Parking Facility , Bicycle Kiosk); Concourse (Faregates, Ticketing Service Kiosks, Passenger Service Centre)"
+   },
+   {
+    "id": "B2",
+    "what": "TEL Platform C (Thomson-East Coast Line towards Woodlands North); TEL Platform D (Thomson-East Coast Line towards Woodlands North)"
+   },
+   {
+    "id": "B3",
+    "what": "DTL Platform A (Downtown Line towards Bukit Panjang); DTL Platform B (Downtown Line towards Bukit Panjang)"
+   }
+  ],
+  "look": {
+   "walls": "DTL platform: glossy royal blue panels in a deep band above the doors, plain pale grey panels on the tall side of the void. Upstairs, white vertical ribs run up the long TEL wall and bend into the ceiling; gold, silver, soft green and yellow iridescent tiles by the link between the lines",
+   "wallHex": "#D5D5D3",
+   "accentHex": "#1F4FA3",
+   "floor": "Pale grey terrazzo with charcoal chequer blocks near the doors",
+   "floorHex": "#C1C1BE",
+   "ceiling": "Over the DTL platform: flat white-grey slatted panels with long thin light lines. Over the TEL platform: rippling white wave blades, like a river seen from below",
+   "ceilingHex": "#D9D9D7",
+   "columns": "Square glossy blue columns standing in line with the doors (DTL); black-framed glass lift tower",
+   "roof": "Curved grey fascia roof",
+   "roofHex": "#8F9396",
+   "entrance": "Exits 1 to 3 by Bedok Road and Upper East Coast Road: long glazed pavilions under a flat dark roof with a green end wall, and a pale tower with the green logo sign beside them; next to the bus terminal and food centre"
+  },
+  "feature": "River-wave ceiling; from the TEL platform an opening in the floor lets you ride straight down to the DTL platform. Underground park for 298 bicycles",
+  "art": null,
+  "exits": [
+   {
+    "code": "1",
+    "to": [
+     "Bedok Camp",
+     "Upper East Coast Bus Terminal",
+     "East Coast Park"
+    ]
+   },
+   {
+    "code": "2",
+    "to": [
+     "Bedok Food Centre",
+     "Chee Hoon Kog Moral Promotion Society",
+     "Eastwood Centre",
+     "Grace Bible-Presbyterian Church",
+     "Masjid Al-Taqua",
+     "Moral Home for the Aged Sick",
+     "Wharton Montessori Preschool @ East Coast"
+    ]
+   },
+   {
+    "code": "3",
+    "to": [
+     "Laguna Golf Green"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sungei_Bedok_MRT_station",
+   "https://landtransportguru.net/sungei-bedok-station/",
+   "https://commons.wikimedia.org/wiki/Category:Sungei_Bedok_MRT_Station",
+   "https://mothership.sg/2026/12/dtl-tel-bedok-south-sungei-bedok-xilin-stations/",
+   "https://mustsharenews.com/lta-interiors-new-mrt-stations/"
+  ]
+ }
+}

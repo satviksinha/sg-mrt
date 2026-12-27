@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Singapore's MRT in 3D</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101214">
+<meta name="description" content="Every MRT and LRT line in Singapore at true scale. Fly over the island, walk into any station, and ride the trains.">
+<meta property="og:type" content="website"><meta property="og:title" content="Singapore's MRT in 3D"><meta property="og:description" content="Every MRT and LRT line in Singapore at true scale. Fly over the island, walk into any station, and ride the trains."><meta property="og:url" content="SITE/"><meta property="og:image" content="SITE/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css"></head>
+<body><canvas id="view" tabindex="0" aria-label="Three-dimensional view of Singapore's rail network. Drag to move, scroll to zoom, click a station to visit it."></canvas>
+<div id="labelBox" aria-hidden="true"></div>
+<header id="top"><h1>Singapore's MRT in 3D</h1><button id="back" hidden>Back to the map</button><div class="sp"></div>
+<label id="find"><span class="vh">Find a station</span><input id="q" type="search" placeholder="Find a station" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="hits"></label><button id="lightB" aria-expanded="false" aria-controls="light">Light</button><button id="soundB" aria-pressed="false">Sound</button><button id="aboutB">About</button></header>
+<ul id="hits" class="board" role="listbox" hidden></ul><div id="light" class="board" hidden></div>
+<aside id="station" class="board" hidden aria-live="polite"></aside>
+<div id="ride" class="board" hidden><p id="rideNow"></p><p id="rideNext"></p><div id="rideB"></div></div>
+<button id="act" hidden></button><div id="hint" role="status"></div>
+<nav id="strip" aria-label="Lines and stations"><div class="row"><div id="lines" role="tablist"></div><p id="intro"></p></div><div id="stops" hidden></div></nav>
+<dialog id="about" aria-labelledby="aboutT"><h2 id="aboutT">About this model</h2>
+<p>The network as it runs from 26 December 2026. Every shape and texture here is made by code. No photographs or scans are used in the page. Two background sounds are recordings, everything else you hear is made here.</p>
+<h3>What is real</h3><p>The path of every track, the coast, roads and building outlines come from map data. Exit letters and positions come from the Land Transport Authority's open data. Platform layouts and the look of each station follow published descriptions and photos.</p>
+<h3>What is filled in</h3><p>Most platform depths are worked out from the number of floors, because few are published. Passages between a station hall and its exits follow the real end points, but their exact bends are not published. Trains keep to a made-up timetable, not live running times. Shops, adverts and passengers are invented. The announcements are spoken by a computer voice, not the real announcers. Their wording and order follow recordings and published notes where there are any. The door beeps are made to measured pitches and timings, except on the LRT. The short tunes are our own, not the real ones.</p>
+<h3>Something is wrong?</h3><p>If you know a station better than this model does, <a href="https://github.com/satviksinha/sg-mrt/issues/new/choose" target="_blank" rel="noopener">tell us what is different</a> or <a href="https://github.com/satviksinha/sg-mrt" target="_blank" rel="noopener">fix it yourself</a>. The whole project is open source.</p>
+<h3>Sources</h3><ul><li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">&copy; OpenStreetMap contributors</a>, Open Database Licence. The derived map files keep that licence.</li>
+<li>Contains information from LTA MRT Station Exit and HDB Property Information accessed on 24 December 2026 from data.gov.sg, made available under the terms of the <a href="https://data.gov.sg/open-data-licence" target="_blank" rel="noopener">Singapore Open Data Licence version 1.0</a>.</li>
+<li>Ground heights, modified: &copy; DLR e.V. 2010-2014 and &copy; Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</li><li>Three.js, MIT licence. Sign lettering made from Noto Sans, SIL Open Font Licence 1.1. English voice and station names made with Kokoro-82M, Apache Licence 2.0. The Chinese, Malay and Tamil messages were made with Google Gemini.</li><li>Background sound: <a href="https://freesound.org/s/842000/" target="_blank" rel="noopener">MRT_Orchard</a> by fhauser1 and <a href="https://freesound.org/s/534135/" target="_blank" rel="noopener">Next Station Novina and subway sounds</a> by dpattonwhite, freesound.org, both CC0 (public domain), cut to a stretch without speech.</li></ul>
+<p>This is a personal project. It is not made or approved by the Land Transport Authority, SMRT or SBS Transit.</p><button id="aboutX">Close</button></dialog>
+<div id="stick" aria-hidden="true" hidden><i></i></div>
+<div id="load"><p id="stage" role="status">Reading the network</p><div id="track"><i id="bar"></i></div></div>
+<script type="module" src="js/app/main.js"></script></body></html>

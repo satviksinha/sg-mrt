@@ -1,0 +1,3398 @@
+{
+ "choa-chu-kang": {
+  "name": "Choa Chu Kang",
+  "zh": "蔡厝港",
+  "ta": "சுவா சூ காங்",
+  "ms": null,
+  "code": "BP1",
+  "opened": "1999-11-06",
+  "structure": "elevated",
+  "platform": {
+   "layout": "split-island",
+   "level": "L2",
+   "depth": 8.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Terminus of the Bukit Panjang LRT. The centre island (platforms 1 and 2) is for boarding and the two outer side platforms (3 and 4, opened December 2016) are for getting off. Two tracks. Red fixed barriers with gaps, no moving doors. Rail height is a guess; level with the North South Line platforms."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "shared ticket concourse, street and bus interchange"
+   },
+   {
+    "id": "L2",
+    "what": "LRT centre island and two side platforms; North South Line island platform alongside"
+   },
+   {
+    "id": "M",
+    "what": "transfer mezzanine between the lines"
+   }
+  ],
+  "look": {
+   "walls": "Red steel frame, open sides, white ceiling boards",
+   "wallHex": "#EDE8DE",
+   "accentHex": "#B8321F",
+   "floor": "Orange terracotta tiles with grey tactile strips",
+   "floorHex": "#C56A3A",
+   "ceiling": "White boards under a pitched steel truss, big ceiling fans",
+   "ceilingHex": "#E5E2DA",
+   "columns": "square red-painted steel columns",
+   "roof": "Pitched orange-red tiled roof with raised top, matching the older North South Line station",
+   "roofHex": "#B4522F",
+   "entrance": "White-ceilinged street concourse shared with the North South Line, open front beside Lot One"
+  },
+  "feature": "Everything on the LRT platform is red, under a pitched tiled roof; you board from the middle and get off on the outside.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Lot One Shoppers' Mall",
+     "Choa Chu Kang Bus Interchange",
+     "Choa Chu Kang Centre",
+     "Choa Chu Kang Public Library"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Choa Chu Kang Avenue 4",
+     "Choa Chu Kang Central",
+     "South View Primary School",
+     "Keat Hong Community Club"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Choa Chu Kang Loop",
+     "Choa Chu Kang Bus Interchange",
+     "Choa Chu Kang Park",
+     "Northvale"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "Lot One Shoppers' Mall",
+     "Choa Chu Kang Centre",
+     "Choa Chu Kang Public Library"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Choa_Chu_Kang_MRT/LRT_station",
+   "https://landtransportguru.net/choa-chu-kang-station/",
+   "https://commons.wikimedia.org/wiki/File:NS4_BP1_Choa_Chu_Kang_MRT_Exit_A_20211011_161503.jpg",
+   "https://commons.wikimedia.org/wiki/File:NS4_BP1_Choa_Chu_Kang_MRT-LRT_station_Exterior_202412.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP1_Choa_Chu_Kang_LRT_Platform_1_20210217_155354.jpg",
+   "https://commons.wikimedia.org/wiki/File:Choa_Chu_Kang_LRT_station_(2025)_-_img_01.jpg"
+  ]
+ },
+ "south-view": {
+  "name": "South View",
+  "zh": "南景",
+  "ta": "சவுத் வியூ",
+  "ms": null,
+  "code": "BP2",
+  "opened": "1999-11-06",
+  "structure": "elevated",
+  "platform": {
+   "layout": "side",
+   "level": "L2",
+   "depth": 8.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Two facing side platforms with both tracks between them. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Rail height is a guess; one storey over a tall concourse."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street level, single entrance and ticket concourse, stairs and lifts up to each platform"
+   },
+   {
+    "id": "L2",
+    "what": "two side platforms"
+   }
+  ],
+  "look": {
+   "walls": "Cream-painted concrete with ribbon windows in navy frames; dark red walls by the concourse stairs",
+   "wallHex": "#E4DCC6",
+   "accentHex": "#23307A",
+   "floor": "Terracotta quarry tiles with grey tactile strips",
+   "floorHex": "#A6562F",
+   "ceiling": "Curved white metal strips following the barrel roof, big ceiling fans",
+   "ceilingHex": "#E3E4E2",
+   "columns": "round deep-blue steel columns along each platform",
+   "roof": "Barrel vault in navy metal sheet with overhanging edges",
+   "roofHex": "#2A3A66",
+   "entrance": "Single covered street-level entrance under a small curved navy canopy, gates straight inside"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Choa Chu Kang Way",
+     "Choa Chu Kang Primary School",
+     "South View Primary School",
+     "Keat Hong Shopping Centre",
+     "Uttamayanmuni Buddhist Temple",
+     "Evergreen Place",
+     "Home @ Hong San"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Panjang_LRT_line",
+   "https://landtransportguru.net/south-view-station/",
+   "https://commons.wikimedia.org/wiki/File:BP2_South_View_Exterior.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP2_South_View_LRT_Station_platform_202412.jpg",
+   "https://commons.wikimedia.org/wiki/File:South_View_Stop_platform_15-05-2024.jpg"
+  ]
+ },
+ "keat-hong": {
+  "name": "Keat Hong",
+  "zh": "吉丰",
+  "ta": "கியட் ஹோங்",
+  "ms": null,
+  "code": "BP3",
+  "opened": "1999-11-06",
+  "structure": "elevated",
+  "platform": {
+   "layout": "side",
+   "level": "L2",
+   "depth": 8.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Two facing side platforms with both tracks between them. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Rail height is a guess; one storey over a tall concourse."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street level, single entrance and ticket concourse, stairs and lifts up to each platform"
+   },
+   {
+    "id": "L2",
+    "what": "two side platforms"
+   }
+  ],
+  "look": {
+   "walls": "Cream-painted concrete with ribbon windows in navy frames; dark red walls by the concourse stairs",
+   "wallHex": "#E4DCC6",
+   "accentHex": "#23307A",
+   "floor": "Terracotta quarry tiles with grey tactile strips",
+   "floorHex": "#A6562F",
+   "ceiling": "Curved white metal strips following the barrel roof, big ceiling fans",
+   "ceilingHex": "#E3E4E2",
+   "columns": "round deep-blue steel columns along each platform",
+   "roof": "Barrel vault in navy metal sheet with overhanging edges",
+   "roofHex": "#2A3A66",
+   "entrance": "Single covered street-level entrance under a small curved navy canopy, gates straight inside"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Choa Chu Kang Way",
+     "AlKhair Mosque",
+     "Choa Chu Kang Combined Temple",
+     "Choa Chu Kang Community Centre",
+     "Choa Chu Kang Polyclinic",
+     "Leong Hwa Chan Si Temple – NKF Dialysis Centre"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Panjang_LRT_line",
+   "https://landtransportguru.net/keat-hong-station/",
+   "https://commons.wikimedia.org/wiki/File:BP3_Keat_Hong_station_exterior.jpg",
+   "https://commons.wikimedia.org/wiki/File:Keat_Hong_Stop_platform_15-05-2024.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP3_Keat_Hong_Platform_1.jpg"
+  ]
+ },
+ "teck-whye": {
+  "name": "Teck Whye",
+  "zh": "德惠",
+  "ta": "தெக் வாய்",
+  "ms": null,
+  "code": "BP4",
+  "opened": "1999-11-06",
+  "structure": "elevated",
+  "platform": {
+   "layout": "side",
+   "level": "L2",
+   "depth": 8.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Two facing side platforms with both tracks between them. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Rail height is a guess; one storey over a tall concourse."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street level, single entrance and ticket concourse, stairs and lifts up to each platform"
+   },
+   {
+    "id": "L2",
+    "what": "two side platforms"
+   }
+  ],
+  "look": {
+   "walls": "Cream-painted concrete with ribbon windows in navy frames; dark red walls by the concourse stairs",
+   "wallHex": "#E4DCC6",
+   "accentHex": "#23307A",
+   "floor": "Terracotta quarry tiles with grey tactile strips",
+   "floorHex": "#A6562F",
+   "ceiling": "Curved white metal strips following the barrel roof, big ceiling fans",
+   "ceilingHex": "#E3E4E2",
+   "columns": "round deep-blue steel columns along each platform",
+   "roof": "Barrel vault in navy metal sheet with overhanging edges",
+   "roofHex": "#2A3A66",
+   "entrance": "Single covered street-level entrance under a small curved navy canopy, gates straight inside"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Choa Chu Kang Way",
+     "Choa Chu Kang Neighbourhood Police Post",
+     "ITE College West",
+     "Methodist Church of Incarnation"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Panjang_LRT_line",
+   "https://landtransportguru.net/teck-whye-station/",
+   "https://commons.wikimedia.org/wiki/File:Tech_Whye_Stop_platform_15-05-2024.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP4_Teck_Whye_LRT_Platform_1.jpg"
+  ]
+ },
+ "phoenix": {
+  "name": "Phoenix",
+  "zh": "凤凰",
+  "ta": "ஃபீனிக்ஸ்",
+  "ms": null,
+  "code": "BP5",
+  "opened": "1999-11-06",
+  "structure": "elevated",
+  "platform": {
+   "layout": "side",
+   "level": "L2",
+   "depth": 8.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Two facing side platforms with both tracks between them. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Rail height is a guess; one storey over a tall concourse."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street level, single entrance and ticket concourse, stairs and lifts up to each platform"
+   },
+   {
+    "id": "L2",
+    "what": "two side platforms"
+   }
+  ],
+  "look": {
+   "walls": "Cream-painted concrete with ribbon windows in navy frames; dark red walls by the concourse stairs",
+   "wallHex": "#E4DCC6",
+   "accentHex": "#23307A",
+   "floor": "Terracotta quarry tiles with grey tactile strips",
+   "floorHex": "#A6562F",
+   "ceiling": "Curved white metal strips following the barrel roof, big ceiling fans",
+   "ceilingHex": "#E3E4E2",
+   "columns": "round deep-blue steel columns along each platform",
+   "roof": "Barrel vault in navy metal sheet with overhanging edges",
+   "roofHex": "#2A3A66",
+   "entrance": "Single covered street-level entrance under a small curved navy canopy, gates straight inside"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Choa Chu Kang Road",
+     "Bukit Panjang Gospel Chapel",
+     "Bukit Panjang Post Office",
+     "ECON Medicare Centre",
+     "Teck Whye Primary School",
+     "Teck Whye Secondary School"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Panjang_LRT_line",
+   "https://landtransportguru.net/phoenix-station/",
+   "https://commons.wikimedia.org/wiki/File:BP5_Phoenix_LRT_Station_Concourse.jpg",
+   "https://commons.wikimedia.org/wiki/File:PhoenixLRTExterior.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP5_Phoenix_LRT_Station_exterior.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP5_Phoenix_LRT_Platform_1.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP5_Phoenix_LRT_Platform_2.jpg"
+  ]
+ },
+ "bukit-panjang": {
+  "name": "Bukit Panjang",
+  "zh": "武吉班让",
+  "ta": "புக்கிட் பாஞ்சாங்",
+  "ms": null,
+  "code": "BP6",
+  "opened": "1999-11-06",
+  "structure": "elevated",
+  "platform": {
+   "layout": "side",
+   "level": "L2",
+   "depth": 10.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Two facing side platforms with both tracks between them. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Barriers here are painted deep blue. The loop starts and ends here. Rail height is a guess; there is an extra mezzanine below the platforms."
+  },
+  "levels": [
+   {
+    "id": "L2",
+    "what": "two LRT side platforms"
+   },
+   {
+    "id": "M",
+    "what": "LRT mezzanine with bridges to Hillion Mall and the Downtown Line"
+   },
+   {
+    "id": "L1",
+    "what": "LRT ticket concourse and street"
+   },
+   {
+    "id": "B2",
+    "what": "DTL ticket concourse"
+   },
+   {
+    "id": "B3",
+    "what": "DTL island platform"
+   }
+  ],
+  "look": {
+   "walls": "Cream-painted concrete with ribbon windows in navy frames",
+   "wallHex": "#E4DCC6",
+   "accentHex": "#23307A",
+   "floor": "Terracotta quarry tiles with grey tactile strips",
+   "floorHex": "#A6562F",
+   "ceiling": "Curved white metal strips following the barrel roof, big ceiling fans",
+   "ceilingHex": "#E3E4E2",
+   "columns": "thick round deep-blue steel columns",
+   "roof": "Barrel vault in navy metal sheet",
+   "roofHex": "#2A3A66",
+   "entrance": "Taller block with a zigzag outside stair and a lift tower; the DTL Exit A2 is a glass passage with slanted blue and white fins"
+  },
+  "feature": "The tallest station of the family, with blue barriers and a zigzag stair on the outside.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Petir Road",
+     "Bukit Panjang Bus Interchange",
+     "Hillion Mall",
+     "Bukit Panjang Plaza",
+     "Bukit Panjang Public Library",
+     "Maysprings"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Petir Road",
+     "Bukit Panjang Bus Interchange",
+     "Bukit Panjang Plaza"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Hillion Mall",
+     "Downtown Line",
+     "Bukit Panjang Bus Interchange"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Hillion Mall",
+     "Hillion Residences"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Panjang_MRT/LRT_station",
+   "https://landtransportguru.net/bukit-panjang-station/",
+   "https://commons.wikimedia.org/wiki/File:Bukit_Panjang_Light_Rail_Transit_Station_concourse_09-08-2025.jpg",
+   "https://commons.wikimedia.org/wiki/File:Bukit_Panjang_Station_Exit_A2_09-08-2025.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP6_Bukit_Panjang_exterior_2020-08-08_17-27-13_339.jpg",
+   "https://commons.wikimedia.org/wiki/File:Bukit_Panjang_Light_Rail_Transit_Station_platform_09-08-2025(1).jpg",
+   "https://commons.wikimedia.org/wiki/File:Bukit_Panjang_Light_Rail_Transit_Station_platform_09-08-2025(2).jpg",
+   "https://commons.wikimedia.org/wiki/File:BP6_Bukit_Panjang_LRT_Platform_2.jpg"
+  ]
+ },
+ "petir": {
+  "name": "Petir",
+  "zh": "柏提",
+  "ta": "பெட்டீர்",
+  "ms": null,
+  "code": "BP7",
+  "opened": "1999-11-06",
+  "structure": "elevated",
+  "platform": {
+   "layout": "side",
+   "level": "L2",
+   "depth": 8.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Two facing side platforms with both tracks between them. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Rail height is a guess; one storey over a tall concourse."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street level, single entrance and ticket concourse, stairs and lifts up to each platform"
+   },
+   {
+    "id": "L2",
+    "what": "two side platforms"
+   }
+  ],
+  "look": {
+   "walls": "Cream-painted concrete with ribbon windows in navy frames; dark red walls by the concourse stairs",
+   "wallHex": "#E4DCC6",
+   "accentHex": "#23307A",
+   "floor": "Terracotta quarry tiles with grey tactile strips",
+   "floorHex": "#A6562F",
+   "ceiling": "Curved white metal strips following the barrel roof, big ceiling fans",
+   "ceilingHex": "#E3E4E2",
+   "columns": "round deep-blue steel columns along each platform",
+   "roof": "Barrel vault in navy metal sheet with overhanging edges",
+   "roofHex": "#2A3A66",
+   "entrance": "Single covered street-level entrance under a small curved navy canopy, gates straight inside"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Petir Road",
+     "Fajar Secondary School",
+     "Korean Church in Singapore"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Panjang_LRT_line",
+   "https://landtransportguru.net/petir-station/",
+   "https://commons.wikimedia.org/wiki/File:BP7_Petir_Concourse.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP7_Petir_LRT_Platform_1.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP7_Petir_LRT_tracks.jpg"
+  ]
+ },
+ "pending": {
+  "name": "Pending",
+  "zh": "秉定",
+  "ta": "பெண்டிங்",
+  "ms": null,
+  "code": "BP8",
+  "opened": "1999-11-06",
+  "structure": "elevated",
+  "platform": {
+   "layout": "side",
+   "level": "L2",
+   "depth": 8.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Two facing side platforms with both tracks between them. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Rail height is a guess; one storey over a tall concourse."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street level, single entrance and ticket concourse, stairs and lifts up to each platform"
+   },
+   {
+    "id": "L2",
+    "what": "two side platforms"
+   }
+  ],
+  "look": {
+   "walls": "Cream-painted concrete with ribbon windows in navy frames; dark red walls by the concourse stairs",
+   "wallHex": "#E4DCC6",
+   "accentHex": "#23307A",
+   "floor": "Terracotta quarry tiles with grey tactile strips",
+   "floorHex": "#A6562F",
+   "ceiling": "Curved white metal strips following the barrel roof, big ceiling fans",
+   "ceilingHex": "#E3E4E2",
+   "columns": "round deep-blue steel columns along each platform",
+   "roof": "Barrel vault in navy metal sheet with overhanging edges",
+   "roofHex": "#2A3A66",
+   "entrance": "Single covered street-level entrance under a small curved navy canopy, gates straight inside"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Pending Road",
+     "Bukit Panjang Community Club",
+     "Bukit Panjang Primary School",
+     "Bukit Panjang Neighbourhood Police Post"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Panjang_LRT_line",
+   "https://landtransportguru.net/pending-station/",
+   "https://commons.wikimedia.org/wiki/File:BP8_Pending_LRT_Concourse_20230106_123914.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP8_Pending_LRT_Exterior.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP8_Pending_LRT_Platforms_20230106_124220.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP8_Pending_LRT_Platforms_20230106_124322.jpg"
+  ]
+ },
+ "bangkit": {
+  "name": "Bangkit",
+  "zh": "万吉",
+  "ta": "பங்கிட்",
+  "ms": null,
+  "code": "BP9",
+  "opened": "1999-11-06",
+  "structure": "elevated",
+  "platform": {
+   "layout": "side",
+   "level": "L2",
+   "depth": 8.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Two facing side platforms with both tracks between them. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Rail height is a guess; one storey over a tall concourse."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street level, single entrance and ticket concourse, stairs and lifts up to each platform"
+   },
+   {
+    "id": "L2",
+    "what": "two side platforms"
+   }
+  ],
+  "look": {
+   "walls": "Cream-painted concrete with ribbon windows in navy frames; dark red walls by the concourse stairs",
+   "wallHex": "#E4DCC6",
+   "accentHex": "#23307A",
+   "floor": "Terracotta quarry tiles with grey tactile strips",
+   "floorHex": "#A6562F",
+   "ceiling": "Curved white metal strips following the barrel roof, big ceiling fans",
+   "ceilingHex": "#E3E4E2",
+   "columns": "round deep-blue steel columns along each platform",
+   "roof": "Barrel vault in navy metal sheet with overhanging edges",
+   "roofHex": "#2A3A66",
+   "entrance": "Single covered street-level entrance under a small curved navy canopy, gates straight inside"
+  },
+  "feature": "A band of small patterned square tiles brightens the red stair wall at concourse.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bangkit Road",
+     "Al-Iman Mosque",
+     "Bangkit Road Market",
+     "Beacon Primary School",
+     "Cheng Hwa Cher Siah Temple",
+     "Greenridge Secondary School",
+     "Holland-Bukit Panjang Town Council",
+     "New Creation Church – NKF Dialysis Centre"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Panjang_LRT_line",
+   "https://landtransportguru.net/bangkit-station/",
+   "https://commons.wikimedia.org/wiki/File:BP9_Bangkit_LRT_Concourse.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP9_Bangkit_Station_exterior_1.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP9_Bangkit_LRT_Station_platform_202412.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP9_Bangkit_Platform_1.jpg"
+  ]
+ },
+ "fajar": {
+  "name": "Fajar",
+  "zh": "法嘉",
+  "ta": "ஃபஜார்",
+  "ms": null,
+  "code": "BP10",
+  "opened": "1999-11-06",
+  "structure": "elevated",
+  "platform": {
+   "layout": "side",
+   "level": "L2",
+   "depth": 8.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Two facing side platforms with both tracks between them. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Rail height is a guess; one storey over a tall concourse."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street level, single entrance and ticket concourse, stairs and lifts up to each platform"
+   },
+   {
+    "id": "L2",
+    "what": "two side platforms"
+   }
+  ],
+  "look": {
+   "walls": "Cream-painted concrete with ribbon windows in navy frames; dark red walls by the concourse stairs",
+   "wallHex": "#E4DCC6",
+   "accentHex": "#23307A",
+   "floor": "Terracotta quarry tiles with grey tactile strips",
+   "floorHex": "#A6562F",
+   "ceiling": "Curved white metal strips following the barrel roof, big ceiling fans",
+   "ceilingHex": "#E3E4E2",
+   "columns": "round deep-blue steel columns along each platform",
+   "roof": "Barrel vault in navy metal sheet with overhanging edges",
+   "roofHex": "#2A3A66",
+   "entrance": "Single covered street-level entrance under a small curved navy canopy, gates straight inside"
+  },
+  "feature": "Its lift comes up in the middle of platform 2 instead of at the end.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Fajar Road",
+     "Chi Hock Keng Temple",
+     "Fajar Neighbourhood Shopping Centre"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Panjang_LRT_line",
+   "https://landtransportguru.net/fajar-station/",
+   "https://commons.wikimedia.org/wiki/File:BP10_Fajar_LRT_station_exterior.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP10_Fajar_LRT_Station_platform_202412.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP10_Fajar_LRT_Platform_1.jpg"
+  ]
+ },
+ "segar": {
+  "name": "Segar",
+  "zh": "实加",
+  "ta": "செகார்",
+  "ms": null,
+  "code": "BP11",
+  "opened": "1999-11-06",
+  "structure": "elevated",
+  "platform": {
+   "layout": "side",
+   "level": "L2",
+   "depth": 8.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Two facing side platforms with both tracks between them. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Rail height is a guess; one storey over a tall concourse."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street level, single entrance and ticket concourse, stairs and lifts up to each platform"
+   },
+   {
+    "id": "L2",
+    "what": "two side platforms"
+   }
+  ],
+  "look": {
+   "walls": "Cream-painted concrete with ribbon windows in navy frames; dark red walls by the concourse stairs",
+   "wallHex": "#E4DCC6",
+   "accentHex": "#23307A",
+   "floor": "Terracotta quarry tiles with grey tactile strips",
+   "floorHex": "#A6562F",
+   "ceiling": "Curved white metal strips following the barrel roof, big ceiling fans",
+   "ceilingHex": "#E3E4E2",
+   "columns": "round deep-blue steel columns along each platform",
+   "roof": "Barrel vault in navy metal sheet with overhanging edges",
+   "roofHex": "#2A3A66",
+   "entrance": "Single covered street-level entrance under a small curved navy canopy, gates straight inside"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bukit Panjang Ring Road",
+     "Bukit Panjang Neighbourhood Police Centre",
+     "Greenridge Primary School",
+     "Zhenghua Community Club"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Panjang_LRT_line",
+   "https://landtransportguru.net/segar-station/",
+   "https://commons.wikimedia.org/wiki/File:BP11_Segar_LRT_Exterior_2.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP11_Segar_LRT_Station_Platform_1_202412.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP11_Segar_LRT_Station_Platform_2.jpg"
+  ]
+ },
+ "jelapang": {
+  "name": "Jelapang",
+  "zh": "泽拉邦",
+  "ta": "ஜெலப்பாங்",
+  "ms": null,
+  "code": "BP12",
+  "opened": "1999-11-06",
+  "structure": "elevated",
+  "platform": {
+   "layout": "side",
+   "level": "L2",
+   "depth": 8.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Two facing side platforms with both tracks between them. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Rail height is a guess; one storey over a tall concourse."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street level, single entrance and ticket concourse, stairs and lifts up to each platform"
+   },
+   {
+    "id": "L2",
+    "what": "two side platforms"
+   }
+  ],
+  "look": {
+   "walls": "Cream-painted concrete with ribbon windows in navy frames; dark red walls by the concourse stairs",
+   "wallHex": "#E4DCC6",
+   "accentHex": "#23307A",
+   "floor": "Terracotta quarry tiles with grey tactile strips",
+   "floorHex": "#A6562F",
+   "ceiling": "Curved white metal strips following the barrel roof, big ceiling fans",
+   "ceilingHex": "#E3E4E2",
+   "columns": "round deep-blue steel columns along each platform",
+   "roof": "Barrel vault in navy metal sheet with overhanging edges",
+   "roofHex": "#2A3A66",
+   "entrance": "Single covered street-level entrance under a small curved navy canopy, gates straight inside"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bukit Panjang Ring Road",
+     "Greenridge Shopping Centre",
+     "Zhenghua Secondary School",
+     "Convenant Evangelical Church"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Panjang_LRT_line",
+   "https://landtransportguru.net/jelapang-station/",
+   "https://commons.wikimedia.org/wiki/File:BP12_Jelapang_overview_Exterior.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP12_Jelapang_LRT_station_Platform_202412.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP12_Jelapang_LRT_Platform_2.jpg"
+  ]
+ },
+ "senja": {
+  "name": "Senja",
+  "zh": "信佳",
+  "ta": "சென்ஜா",
+  "ms": null,
+  "code": "BP13",
+  "opened": "1999-11-06",
+  "structure": "elevated",
+  "platform": {
+   "layout": "side",
+   "level": "L2",
+   "depth": 8.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Two facing side platforms with both tracks between them. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Rail height is a guess; one storey over a tall concourse."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street level, single entrance and ticket concourse, stairs and lifts up to each platform"
+   },
+   {
+    "id": "L2",
+    "what": "two side platforms"
+   }
+  ],
+  "look": {
+   "walls": "Cream-painted concrete with ribbon windows in navy frames; dark red walls by the concourse stairs",
+   "wallHex": "#E4DCC6",
+   "accentHex": "#23307A",
+   "floor": "Terracotta quarry tiles with grey tactile strips",
+   "floorHex": "#A6562F",
+   "ceiling": "Curved white metal strips following the barrel roof, big ceiling fans",
+   "ceilingHex": "#E3E4E2",
+   "columns": "round deep-blue steel columns along each platform",
+   "roof": "Barrel vault in navy metal sheet with overhanging edges",
+   "roofHex": "#2A3A66",
+   "entrance": "Single covered street-level entrance under a small curved navy canopy, gates straight inside"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bukit Panjang Ring Road",
+     "Bright Hill Evergreen Home",
+     "Senja Soka Centre",
+     "Senja-Cashew Community Centre",
+     "West View Primary School",
+     "West Spring Secondary School"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Panjang_LRT_line",
+   "https://landtransportguru.net/senja-station/",
+   "https://commons.wikimedia.org/wiki/File:Senja_LRT_Station,_Singapore.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP13_Senja_LRT_Station_platform_1_202412.jpg",
+   "https://commons.wikimedia.org/wiki/File:BP13_Senja_Platform_2.jpg"
+  ]
+ },
+ "sengkang": {
+  "name": "Sengkang",
+  "zh": "盛港",
+  "ta": "செங்காங்",
+  "ms": null,
+  "code": "STC",
+  "opened": "2003-01-18",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 11.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Wide island platform; east and west loop trains share each side and stop at different spots along it. Widened in September 2024. Fixed barriers with gaps, no moving doors. Rail height is a guess; two storeys above the street concourse."
+  },
+  "levels": [
+   {
+    "id": "L3",
+    "what": "LRT island platform"
+   },
+   {
+    "id": "L2",
+    "what": "upper concourse with links to Compass One and footbridges"
+   },
+   {
+    "id": "L1",
+    "what": "shared ticket concourse at street level"
+   },
+   {
+    "id": "B1",
+    "what": "NEL island platform A/B"
+   }
+  ],
+  "look": {
+   "walls": "White steel and clear glass",
+   "wallHex": "#ECEDEB",
+   "accentHex": "#1F5A3C",
+   "floor": "Dark grey-black polished stone",
+   "floorHex": "#3E3D3C",
+   "ceiling": "High arched roof of white ribbed metal on curved white trusses",
+   "ceilingHex": "#D9DAD8",
+   "columns": "slim white steel supports, white trusses",
+   "roof": "Tall arched vault in pale metal and glass over both tracks",
+   "roofHex": "#C9D0D1",
+   "entrance": "Shares the glazed street hall with the North East Line"
+  },
+  "feature": "A tall white arched train shed on top of the shopping block.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Compass One",
+     "Sengkang Public Library",
+     "Sengkang Community Centre",
+     "Sengkang Neighbourhood Police Centre",
+     "Sengkang Polyclinic",
+     "Thong Chai Medical Institution – Sengkang",
+     "Kopitiam Square",
+     "Nan Chiau Primary School"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Bus Interchanges",
+     "Sengkang Bus Interchange",
+     "Compass Heights",
+     "Sengkang Primary School",
+     "Fu Hui Link",
+     "HDB Compasvale Plains",
+     "HDB Compassvale Vista"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Sengkang Square",
+     "The Luxurie",
+     "La Fiesta",
+     "HDB Compassvale Mast",
+     "HDB Compassvale South Gate"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Sengkang East Way",
+     "Compassvale Primary School",
+     "Sengkang Sculpture Park",
+     "HDB Compassvale Gardens",
+     "HDB Compassvale North Gate",
+     "HDB Compassvale Lodge"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_MRT/LRT_station",
+   "https://landtransportguru.net/sengkang-station/",
+   "https://commons.wikimedia.org/wiki/File:STC_Sengkang_LRT_station_and_tracks.jpg",
+   "https://commons.wikimedia.org/wiki/File:STC_Sengkang_Platform_1.jpg"
+  ]
+ },
+ "compassvale": {
+  "name": "Compassvale",
+  "zh": "康埔桦",
+  "ta": "கம்பஸ்வேல்",
+  "ms": null,
+  "code": "SE1",
+  "opened": "2003-01-18",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: East Loop Outer; platform 2: East Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; mid-blue metal panels on beams and lift cores, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7FA3",
+   "floor": "Beige-grey tiles with darker grey bands",
+   "floorHex": "#B9AEA2",
+   "ceiling": "Cream metal strips sloping up to both sides from a central bay, big ceiling fan",
+   "ceilingHex": "#DAD5C8",
+   "columns": "pairs of round blue steel columns in the platform centre",
+   "roof": "Shallow curved metal roof, pale grey, wing edges open at the eaves",
+   "roofHex": "#A9B4BA",
+   "entrance": "Covered stairway with white posts and pale roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Compassvale Street (Westbound)",
+     "Jalan Merdu",
+     "Compassvale Primary School",
+     "Rivervale Community Centre",
+     "CHIJ St. Josephs Convent",
+     "St. Anne’s Church",
+     "HDB Compassvale Haven"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Compassvale Street (Eastbound)",
+     "Compassvale Crescent",
+     "Compassvale Secondary School",
+     "HDB Compassvale Green",
+     "HDB Compassvale Lodge"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_LRT_line",
+   "https://landtransportguru.net/compassvale-station/",
+   "https://commons.wikimedia.org/wiki/File:SE1_Compassvale_LRT_Concourse_20250126_141401.jpg",
+   "https://commons.wikimedia.org/wiki/File:SE1_Compassvale_LRT_Exit_A_20250126_141311.jpg",
+   "https://commons.wikimedia.org/wiki/File:SE1_Compassvale_LRT_platforms_20250126_141509.jpg",
+   "https://commons.wikimedia.org/wiki/File:SE1_Compassvale_LRT_platforms_20250126_141515.jpg"
+  ]
+ },
+ "rumbia": {
+  "name": "Rumbia",
+  "zh": "棕美",
+  "ta": "ரும்பியா",
+  "ms": null,
+  "code": "SE2",
+  "opened": "2003-01-18",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: East Loop Outer; platform 2: East Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; mid-blue metal panels on beams and lift cores, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7FA3",
+   "floor": "Beige-grey tiles with darker grey bands",
+   "floorHex": "#B9AEA2",
+   "ceiling": "Cream metal strips sloping up to both sides from a central bay, big ceiling fan",
+   "ceilingHex": "#DAD5C8",
+   "columns": "pairs of round blue steel columns in the platform centre",
+   "roof": "Shallow curved metal roof, pale grey, wing edges open at the eaves",
+   "roofHex": "#A9B4BA",
+   "entrance": "Covered stairway with white posts and pale roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Rivervale Drive (Westbound)",
+     "Rivervale Cres",
+     "Rivervale Mall",
+     "Rivervale Crest",
+     "St. Anne’s Wood",
+     "CHIJ St. Joseph’s Convent",
+     "HDB Rivervale Place"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Rivervale Drive (Eastbound)",
+     "Rivervale Cres",
+     "Pasir Ris-Punggol Town Council (Rivervale Office)",
+     "Rivervale Primary School",
+     "Sengkang Combined Temple",
+     "Chong Hua Tong Tou Teck Hwee",
+     "Arulmigu Velmurugan Gnanamuneeswarar Temple",
+     "HDB Rivervale Green"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_LRT_line",
+   "https://landtransportguru.net/rumbia-station/",
+   "https://commons.wikimedia.org/wiki/File:SE2_Rumbia_Concourse.jpg",
+   "https://commons.wikimedia.org/wiki/File:SE2_Rumbia_Exit_B.jpg",
+   "https://commons.wikimedia.org/wiki/File:SE2_Rumbia_LRT_platforms_20250126_142230.jpg",
+   "https://commons.wikimedia.org/wiki/File:SE2_Rumbia_LRT_platforms_20250126_142238.jpg"
+  ]
+ },
+ "bakau": {
+  "name": "Bakau",
+  "zh": "码高",
+  "ta": "பக்காவ்",
+  "ms": null,
+  "code": "SE3",
+  "opened": "2003-01-18",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: East Loop Outer; platform 2: East Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; mid-blue metal panels on beams and lift cores, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7FA3",
+   "floor": "Beige-grey tiles with darker grey bands",
+   "floorHex": "#B9AEA2",
+   "ceiling": "Cream metal strips sloping up to both sides from a central bay, big ceiling fan",
+   "ceilingHex": "#DAD5C8",
+   "columns": "pairs of round blue steel columns in the platform centre",
+   "roof": "Shallow curved metal roof, pale grey, wing edges open at the eaves",
+   "roofHex": "#A9B4BA",
+   "entrance": "Covered stairway with white posts and pale roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Rivervale Drive (Northbound)",
+     "North Spring Primary School",
+     "HDB Rivervale Plains",
+     "HDB Rivervale Place",
+     "HDB Rivervale Grove"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Rivervale Drive (Southbound)",
+     "Sengkang East Way",
+     "Sengkang East Drive",
+     "Sengkang Combined Temple",
+     "Chong Hua Tong Tou Teck Hwee",
+     "Arulmigu Velmurugan Gnanamuneeswarar Temple",
+     "HDB Rivervale Bank",
+     "HDB Rivervale View"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_LRT_line",
+   "https://landtransportguru.net/bakau-station/",
+   "https://commons.wikimedia.org/wiki/File:SE3_Bakau_LRT_Concourse_20210303_142536.jpg",
+   "https://commons.wikimedia.org/wiki/File:SE3_Bakau_LRT_Exit_A_20210303_143600.jpg",
+   "https://commons.wikimedia.org/wiki/File:SE3_Bakau_LRT_Platforms_20210303_142256.jpg",
+   "https://commons.wikimedia.org/wiki/File:SE3_Bakau_LRT_Platforms_20210303_142302.jpg"
+  ]
+ },
+ "kangkar": {
+  "name": "Kangkar",
+  "zh": "港脚",
+  "ta": "கங்கார்",
+  "ms": null,
+  "code": "SE4",
+  "opened": "2003-01-18",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: East Loop Outer; platform 2: East Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; mid-blue metal panels on beams and lift cores, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7FA3",
+   "floor": "Beige-grey tiles with darker grey bands",
+   "floorHex": "#B9AEA2",
+   "ceiling": "Cream metal strips sloping up to both sides from a central bay, big ceiling fan",
+   "ceilingHex": "#DAD5C8",
+   "columns": "pairs of round blue steel columns in the platform centre",
+   "roof": "Shallow curved metal roof, pale grey, wing edges open at the eaves",
+   "roofHex": "#A9B4BA",
+   "entrance": "Covered stairway with white posts and pale roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Rivervale Drive (Northbound)",
+     "Rivervale Close",
+     "Rivervale Walk",
+     "Rivervale Lane",
+     "Rivervale Plaza",
+     "North Vista Secondary School",
+     "Park Green",
+     "Austville Residences"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Rivervale Drive (Southbound)",
+     "Sengkang East Drive",
+     "Sungei Serangoon",
+     "Riversound Residence",
+     "HDB Rivervale Edge",
+     "HDB Rivervale Gardens"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_LRT_line",
+   "https://landtransportguru.net/kangkar-station/",
+   "https://commons.wikimedia.org/wiki/File:SE4_Kangkar_LRT_exterior_20200901_203403.jpg",
+   "https://commons.wikimedia.org/wiki/File:SE4_Kangkar_LRT_platforms_20250126_143206.jpg",
+   "https://commons.wikimedia.org/wiki/File:SE4_Kangkar_LRT_platforms_20250126_143227.jpg"
+  ]
+ },
+ "ranggung": {
+  "name": "Ranggung",
+  "zh": "兰岗",
+  "ta": "ரங்கோங்",
+  "ms": null,
+  "code": "SE5",
+  "opened": "2003-01-18",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: East Loop Outer; platform 2: East Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; mid-blue metal panels on beams and lift cores, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7FA3",
+   "floor": "Beige-grey tiles with darker grey bands",
+   "floorHex": "#B9AEA2",
+   "ceiling": "Cream metal strips sloping up to both sides from a central bay, big ceiling fan",
+   "ceilingHex": "#DAD5C8",
+   "columns": "pairs of round blue steel columns in the platform centre",
+   "roof": "Shallow curved metal roof, pale grey, wing edges open at the eaves",
+   "roofHex": "#A9B4BA",
+   "entrance": "Covered stairway with white posts and pale roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Sengkang East Avenue (Eastbound)",
+     "Compassvale Lane",
+     "Compassvale Road",
+     "Punggol Road",
+     "Seng Kang Secondary School",
+     "HDB Compassvale Place",
+     "HDB Compassvale Crest",
+     "HDB Compassvale View"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Sengkang East Avenue (Westbound)",
+     "Compassvale Link",
+     "Punggol Road",
+     "North Vista Primary School",
+     "North Vista Secondary School",
+     "Pasir Ris-Punggol Town Council (Sengkang Office)",
+     "The Rivervale",
+     "HDB Compassvale Arcadia"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_LRT_line",
+   "https://landtransportguru.net/ranggung-station/",
+   "https://commons.wikimedia.org/wiki/File:SE5_Ranggung_LRT_platforms_20200721_111323.jpg",
+   "https://commons.wikimedia.org/wiki/File:SE5_Ranggung_LRT_platform_20200901_204705.jpg"
+  ]
+ },
+ "cheng-lim": {
+  "name": "Cheng Lim",
+  "zh": "振林",
+  "ta": "செங் லிம்",
+  "ms": null,
+  "code": "SW1",
+  "opened": "2013-01-01",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; mid-blue metal panels on beams and lift cores, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7FA3",
+   "floor": "Beige-grey tiles with darker grey bands",
+   "floorHex": "#B9AEA2",
+   "ceiling": "Cream metal strips sloping up to both sides from a central bay, big ceiling fan",
+   "ceilingHex": "#DAD5C8",
+   "columns": "pairs of round blue steel columns in the platform centre",
+   "roof": "Shallow curved metal roof, pale grey, wing edges open at the eaves",
+   "roofHex": "#A9B4BA",
+   "entrance": "Covered stairway with white posts and pale roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": "A covered bridge runs from the concourse to Sengkang General Hospital.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Anchorvale Street (Eastbound)",
+     "Sengkang East Road",
+     "Anchorvale Crescent",
+     "The Vales",
+     "Treasure Chest"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Anchorvale Street (Westbound)",
+     "Sengkang East Road",
+     "Sengkang General Hospital",
+     "HDB Anchorvale Isles"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_LRT_line",
+   "https://landtransportguru.net/cheng-lim-station/",
+   "https://commons.wikimedia.org/wiki/File:SW1_Cheng_Lim_Concourse_and_shop.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW1_Cheng_Lim_exterior_20200830_114456.jpg",
+   "https://commons.wikimedia.org/wiki/File:Cheng_Lim_Station_Platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW1_Cheng_Lim_Platform_1.jpg"
+  ]
+ },
+ "farmway": {
+  "name": "Farmway",
+  "zh": "农道",
+  "ta": "ஃபார்ம்வே",
+  "ms": null,
+  "code": "SW2",
+  "opened": "2007-11-15",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; mid-blue metal panels on beams and lift cores, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7FA3",
+   "floor": "Beige-grey tiles with darker grey bands",
+   "floorHex": "#B9AEA2",
+   "ceiling": "Cream metal strips sloping up to both sides from a central bay, big ceiling fan",
+   "ceilingHex": "#DAD5C8",
+   "columns": "pairs of round blue steel columns in the platform centre",
+   "roof": "Shallow curved metal roof, pale grey, wing edges open at the eaves",
+   "roofHex": "#A9B4BA",
+   "entrance": "Covered stairway with white posts and pale roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Anchorvale Street (Eastbound)",
+     "Anchorvale Crescent",
+     "Bellwaters Condominium",
+     "Treasure Chest Condominium",
+     "Sengkang Riverside Park",
+     "HDB Anchorvale Cove",
+     "HDB Anchorvale Parkview"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Anchorvale Street (Westbound)",
+     "Anchorvale Road",
+     "Anchorvale Link",
+     "Anchorvale Community Centre",
+     "Sengkang Sports Centre",
+     "Sengkang Hockey Stadium",
+     "Sengkang Floating Wetland",
+     "Springdale Primary School"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_LRT_line",
+   "https://landtransportguru.net/farmway-station/",
+   "https://commons.wikimedia.org/wiki/File:SW2_Farmway_Concourse.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW2_Farmway_LRT_exterior_20200831_150543.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW2_Farmway_Platform.jpg"
+  ]
+ },
+ "kupang": {
+  "name": "Kupang",
+  "zh": "古邦",
+  "ta": "குப்பாங்",
+  "ms": null,
+  "code": "SW3",
+  "opened": "2015-06-27",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; mid-blue metal panels on beams and lift cores, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7FA3",
+   "floor": "Beige-grey tiles with darker grey bands",
+   "floorHex": "#B9AEA2",
+   "ceiling": "Cream metal strips sloping up to both sides from a central bay, big ceiling fan",
+   "ceilingHex": "#DAD5C8",
+   "columns": "pairs of round blue steel columns in the platform centre",
+   "roof": "Shallow curved metal roof, pale grey, wing edges open at the eaves",
+   "roofHex": "#A9B4BA",
+   "entrance": "Covered stairway with white posts and pale roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Fernvale Street (Eastbound)",
+     "Sengkang Riverside Park"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Fernvale Street (Westbound)",
+     "Sengkang Riverside Park",
+     "Sengkang Floating Wetland",
+     "HDB Fernvale Rivergrove",
+     "HDB Fernvale Lea"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_LRT_line",
+   "https://landtransportguru.net/kupang-station/",
+   "https://commons.wikimedia.org/wiki/File:SW3_Kupang_LRT_concourse_20201020_111058.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW3_Kupang_Exterior_20250126_152411.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW3_Kupang_LRT_platforms_20250126_152321.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW3_Kupang_LRT_platforms_20250126_152325.jpg"
+  ]
+ },
+ "thanggam": {
+  "name": "Thanggam",
+  "zh": "丹甘",
+  "ta": "தங்கம்",
+  "ms": null,
+  "code": "SW4",
+  "opened": "2005-01-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; mid-blue metal panels on beams and lift cores, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7FA3",
+   "floor": "Beige-grey tiles with darker grey bands",
+   "floorHex": "#B9AEA2",
+   "ceiling": "Cream metal strips sloping up to both sides from a central bay, big ceiling fan",
+   "ceilingHex": "#DAD5C8",
+   "columns": "pairs of round blue steel columns in the platform centre",
+   "roof": "Shallow curved metal roof, pale grey, wing edges open at the eaves",
+   "roofHex": "#A9B4BA",
+   "entrance": "Covered stairway with white posts and pale roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": "A bridge leads towards Lorong Samak and Jalan Kayu.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Fernvale Road (Northbound) / Lorong Samak",
+     "High Park Residences",
+     "Lorong Tanggam",
+     "Jalan Kayu",
+     "Jalan Kayu estate",
+     "Abundant Grace Presbyterian Church"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Fernvale Road (Southbound)",
+     "HDB Fernvale Lea",
+     "HDB Fernvale Pines"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_LRT_line",
+   "https://landtransportguru.net/thanggam-station/",
+   "https://commons.wikimedia.org/wiki/File:SW4_Thanggam_LRT_Concourse_20250126_150451.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW4_Thanggam_LRT_Exit_B_20250126_150613.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW4_Thanggam_LRT_Platforms_20250126_150319.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW4_Thanggam_LRT_Platforms_20250126_150347.jpg"
+  ]
+ },
+ "fernvale": {
+  "name": "Fernvale",
+  "zh": "芬微",
+  "ta": "ஃபொ்ன்வேல்",
+  "ms": null,
+  "code": "SW5",
+  "opened": "2005-01-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "side",
+   "level": "L2",
+   "depth": 8.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "The only station on the Sengkang and Punggol loops with side platforms at L2 and the concourse at street level. Fixed barriers with gaps, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; one storey over the concourse."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "ticket concourse at street level"
+   },
+   {
+    "id": "L2",
+    "what": "two side platforms"
+   }
+  ],
+  "look": {
+   "walls": "White walls with blue panels, curved white screens behind the platforms",
+   "wallHex": "#ECEAE4",
+   "accentHex": "#2F7FA3",
+   "floor": "Beige-grey tiles with darker bands",
+   "floorHex": "#B9AEA2",
+   "ceiling": "Broad white vaulted ceiling with skylight strips, big fans",
+   "ceilingHex": "#E4E1D8",
+   "columns": "blue columns that branch into four grey steel arms",
+   "roof": "Wide shallow curved metal roof over both platforms and tracks",
+   "roofHex": "#A9B4BA",
+   "entrance": "Single street-level entrance beside the shops; a tall pink stone-look wall with crazy-paving lines stands next to the track"
+  },
+  "feature": "Tree-shaped columns and one wide vault over both tracks, unlike every other Sengkang LRT stop.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Fernvale Road",
+     "The Seletar Mall",
+     "Sengkang West Avenue",
+     "Sengkang Green Primary School",
+     "Fernvale Primary School",
+     "MINDS Fernvale Gardens School",
+     "Pei Hwa Secondary School",
+     "Jalan Kayu Joint Temple"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_LRT_line",
+   "https://landtransportguru.net/fernvale-station/",
+   "https://commons.wikimedia.org/wiki/File:SW5_Fernvale_LRT_exterior_20250126_193543.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW5_Fernvale_LRT_Platform_1_20250126_150105.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW5_Fernvale_Platform_1_20200830_115707_1.jpg"
+  ]
+ },
+ "layar": {
+  "name": "Layar",
+  "zh": "拉雅",
+  "ta": "லாயார்",
+  "ms": null,
+  "code": "SW6",
+  "opened": "2005-01-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; mid-blue metal panels on beams and lift cores, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7FA3",
+   "floor": "Beige-grey tiles with darker grey bands",
+   "floorHex": "#B9AEA2",
+   "ceiling": "Cream metal strips sloping up to both sides from a central bay, big ceiling fan",
+   "ceilingHex": "#DAD5C8",
+   "columns": "pairs of round blue steel columns in the platform centre",
+   "roof": "Shallow curved metal roof, pale grey, wing edges open at the eaves",
+   "roofHex": "#A9B4BA",
+   "entrance": "Covered stairway with white posts and pale roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Sengkang West Avenue (Westbound)",
+     "Fernvale Link",
+     "Pei Hwa Secondary School",
+     "HDB Fernvale Riverwalk",
+     "HDB Fernvale Riverbow",
+     "HDB Coral Vale",
+     "HDB Coral Spring"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Sengkang West Avenue (Eastbound)",
+     "Fernvale Link",
+     "HDB Fernvale Court",
+     "HDB Fernvale Gardens",
+     "H2O Residences",
+     "Rivertree Residences"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_LRT_line",
+   "https://landtransportguru.net/layar-station/",
+   "https://commons.wikimedia.org/wiki/File:SW6_Layar_LRT_exterior_20200831_162520.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW6_Layar_LRT_platforms_20241226_183827_20241226_183818.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW6_Layar_LRT_platforms_20241226_183827.jpg"
+  ]
+ },
+ "tongkang": {
+  "name": "Tongkang",
+  "zh": "同港",
+  "ta": "தொங்காங்",
+  "ms": null,
+  "code": "SW7",
+  "opened": "2005-01-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; mid-blue metal panels on beams and lift cores, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7FA3",
+   "floor": "Beige-grey tiles with darker grey bands",
+   "floorHex": "#B9AEA2",
+   "ceiling": "Cream metal strips sloping up to both sides from a central bay, big ceiling fan",
+   "ceilingHex": "#DAD5C8",
+   "columns": "pairs of round blue steel columns in the platform centre",
+   "roof": "Shallow curved metal roof, pale grey, wing edges open at the eaves",
+   "roofHex": "#A9B4BA",
+   "entrance": "Covered stairway with white posts and pale roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": "A bridge leads towards Sengkang Depot.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Sengkang East Avenue (Westbound)",
+     "Sengkang Depot"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Sengkang East Avenue (Eastbound)",
+     "Anchorvale Road",
+     "Anchor Green Primary School",
+     "Seng Kang Methodist Church",
+     "HDB Anchorvale Place",
+     "HDB Anchorvale Vista",
+     "HDB Anchorvale Gardens",
+     "HDB Anchorvale Fields"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_LRT_line",
+   "https://landtransportguru.net/tongkang-station/",
+   "https://commons.wikimedia.org/wiki/File:SW7_Tongkang_LRT_exterior_20250126_145521.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW7_Tongkang_LRT_platforms_20250126_145138.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW7_Tongkang_LRT_platforms_20250126_145159.jpg"
+  ]
+ },
+ "renjong": {
+  "name": "Renjong",
+  "zh": "仁宗",
+  "ta": "ரெஞ்சோங்",
+  "ms": null,
+  "code": "SW8",
+  "opened": "2005-01-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; mid-blue metal panels on beams and lift cores, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7FA3",
+   "floor": "Beige-grey tiles with darker grey bands",
+   "floorHex": "#B9AEA2",
+   "ceiling": "Cream metal strips sloping up to both sides from a central bay, big ceiling fan",
+   "ceilingHex": "#DAD5C8",
+   "columns": "pairs of round blue steel columns in the platform centre",
+   "roof": "Shallow curved metal roof, pale grey, wing edges open at the eaves",
+   "roofHex": "#A9B4BA",
+   "entrance": "Covered stairway with white posts and pale roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Sengkang East Avenue (Westbound)",
+     "Sengkang East Road",
+     "Sengkang Depot",
+     "Palm View Primary School",
+     "HDB Compassvale Ancilla"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Sengkang East Avenue (Eastbound)",
+     "Anchorvale Link",
+     "Sengkang East Road",
+     "Nan Chiau High School",
+     "HDB Anchorvale Court",
+     "HDB Anchorvale Grove",
+     "HDB Compassvale South Gate"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_LRT_line",
+   "https://landtransportguru.net/renjong-station/",
+   "https://commons.wikimedia.org/wiki/File:SW8_Renjong_LRT_Concourse_20210827_115205.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW8_Renjong_LRT_Exit_A_20210827_115124.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW8_Renjong_LRT_Platforms_20200830_185849.jpg",
+   "https://commons.wikimedia.org/wiki/File:SW8_Renjong_LRT_Platform_2_20200830_190105.jpg"
+  ]
+ },
+ "punggol": {
+  "name": "Punggol",
+  "zh": "榜鹅",
+  "ta": "பொங்கோல்",
+  "ms": null,
+  "code": "PTC",
+  "opened": "2005-01-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L2",
+   "depth": 9.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Extra-wide island platform; it hides an unused middle track meant for a line to Punggol North that was never built. East and west loop trains share each side. Fixed barriers with gaps, no moving doors. Rail height is a guess; one storey above the street concourses."
+  },
+  "levels": [
+   {
+    "id": "L2",
+    "what": "LRT island platform"
+   },
+   {
+    "id": "L1",
+    "what": "two ticket concourses, north and south of Punggol Central"
+   },
+   {
+    "id": "B1",
+    "what": "service level, former underpass (closed since February 2024)"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform A/B"
+   }
+  ],
+  "look": {
+   "walls": "Open sides, pale steel and glass",
+   "wallHex": "#E6E6E2",
+   "accentHex": "#8FA3AD",
+   "floor": "Pale grey stone tiles",
+   "floorHex": "#B9B5AC",
+   "ceiling": "High white strip ceiling on exposed white steel branches",
+   "ceilingHex": "#E2E1DC",
+   "columns": "single row of white round columns that branch into struts at the top",
+   "roof": "Long curved tube roof in aluminium and stainless steel",
+   "roofHex": "#C3CBCF",
+   "entrance": "Shares the fully glazed street front with the North East Line"
+  },
+  "feature": "One big silver tube with a very wide platform and white tree columns.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Waterway Point",
+     "Punggol Walk",
+     "Punggol Watertown Condo",
+     "Punggol Waterway Park",
+     "HDB Waterway Terraces 1",
+     "HDB Waterway Terraces 2"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol Central",
+     "Punggol Place",
+     "Punggol View Primary School",
+     "Fo Guang Shan Singapore",
+     "HDB Treelodge@Punggol",
+     "HDB Coralinus"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Bus Interchange",
+     "Punggol Bus Interchange",
+     "Punggol Place",
+     "Edgefield Primary School",
+     "Masjid Al-Islah",
+     "HDB Punggol Regalia",
+     "HDB Punggol Sails",
+     "HDB Punggol Crest"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Punggol Walk",
+     "Punggol Green Primary School",
+     "A Treasure Trove condo",
+     "Twin Waterfalls condo",
+     "HDB Punggol Residences",
+     "HDB Punggol Sapphire",
+     "HDB Punggol Ripples",
+     "HDB Punggol Waves"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_MRT/LRT_station",
+   "https://landtransportguru.net/punggol-station/",
+   "https://commons.wikimedia.org/wiki/File:PTC_Punggol_LRT_Platforms_20201223_133425.jpg"
+  ]
+ },
+ "cove": {
+  "name": "Cove",
+  "zh": "海湾",
+  "ta": "கோவ்",
+  "ms": null,
+  "code": "PE1",
+  "opened": "2005-01-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: East Loop Outer; platform 2: East Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Covered stairway with sea-green posts and roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Punggol Field (Westbound)",
+     "Edgefield Secondary School",
+     "HDB Blks 101 – 105D",
+     "HDB Blks 201 – 205A"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol Field (Eastbound)",
+     "Edgefield Primary School",
+     "Waterbay Condominium",
+     "Prive Condo",
+     "HDB The Periwinkle"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/cove-station/",
+   "https://commons.wikimedia.org/wiki/File:PE1_Cove_Concourse.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE1_Cove_Exit_A.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE1_Cove_LRT_exterior.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE1_Cove_LRT_Platforms_20221015_151758.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE1_Cove_LRT_Platforms_20221015_151804.jpg"
+  ]
+ },
+ "meridian": {
+  "name": "Meridian",
+  "zh": "丽园",
+  "ta": "மெரிடியன்",
+  "ms": null,
+  "code": "PE2",
+  "opened": "2005-01-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: East Loop Outer; platform 2: East Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Covered stairway with sea-green posts and roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Punggol Field (Westbound)",
+     "Mee Toh School",
+     "HDB Punggol Edge",
+     "HDB Blks 106 – 122B"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol Field (Eastbound)",
+     "Greendale Secondary School",
+     "HDB Blks 173 – 193"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/meridian-station/",
+   "https://commons.wikimedia.org/wiki/File:PE2_Meridian_LRT_concourse_20241215_135632.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE2_Meridian_Exit_A.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE2_Meridian_LRT_platforms_20250531_165728.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE2_Meridian_LRT_platforms_20250531_165735.jpg"
+  ]
+ },
+ "coral-edge": {
+  "name": "Coral Edge",
+  "zh": "珊瑚",
+  "ta": "கோரல் எட்ஜ்",
+  "ms": null,
+  "code": "PE3",
+  "opened": "2005-01-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: East Loop Outer; platform 2: East Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Covered stairway with sea-green posts and roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Punggol Field (Westbound)",
+     "Punggol Field Walk",
+     "Flo Residence",
+     "Waterwoods condominium",
+     "HDB Punggol Edge",
+     "HDB Blks 125 – 138"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol Field (Eastbound)",
+     "Punggol Plaza",
+     "Punggol 21 Community Centre",
+     "HDB Punggol Branch Office",
+     "Punggol Post Office",
+     "River Isles",
+     "HDB The Sundial",
+     "Greendale Primary School"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/coral-edge-station/",
+   "https://commons.wikimedia.org/wiki/File:PE3_Coral_Edge_Concourse.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE3_Coral_Edge_Exit_A.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE3_Coral_Edge_LRT_platforms_20250531_170335.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE3_Coral_Edge_LRT_platforms_20250531_170337.jpg"
+  ]
+ },
+ "riviera": {
+  "name": "Riviera",
+  "zh": "里维拉",
+  "ta": "ரிவியாரா",
+  "ms": null,
+  "code": "PE4",
+  "opened": "2005-01-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: East Loop Outer; platform 2: East Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Covered stairway with sea-green posts and roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Punggol East (Southbound)",
+     "Tebing Lane",
+     "Punggol Neighbourhood Police Centre",
+     "PAR Golf Range @ Punggol East",
+     "Punggol Promenade Riverside Walk",
+     "@ Punggol",
+     "Punggol Joint Temple",
+     "Bright Hill Evergreen Home"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol East (Northbound)",
+     "Punggol 21 Community Centre",
+     "HDB Punggol Branch Office",
+     "Punggol Post Office",
+     "River Isles",
+     "HDB The Sundial",
+     "Greendale Primary School",
+     "HDB Eastdale"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/riviera-station/",
+   "https://commons.wikimedia.org/wiki/File:PE4_Riviera_Concourse.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE4_Riviera_Exit_A.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE4_Riviera_LRT_Platforms_20221216_183642.jpg"
+  ]
+ },
+ "kadaloor": {
+  "name": "Kadaloor",
+  "zh": "卡达鲁",
+  "ta": "கடலூர்",
+  "ms": null,
+  "code": "PE5",
+  "opened": "2005-01-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: East Loop Outer; platform 2: East Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Covered stairway with sea-green posts and roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Punggol Drive (Eastbound)",
+     "Edgedale Plains",
+     "Waterway Primary School",
+     "The Terrace condominium",
+     "HDB Waterway Sunbeam",
+     "HDB Waterway Sundew",
+     "HDB Waterway Sunray"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol Drive (Westbound)",
+     "RiverParc Residence",
+     "HDB The Meadows",
+     "HDB Eastdale"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/kadaloor-station/",
+   "https://commons.wikimedia.org/wiki/File:PE5_Kadaloor_LRT_concourse_20241215_140801.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE5_Kadaloor_LRT_Exit_A_20241215_195817.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE5_Kadaloor_LRT_platforms_20241215_140712.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE5_Kadaloor_LRT_platforms_20241215_200026.jpg"
+  ]
+ },
+ "oasis": {
+  "name": "Oasis",
+  "zh": "绿洲",
+  "ta": "ஓயேசிஸ்",
+  "ms": null,
+  "code": "PE6",
+  "opened": "2007-06-15",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: East Loop Outer; platform 2: East Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Covered stairway with sea-green posts and roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": "Linked straight into the Oasis Terraces shopping centre.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Punggol Drive (Eastbound) / Oasis Terraces (L3)",
+     "HDB Waterway Woodcress",
+     "HDB Waterway Ridges",
+     "HDB Waterway View Punggol Polyclinic",
+     "Oasis Terraces"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol Drive (Westbound)",
+     "Horizon Primary School",
+     "The Amore condominium",
+     "Central Christian Church",
+     "HDB Punggol Breeze",
+     "HDB Edgedale Green",
+     "HDB Punggol Spectra"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/oasis-station/",
+   "https://commons.wikimedia.org/wiki/File:PE6_Oasis_Concourse_and_faregates.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE6_Oasis_exterior.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE6_Oasis_LRT_platforms_20250531_171418.jpg",
+   "https://commons.wikimedia.org/wiki/File:PE6_Oasis_LRT_platforms_20250531_171428.jpg"
+  ]
+ },
+ "damai": {
+  "name": "Damai",
+  "zh": "达迈",
+  "ta": "டாமாய்",
+  "ms": null,
+  "code": "PE7",
+  "opened": "2011-06-20",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: East Loop Outer; platform 2: East Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Covered stairway with sea-green posts and roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Punggol Drive (Eastbound)",
+     "Punggol Road",
+     "Oasis Primary School",
+     "My Waterway @ Punggol",
+     "HDB Waterway Brooks",
+     "HDB Waterway Banks"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol Drive (Westbound)",
+     "Punggol Secondary School",
+     "HDB Treelodge @ Punggol",
+     "HDB Damai Grove",
+     "HDB Punggol Lodge",
+     "HDB Punggol Spring",
+     "HDB Punggol Vista"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/damai-station/",
+   "https://commons.wikimedia.org/wiki/File:PE7_Damai_LRT_platforms_20250531_172220.jpg"
+  ]
+ },
+ "sam-kee": {
+  "name": "Sam Kee",
+  "zh": "三记",
+  "ta": "சாம் கீ",
+  "ms": null,
+  "code": "PW1",
+  "opened": "2016-02-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, beside the road and not on the median. Fixed barriers with gaps, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; same height as its neighbours."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street and ticket concourse, escalator and stairs up"
+   },
+   {
+    "id": "L2",
+    "what": "second set of gates and enclosed bridge to One Punggol (Exit D)"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Tall sea-green framed glass hall at street level; Exit D is a white bridge with triangular window cut-outs"
+  },
+  "feature": "The only Punggol stop beside the road, with its gates at street level, and a white enclosed bridge to One Punggol.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Sentul Crescent",
+     "SAFRA Punggol",
+     "Punggol Waterway"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Sentul Crescent",
+     "SAFRA Punggol",
+     "Punggol Waterway"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "One Punggol (Level 2)"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/sam-kee-station/",
+   "https://commons.wikimedia.org/wiki/File:PW1_Sam_Kee_LRT_concourse_20250531_163919.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW1_Sam_Kee_LRT_Exit_D_20250531_164159.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW1_Sam_Kee_LRT_platforms_20250531_163719.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW1_Sam_Kee_LRT_platforms_20250531_163722.jpg"
+  ]
+ },
+ "teck-lee": {
+  "name": "Teck Lee",
+  "zh": "德利",
+  "ta": "தெக் லீ",
+  "ms": null,
+  "code": "PW2",
+  "opened": "2024-08-15",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Covered stairway with sea-green posts and roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": "The stop that stood finished but shut for years; it opened in August 2024.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Sentul Walk",
+     "Singapore Institute of Technology (SIT)",
+     "Punggol Digital District (PDD)",
+     "Punggol Coast Bus Interchange"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Sentul Walk"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/teck-lee-station/",
+   "https://commons.wikimedia.org/wiki/File:PW2_Teck_Lee_LRT_Concourse_20260517_144551.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW2_Teck_Lee_LRT_Exit_A_20260517_144448.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW2_Teck_Lee_LRT_exterior_3616397197_c1c9ebf411_o.jpg",
+   "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Teck_Lee_LRT_Station_Platforms_2024-08-17.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW2_Teck_Lee_LRT_platforms_20240908_154648.jpg"
+  ]
+ },
+ "punggol-point": {
+  "name": "Punggol Point",
+  "zh": "榜鹅坊",
+  "ta": "பொங்கோல் பாயிண்ட்",
+  "ms": null,
+  "code": "PW3",
+  "opened": "2016-12-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Covered stairway with sea-green posts and roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Punggol Way (Northbound)",
+     "Northshore Crescent",
+     "HDB Northshore Trio"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol Way (Southbound)",
+     "Ponggol Seventeenth Avenue",
+     "Ponggol Park",
+     "Northshore Bungalows",
+     "St. Francis Xavier Major Seminary"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/punggol-point-station/",
+   "https://commons.wikimedia.org/wiki/File:PW3_Punggol_Point_LRT_concourse_20200913_142530.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW3_Punggol_Point_LRT_Exit_B_20200830_151601.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW3_Punggol_Point_LRT_platforms_20250531_162438.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW3_Punggol_Point_LRT_platforms_20250531_162525.jpg"
+  ]
+ },
+ "samudera": {
+  "name": "Samudera",
+  "zh": "山姆",
+  "ta": "சமுத்திரா",
+  "ms": null,
+  "code": "PW4",
+  "opened": "2017-03-31",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Covered stairway with sea-green posts and roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": "A second-floor link goes straight into Northshore Plaza.",
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Punggol Way (Northbound)",
+     "Marina Country Club",
+     "Northshore Plaza I",
+     "Northshore Residences I",
+     "Northshore Residences II",
+     "Waterfront I @ Northshore",
+     "Waterfront II @ Northshore",
+     "Punggol Park Connector"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol Way (Southbound)",
+     "Ponggol Seventeenth Avenue",
+     "Whiteshores",
+     "White Cove",
+     "Christian Care Services Singapore"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/samudera-station/",
+   "https://commons.wikimedia.org/wiki/File:PW4_Samudera_LRT_concourse_20220819_114733.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW4_Samudera_LRT_Exit_B_20220819_114828.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW4_Samudera_LRT_platforms_20250531_162115.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW4_Samudera_LRT_platforms_20250531_162119.jpg"
+  ]
+ },
+ "nibong": {
+  "name": "Nibong",
+  "zh": "尼蒙",
+  "ta": "நிபொங்",
+  "ms": null,
+  "code": "PW5",
+  "opened": "2014-06-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Covered stairway with sea-green posts and roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Punggol Way (Northbound)",
+     "Sumang Link",
+     "Sumang Walk",
+     "Punggol Cove Primary School",
+     "HDB Punggol Vue",
+     "HDB Punggol Bayview",
+     "Piermont Grand Condo"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol Way (Southbound)",
+     "Sumang Link",
+     "My Waterway @ Punggol",
+     "HDB Punggol Parcvista",
+     "HDB Waterway Terraces II"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/nibong-station/",
+   "https://commons.wikimedia.org/wiki/File:PW5_Nibong_LRT_concourse_20250531_161235.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW5_Nibong_LRT_exterior_20250531_160200.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW5_Nibong_LRT_platforms_20250531_161324.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW5_Nibong_LRT_platforms_20250531_161329.jpg"
+  ]
+ },
+ "sumang": {
+  "name": "Sumang",
+  "zh": "苏芒",
+  "ta": "சுமாங்",
+  "ms": null,
+  "code": "PW6",
+  "opened": "2014-06-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Covered stairway with sea-green posts and roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Punggol Way (Northbound)",
+     "HDB Waterway Cascadia",
+     "Sumang Walk"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol Way (Southbound)",
+     "HDB Waterway Terraces I",
+     "Punggol Walk"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/sumang-station/",
+   "https://commons.wikimedia.org/wiki/File:PW6_Sumang_LRT_concourse_20250531_155825.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW6_Sumang_LRT_Exit_B_20250531_155906.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW6_Sumang_LRT_platforms_20250531_155621.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW6_Sumang_LRT_platforms_20250531_155630.jpg"
+  ]
+ },
+ "soo-teck": {
+  "name": "Soo Teck",
+  "zh": "树德",
+  "ta": "சூ தெக்",
+  "ms": null,
+  "code": "PW7",
+  "opened": "2014-06-29",
+  "structure": "elevated",
+  "platform": {
+   "layout": "island",
+   "level": "L3",
+   "depth": 12.0,
+   "doors": "none",
+   "cars": 2,
+   "note": "Island platform between the two guideways, on the road median. Fixed glass and metal barriers with gaps at the train doors, no moving doors. Platform 1: West Loop Outer; platform 2: West Loop Inner. Rail height is a guess; it is two storeys up over a road. Wikipedia gives 15 m as the average viaduct height of the Sengkang line."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, stairs and lift on each side"
+   },
+   {
+    "id": "L2",
+    "what": "ticket concourse with a footbridge over the road to both sides"
+   },
+   {
+    "id": "L3",
+    "what": "island platform"
+   }
+  ],
+  "look": {
+   "walls": "Open sides; dark sea-green metal panels on lift cores and concourse fascia, white plaster",
+   "wallHex": "#E9E7E0",
+   "accentHex": "#2F7D74",
+   "floor": "White-cream tiles with brown edge strips on the platform; at concourse a black wave through cream and dark red tiles",
+   "floorHex": "#D3CDC1",
+   "ceiling": "Pale blue-grey metal strips sloping up both sides, deep red-brown beams, big ceiling fan",
+   "ceilingHex": "#C3CACD",
+   "columns": "pairs of round sea-green steel columns in the platform centre",
+   "roof": "Shallow curved metal roof in pale sea green",
+   "roofHex": "#6FB09A",
+   "entrance": "Covered stairway with sea-green posts and roof on each side of the road, blue name board across the front, lift beside it"
+  },
+  "feature": null,
+  "art": null,
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Punggol Way (Northbound)",
+     "Punggol Central",
+     "Punggol Field",
+     "HDB Punggol Opal",
+     "HDB Punggol Topaz",
+     "HDB Matilda Portico",
+     "HDB The Verandah @ Matilda"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol Way (Southbound)",
+     "Punggol Central",
+     "Punggol Field",
+     "Punggol Green Primary School",
+     "A Treasure Trove condominium",
+     "Twin Waterfalls condominium",
+     "HDB Punggol Emerald",
+     "HDB Punggol Sapphire"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_LRT_line",
+   "https://landtransportguru.net/soo-teck-station/",
+   "https://commons.wikimedia.org/wiki/File:SW7_Soo_Teck_LRT_Concourse_20210827_103855.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW7_Soo_Teck_LRT_exterior_20250531_161837.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW7_Soo_Teck_LRT_platforms_20250531_155446.jpg",
+   "https://commons.wikimedia.org/wiki/File:PW7_Soo_Teck_LRT_platforms_20250531_155451.jpg"
+  ]
+ }
+}

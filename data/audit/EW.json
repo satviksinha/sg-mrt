@@ -1,0 +1,2371 @@
+{
+ "line": "EW",
+ "stations": {
+  "clementi": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": "The Clementi Mall and bus interchange, by the bridge",
+     "street": "Commonwealth Avenue West",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 23 m from the level 2 hall, then escalator and stairs down 7.4 m to the street",
+     "verdict": "minor",
+     "fix": "Carry the covered bridge on into The Clementi Mall as well as down to the pavement.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/clementi-station/",
+      "https://www.openstreetmap.org/way/188868439",
+      "https://www.lta.gov.sg/map/mrt/EWL/EW23.html",
+      "https://www.openstreetmap.org/node/6606207007"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Commonwealth Avenue West, far kerb",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 25 m from the level 2 hall, then escalator and stairs down 6.6 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/clementi-station/",
+      "https://www.openstreetmap.org/way/188868439",
+      "https://commons.wikimedia.org/wiki/File:Clementi_Station_Exit_B_07-08-2025.jpg",
+      "https://www.openstreetmap.org/node/10964917957"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Commonwealth Avenue West",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 23 m from the level 2 hall, then escalator and stairs down 6.4 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/clementi-station/",
+      "https://www.openstreetmap.org/way/594262580",
+      "https://commons.wikimedia.org/wiki/File:EW23_Clementi_MRT_Exit_C_20211207_122415.jpg",
+      "https://www.openstreetmap.org/node/10964917956"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Commonwealth Avenue West",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 37 m from the level 2 hall, then escalator and stairs down 7.3 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/clementi-station/",
+      "https://www.openstreetmap.org/way/594262580",
+      "https://commons.wikimedia.org/wiki/File:EW23_Clementi_MRT_Exit_D_20211207_121320.jpg",
+      "https://www.openstreetmap.org/node/10964917955"
+     ]
+    }
+   }
+  },
+  "buona-vista": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Commonwealth Avenue West",
+     "faces": null,
+     "detached": true,
+     "access": "step-free (lift)",
+     "model": "bridge of 12 m from the level 2 hall, then escalator and stairs down 7.1 m to the street",
+     "verdict": "minor",
+     "fix": "The flights come straight down from the raised hall; no long bridge.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/buona-vista-station/",
+      "https://www.openstreetmap.org/node/9891825985"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L3",
+     "into": null,
+     "street": "North Buona Vista Road, southbound",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators",
+     "model": "bridge of 30 m from the level 2 hall, then escalator and stairs down 7.3 m to the street",
+     "verdict": "minor",
+     "fix": "Not step-free: no lift at the foot. OpenStreetMap puts this exit 60 m from the point used here (LTA file); check the place against a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/buona-vista-station/",
+      "https://www.openstreetmap.org/node/1995044997"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Commonwealth Avenue West",
+     "faces": null,
+     "detached": true,
+     "access": "step-free (lift)",
+     "model": "passage of 49 m, then escalators and stairs up 7.4 m to an outdoor entrance (glass-box)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/buona-vista-station/",
+      "https://www.openstreetmap.org/node/1840733405"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "The Metropolis",
+     "street": "North Buona Vista Road",
+     "faces": null,
+     "detached": true,
+     "access": "step-free (lift)",
+     "model": "passage of 52 m, then escalators and stairs up 6.8 m to an outdoor entrance (glass-box)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/buona-vista-station/",
+      "https://www.openstreetmap.org/node/1840733404"
+     ]
+    }
+   }
+  },
+  "bugis": {
+   "station": [
+    {
+     "what": "Both ticket halls are at the same depth.",
+     "should": "The East West hall is on B1 and the Downtown hall one floor lower on B2, joined by an unpaid link.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bugis-station/",
+      "data/facts/EW.json"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Victoria Street, west side",
+     "faces": null,
+     "detached": true,
+     "access": "steps, not step-free",
+     "model": "passage of 5 m, then escalators and stairs up 8.0 m to an outdoor entrance (cream-hip)",
+     "verdict": "minor",
+     "fix": "Broad steps lead up to a raised podium under the roof before the flight down.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bugis-station/",
+      "https://commons.wikimedia.org/wiki/File:Bugis_Station_Exit_A_11-11-2023.jpg",
+      "https://www.openstreetmap.org/node/1839626456"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Victoria Street, east side",
+     "faces": null,
+     "detached": true,
+     "access": "step-free (lift)",
+     "model": "passage of 50 m, then escalators and stairs up 8.5 m to an outdoor entrance (cream-hip)",
+     "verdict": "minor",
+     "fix": "Broad steps lead up to a raised podium under the roof before the flight down.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bugis-station/",
+      "https://commons.wikimedia.org/wiki/File:Bugis_Station_Exit_B_11-11-2023.jpg",
+      "https://www.openstreetmap.org/node/1839626455"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B1 and L1",
+     "into": "Bugis Junction, basement 1 and level 1",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "two pairs of escalators, not step-free",
+     "model": "passage of 54 m, then escalators and stairs up 8.6 m to an outdoor entrance (portal)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the outdoor portal. One pair of escalators goes up to the street under the front of Bugis Junction, a second pair to the mall basement on B1.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bugis-station/",
+      "https://www.openstreetmap.org/node/1839626453",
+      "data/facts/EW.json"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Tan Quee Lan Street",
+     "faces": null,
+     "detached": true,
+     "access": "step-free (lift)",
+     "model": "passage of 42 m, then escalators and stairs up 7.0 m to an outdoor entrance (portal)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bugis-station/",
+      "https://commons.wikimedia.org/wiki/File:Exit_D_Bugis_MRT.jpg",
+      "https://www.openstreetmap.org/node/3973548847"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B1",
+     "into": "Duo, basement 1",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "escalators",
+     "model": "passage of 38 m, then escalators and stairs up 6.9 m to an outdoor entrance (dtl-rake)",
+     "verdict": "wrong-level",
+     "fix": "Remove the outdoor flight. End at an opening into the Duo basement on B1.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bugis-station/",
+      "data/facts/DT.json",
+      "https://www.openstreetmap.org/node/6898222161"
+     ]
+    },
+    "F": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B2",
+     "into": "Duo, basement 2",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 89 m, then escalators and stairs up 7.1 m to an outdoor entrance (dtl-rake)",
+     "verdict": "wrong-level",
+     "fix": "Remove the outdoor flight. A level opening from the B2 hall into Duo.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bugis-station/",
+      "data/facts/DT.json"
+     ]
+    },
+    "G": {
+     "exists": "open since about November 2025",
+     "kind": "mall",
+     "level": "B1",
+     "into": "Guoco Midtown, basement 1",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "escalators",
+     "model": "passage of 15 m, then escalators and stairs up 7.5 m to an outdoor entrance (dtl-rake)",
+     "verdict": "wrong-level",
+     "fix": "Remove the outdoor flight. End at an opening into the Guoco Midtown basement on B1.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bugis-station/",
+      "data/facts/DT.json",
+      "https://www.openstreetmap.org/node/13415193362"
+     ]
+    },
+    "H": {
+     "exists": "not open, under construction",
+     "kind": "mall",
+     "level": "B1",
+     "into": "Bugis Junction Towers",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "passage of 35 m, then escalators and stairs up 8.8 m to an outdoor entrance (dtl-rake)",
+     "verdict": "not-real",
+     "fix": "Remove it. Listed as under construction; no notice of an opening was found.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/bugis-station/",
+      "data/facts/EW.json"
+     ]
+    }
+   }
+  },
+  "tampines": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "interchange",
+     "level": "L1",
+     "into": "row of shops, way to the bus interchange",
+     "street": "Tampines Central 1",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "level covered walk of 28 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tampines-station/",
+      "https://commons.wikimedia.org/wiki/File:EW2_Tampines_MRT_Exit_A_(new_signage)_20220130_144825.jpg",
+      "https://www.openstreetmap.org/node/5701326363"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Tampines Central 4, Tampines 1 side",
+     "faces": null,
+     "detached": false,
+     "access": "steps, ramp",
+     "model": "level covered walk of 3 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "The hall floor stands about a metre above the pavement here: put broad steps with handrails (and the ramp) across the whole opening instead of a level walk.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tampines-station/",
+      "https://commons.wikimedia.org/wiki/File:EW2_Tampines_MRT_Exit_B_(new_signage)_20220205_220935.jpg",
+      "https://www.openstreetmap.org/node/6440052141"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Tampines Central 5, Tampines Mall side",
+     "faces": null,
+     "detached": false,
+     "access": "steps",
+     "model": "level covered walk of 8 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "The hall floor stands about a metre above the pavement here: put broad steps with handrails (and the ramp) across the whole opening instead of a level walk.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tampines-station/",
+      "https://commons.wikimedia.org/wiki/File:EW2_Tampines_MRT_Exit_C_20200718_125427.jpg",
+      "https://www.openstreetmap.org/node/6440052127"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "covered way to the East West hall",
+     "street": "Tampines Central",
+     "faces": null,
+     "detached": true,
+     "access": "step-free (lift)",
+     "model": "passage of 139 m, then escalators and stairs up 7.3 m to an outdoor entrance (rib-shell)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tampines-station/",
+      "https://www.openstreetmap.org/node/5923713082"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Tampines Concourse",
+     "street": "Tampines Avenue 5 side",
+     "faces": null,
+     "detached": true,
+     "access": "step-free (lift)",
+     "model": "passage of 50 m, then escalators and stairs up 7.8 m to an outdoor entrance (rib-shell)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tampines-station/",
+      "ref/exits/DT32_EW2_Tampines_MRT_Exit_E_20200718_124135.jpg",
+      "https://www.openstreetmap.org/node/5923713083"
+     ]
+    },
+    "F": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Tampines Central 1",
+     "faces": null,
+     "detached": true,
+     "access": "steps, not step-free",
+     "model": "passage of 64 m, then escalators and stairs up 6.2 m to an outdoor entrance (rib-shell)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tampines-station/",
+      "https://www.openstreetmap.org/node/5923713081"
+     ]
+    },
+    "G": {
+     "exists": "open",
+     "kind": "lift",
+     "level": "L1",
+     "into": null,
+     "street": "Tampines Central 1",
+     "faces": null,
+     "detached": true,
+     "access": "lift",
+     "model": "passage of 117 m, then escalators and stairs up 6.6 m to an outdoor entrance (rib-shell)",
+     "verdict": "wrong-kind",
+     "fix": "Take out the stairs and escalators. A small glass lift house only, near Exit F.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tampines-station/",
+      "https://tampines-net.pages.dev/guide/tampines-mrt/exits/",
+      "https://www.openstreetmap.org/node/10852523172"
+     ]
+    }
+   }
+  },
+  "pasir-ris": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Pasir Ris Central Street 3, White Sands side",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "level covered walk of 46 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/pasir-ris-station/",
+      "https://commons.wikimedia.org/wiki/File:EW1_Pasir_Ris_MRT_Exit_A_20201205_162941.jpg",
+      "https://www.openstreetmap.org/node/10855636223"
+     ]
+    },
+    "B": {
+     "exists": "closed October 2022, rebuilt and open again since 4 June 2026",
+     "kind": "hall",
+     "level": "L1",
+     "into": "Pasir Ris Mall and bus interchange side",
+     "street": "Pasir Ris Drive 8",
+     "faces": null,
+     "detached": false,
+     "access": "steps, ramp",
+     "model": "level covered walk of 3 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "The hall floor stands about a metre above the pavement here: put broad steps with handrails (and the ramp) across the whole opening instead of a level walk.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/pasir-ris-station/",
+      "https://commons.wikimedia.org/wiki/File:EW1_Pasir_Ris_MRT_Exit_B_(new)_20260607_114259.jpg",
+      "https://www.openstreetmap.org/node/5254348648"
+     ]
+    }
+   }
+  },
+  "simei": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Simei Street 3",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, step-free",
+     "model": "bridge of 16 m from the level 2 hall, then escalator and stairs down 7.6 m to the street",
+     "verdict": "minor",
+     "fix": "People leave from the open ground floor under the station, among shops and toilets, not by a 16 m bridge. Bring the flights from the L2 hall down inside the building.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/simei-station/",
+      "data/facts/EW.json",
+      "https://www.openstreetmap.org/node/10873262446"
+     ]
+    }
+   }
+  },
+  "tanah-merah": {
+   "station": [
+    {
+     "what": "No underpass below the hall.",
+     "should": "Exits 1 and 2 leave the ground hall by escalators down to the west underpass on B1 and come up on each side of the road. An east underpass with Exits 3 and 4 (4 lift only) is listed as still being built.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tanah-merah-station/",
+      "https://www.openstreetmap.org/way/1169307082"
+     ]
+    }
+   ],
+   "exits": {
+    "1": {
+     "exists": "open",
+     "kind": "underpass",
+     "level": "L1",
+     "into": null,
+     "street": "New Upper Changi Road, westbound side",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "level covered walk of 32 m from the ground hall to a sign at street level",
+     "verdict": "wrong-kind",
+     "fix": "Replace the level walk across the road: escalators, stairs and lift from the hall down to a B1 underpass, and an entrance shelter with escalators on the far pavement.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tanah-merah-station/",
+      "https://www.openstreetmap.org/way/1169307082",
+      "https://commons.wikimedia.org/wiki/File:EW4_Tanah_Merah_MRT_Exit_A_during_TMMP_20251206_130930.jpg",
+      "https://www.openstreetmap.org/node/10873214601"
+     ]
+    },
+    "2": {
+     "exists": "open",
+     "kind": "underpass",
+     "level": "L1",
+     "into": null,
+     "street": "New Upper Changi Road, Sceneca Square side",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "level covered walk of 36 m from the ground hall to a sign at street level",
+     "verdict": "wrong-kind",
+     "fix": "Replace the level walk across the road: escalators, stairs and lift from the hall down to a B1 underpass, and an entrance shelter with escalators on the far pavement.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tanah-merah-station/",
+      "https://www.openstreetmap.org/way/1169307082",
+      "https://www.openstreetmap.org/node/10873214597"
+     ]
+    }
+   }
+  },
+  "bedok": {
+   "station": [
+    {
+     "what": "The hall opens level to three streets.",
+     "should": "The hall stands in the middle of New Upper Changi Road. Everybody goes down to a B1 underpass and comes up at A or B, or walks into Bedok Mall.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bedok-station/",
+      "https://www.openstreetmap.org/way/970582067"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "underpass",
+     "level": "L1",
+     "into": null,
+     "street": "New Upper Changi Road, westbound side",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators",
+     "model": "level covered walk of 99 m from the ground hall to a sign at street level",
+     "verdict": "wrong-kind",
+     "fix": "Remove the 99 m surface walk. Join it to the B1 underpass and bring it up by stairs and escalators on the far pavement.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bedok-station/",
+      "https://www.openstreetmap.org/way/970582067",
+      "https://www.openstreetmap.org/node/8982649282"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "underpass",
+     "level": "L1",
+     "into": "town centre and bus interchange",
+     "street": "New Upper Changi Road, town side",
+     "faces": null,
+     "detached": true,
+     "access": "stairs, escalators, lift",
+     "model": "level covered walk of 38 m from the ground hall to a sign at street level",
+     "verdict": "wrong-kind",
+     "fix": "Remove the surface walk. Join it to the B1 underpass and bring it up on the town centre side.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bedok-station/",
+      "https://www.openstreetmap.org/way/970582067",
+      "https://commons.wikimedia.org/wiki/File:Bedok_Station_Exit_B_07-08-2025.jpg",
+      "https://www.openstreetmap.org/node/8982649283"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B2",
+     "into": "Bedok Mall, basement 2",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level, escalators",
+     "model": "level covered walk of 53 m from the ground hall to a sign at street level",
+     "verdict": "wrong-level",
+     "fix": "Remove the street door. From the underpass a wide opening leads into Bedok Mall B2. Open 07:30 to 23:00.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/bedok-station/",
+      "https://www.openstreetmap.org/way/970582067",
+      "data/facts/EW.json",
+      "https://www.openstreetmap.org/node/8982593127"
+     ]
+    }
+   }
+  },
+  "kembangan": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Sims Avenue East",
+     "faces": null,
+     "detached": false,
+     "access": "steps, ramp",
+     "model": "level covered walk of 3 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "The hall floor stands behind a parapet above the road. The map also shows an underpass beside both exits. Check how people reach the pavement before keeping a level walk.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/kembangan-station/",
+      "https://commons.wikimedia.org/wiki/File:EW6_Kembangan_MRT_Exit_A_20210814_172658.jpg",
+      "https://www.openstreetmap.org/way/1346367986"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Jalan Kembangan",
+     "faces": null,
+     "detached": false,
+     "access": "steps, ramp",
+     "model": "level covered walk of 68 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "The hall floor stands behind a parapet above the road. The map also shows an underpass beside both exits. Check how people reach the pavement before keeping a level walk.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/kembangan-station/",
+      "https://commons.wikimedia.org/wiki/File:EW6_Kembangan_MRT_Exit_B_20211211_214223.jpg",
+      "https://www.openstreetmap.org/way/1346367986"
+     ]
+    }
+   }
+  },
+  "eunos": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Sims Avenue",
+     "faces": null,
+     "detached": false,
+     "access": "steps",
+     "model": "level covered walk of 18 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "The hall floor stands about a metre above the pavement here: put broad steps with handrails (and the ramp) across the whole opening instead of a level walk.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/eunos-station/",
+      "https://commons.wikimedia.org/wiki/File:Eunos_Station_Exit_A_03-12-2024.jpg",
+      "https://www.openstreetmap.org/node/14277609976"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "interchange",
+     "level": "L1",
+     "into": "bus interchange",
+     "street": "Eunos Crescent",
+     "faces": null,
+     "detached": false,
+     "access": "steps",
+     "model": "level covered walk of 8 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "A tall flight of steps climbs from the interchange to the hall: add it across the opening.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/eunos-station/",
+      "https://commons.wikimedia.org/wiki/File:Eunos_Station_Exit_B_03-12-2024.jpg",
+      "https://www.openstreetmap.org/node/2011835590"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Jalan Eunos",
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "level covered walk of 21 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/eunos-station/",
+      "https://commons.wikimedia.org/wiki/File:Eunos_Station_Exit_C_03-12-2024.jpg",
+      "https://www.openstreetmap.org/node/14277609977"
+     ]
+    }
+   }
+  },
+  "paya-lebar": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Sims Avenue side, Paya Lebar Square",
+     "faces": null,
+     "detached": false,
+     "access": "steps, ramp",
+     "model": "level covered walk of 7 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "The hall floor stands about a metre above the pavement here: put broad steps with handrails (and the ramp) across the whole opening instead of a level walk.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/paya-lebar-station/",
+      "https://commons.wikimedia.org/wiki/File:Paya_Lebar_Station_Exit_A_08-11-2023.jpg",
+      "https://www.openstreetmap.org/node/13122104273"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "L1",
+     "into": "Paya Lebar Square, level 1 and basement 1",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "passage of 156 m, then escalators and stairs up 7.3 m to an outdoor entrance (flat-white)",
+     "verdict": "wrong-kind",
+     "fix": "Remove the outdoor portal. The opening lies in the front of Paya Lebar Square, beside its shops and under its name sign.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/paya-lebar-station/",
+      "https://commons.wikimedia.org/wiki/File:Paya_Lebar_Station_Exit_B_15-05-2024.jpg",
+      "https://www.openstreetmap.org/node/2402427003"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Paya Lebar Road",
+     "faces": null,
+     "detached": true,
+     "access": "step-free (lift)",
+     "model": "passage of 17 m, then escalators and stairs up 7.8 m to an outdoor entrance (flat-white)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/paya-lebar-station/",
+      "https://www.openstreetmap.org/node/3986226732"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Sims Avenue",
+     "faces": null,
+     "detached": true,
+     "access": "step-free (lift)",
+     "model": "passage of 39 m, then escalators and stairs up 7.4 m to an outdoor entrance (flat-white)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/paya-lebar-station/",
+      "https://commons.wikimedia.org/wiki/File:Paya_Lebar_Station_Exit_D_15-05-2024.jpg",
+      "https://www.openstreetmap.org/node/3986234044"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": "Paya Lebar Quarter, level 1",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "level covered walk of 71 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "OpenStreetMap puts this exit 62 m from the point used here (LTA file); check the place against a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/paya-lebar-station/",
+      "https://commons.wikimedia.org/wiki/File:Paya_Lebar_Station_Exit_E_18-05-2024.jpg",
+      "https://www.openstreetmap.org/node/13122104274"
+     ]
+    },
+    "F": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B2",
+     "into": "PLQ Mall, basement 2",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level, escalators",
+     "model": "passage of 25 m, then escalators and stairs up 7.0 m to an outdoor entrance (flat-white)",
+     "verdict": "wrong-level",
+     "fix": "Remove the outdoor flight. Keep it below ground to the doors of PLQ Mall B2. The place is in doubt too: OpenStreetMap has it 128 m from the point used here.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/paya-lebar-station/",
+      "https://www.littledayout.com/paya-lebar-quarter-a-first-look-at-the-mall-and-some-useful-things-to-know/",
+      "data/facts/CC.json",
+      "https://www.openstreetmap.org/node/3986226733"
+     ]
+    }
+   }
+  },
+  "aljunied": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Sims Avenue",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "level covered walk of 12 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/aljunied-station/"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Aljunied Road",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "level covered walk of 9 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/aljunied-station/"
+     ]
+    }
+   }
+  },
+  "kallang": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Sims Avenue",
+     "faces": null,
+     "detached": false,
+     "access": "steps",
+     "model": "level covered walk of 7 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "The hall floor stands about a metre above the pavement here: put broad steps with handrails (and the ramp) across the whole opening instead of a level walk.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/kallang-station/",
+      "https://commons.wikimedia.org/wiki/File:EW10_Kallang_MRT_Exit_A_20210214_165801.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Lorong 1 Geylang",
+     "faces": null,
+     "detached": false,
+     "access": "steps, ramp",
+     "model": "level covered walk of 5 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "The hall floor stands about a metre above the pavement here: put broad steps with handrails (and the ramp) across the whole opening instead of a level walk.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/kallang-station/",
+      "https://commons.wikimedia.org/wiki/File:EW10_Kallang_MRT_Exit_B_20210214_165613.jpg"
+     ]
+    }
+   }
+  },
+  "lavender": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Kallang Road",
+     "faces": null,
+     "detached": true,
+     "access": "escalators, lift",
+     "model": "passage of 61 m, then escalators and stairs up 7.0 m to an outdoor entrance (cream-hip)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/lavender-station/",
+      "https://commons.wikimedia.org/wiki/File:EW11_Lavender_MRT_Exit_A_20201018_201140.jpg",
+      "https://www.openstreetmap.org/node/1840076839"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Kallang Road",
+     "faces": null,
+     "detached": true,
+     "access": "escalators, lift",
+     "model": "passage of 16 m, then escalators and stairs up 7.7 m to an outdoor entrance (cream-hip)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/lavender-station/",
+      "https://commons.wikimedia.org/wiki/File:EW11_Lavender_MRT_Exit_B_20201017_154453.jpg",
+      "https://www.openstreetmap.org/node/1840076840"
+     ]
+    }
+   }
+  },
+  "tanjong-pagar": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Peck Seah Street",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 52 m, then escalators and stairs up 5.6 m to an outdoor entrance (rust-wedge)",
+     "verdict": "minor",
+     "fix": "The entrance is built 6.5 m below the street here, a fault in the ground height. Bring it up to the pavement. OpenStreetMap puts this exit 31 m from the point used here (LTA file); check the place against a street map.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tanjong-pagar-station/",
+      "https://commons.wikimedia.org/wiki/File:EW15_Tanjong_Pagar_MRT_Exit_A_20211118_141026.jpg",
+      "https://www.openstreetmap.org/node/1839626476"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Maxwell Road",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 27 m, then escalators and stairs up 9.5 m to an outdoor entrance (portal)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tanjong-pagar-station/",
+      "https://commons.wikimedia.org/wiki/File:EW15_Tanjong_Pagar_MRT_Exit_B_20211118_140632.jpg",
+      "https://www.openstreetmap.org/node/1839626479"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Anson Road",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 54 m, then escalators and stairs up 10.5 m to an outdoor entrance (portal)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tanjong-pagar-station/",
+      "https://commons.wikimedia.org/wiki/File:EW15_Tanjong_Pagar_MRT_Exit_C_20201030_144336.jpg",
+      "https://www.openstreetmap.org/node/2402427025"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Shenton Way, former AXA Tower site",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 92 m, then escalators and stairs up 14.2 m to an outdoor entrance (portal)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tanjong-pagar-station/",
+      "ref/exits/EW15_Tanjong_Pagar_MRT_Exit_D_20201030_144507.jpg",
+      "https://www.openstreetmap.org/node/8806928374"
+     ]
+    },
+    "F": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Capital Tower driveway",
+     "street": "Robinson Road",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 105 m, then escalators and stairs up 13.9 m to an outdoor entrance (portal)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tanjong-pagar-station/",
+      "https://www.openstreetmap.org/node/1839626481"
+     ]
+    },
+    "G": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Telok Ayer Street",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 58 m, then escalators and stairs up 14.5 m to an outdoor entrance (portal)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tanjong-pagar-station/",
+      "https://www.openstreetmap.org/node/1839626484"
+     ]
+    },
+    "H": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Springleaf Tower",
+     "street": "Anson Road",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 63 m, then escalators and stairs up 14.9 m to an outdoor entrance (portal)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tanjong-pagar-station/",
+      "https://www.openstreetmap.org/node/8806928373"
+     ]
+    },
+    "E": {
+     "exists": "closed for renovation of the building",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": null,
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "not built",
+     "verdict": "ok",
+     "fix": "Leave it out.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/tanjong-pagar-station/"
+     ]
+    },
+    "I": {
+     "exists": "removed",
+     "kind": "lift",
+     "level": "L1",
+     "into": null,
+     "street": "Choon Guan Street",
+     "faces": null,
+     "detached": true,
+     "access": "lift only",
+     "model": "passage of 25 m, then escalators and stairs up 6.0 m to an outdoor entrance (portal)",
+     "verdict": "not-real",
+     "fix": "Remove it. It was a lift straight to the platform with gates at street level, taken away for Guoco Tower; Exit J replaced it.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tanjong-pagar-station/",
+      "https://commons.wikimedia.org/wiki/File:EW15_Tanjong_Pagar_MRT_Exit_I_and_concourse_20201030_144025.jpg",
+      "https://www.openstreetmap.org/node/6033450179"
+     ]
+    },
+    "J": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B2",
+     "into": "Guoco Tower, basement 2",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level, lift",
+     "model": "passage of 12 m, then escalators and stairs up 6.6 m to an outdoor entrance (portal)",
+     "verdict": "wrong-level",
+     "fix": "Remove the outdoor flight. A level opening from the B2 hall into Guoco Tower, with a lift.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tanjong-pagar-station/",
+      "data/facts/EW.json",
+      "https://www.openstreetmap.org/node/6033450179"
+     ]
+    },
+    "K": {
+     "exists": "open",
+     "kind": "underpass",
+     "level": "B1",
+     "into": "Frasers Tower, by a tunnel",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "passage of 143 m, then escalators and stairs up 14.5 m to an outdoor entrance (portal)",
+     "verdict": "wrong-level",
+     "fix": "Remove the outdoor flight. Keep the long passage on B1 and end it at the Frasers Tower doors.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tanjong-pagar-station/",
+      "https://www.openstreetmap.org/way/648571867",
+      "data/facts/EW.json",
+      "https://www.openstreetmap.org/node/1839626477"
+     ]
+    }
+   }
+  },
+  "outram-park": {
+   "station": "ok",
+   "exits": {
+    "1": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": null,
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 14 m, then escalators and stairs up 9.3 m to an outdoor entrance (flat-white)",
+     "verdict": "minor",
+     "fix": "OpenStreetMap puts this exit 38 m from the point used here (LTA file); check the place against a street map.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://www.openstreetmap.org/node/10086493008"
+     ]
+    },
+    "2": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": null,
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 9 m, then escalators and stairs up 9.0 m to an outdoor entrance (flat-white)",
+     "verdict": "minor",
+     "fix": "OpenStreetMap puts this exit 36 m from the point used here (LTA file); check the place against a street map.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://www.openstreetmap.org/node/1839614173"
+     ]
+    },
+    "3": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": null,
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 125 m, then escalators and stairs up 8.3 m to an outdoor entrance (flat-white)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://www.openstreetmap.org/node/1839614178"
+     ]
+    },
+    "4": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": null,
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 49 m, then escalators and stairs up 11.5 m to an outdoor entrance (flat-white)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://www.openstreetmap.org/node/1839614177"
+     ]
+    },
+    "5": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": null,
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 67 m, then escalators and stairs up 11.6 m to an outdoor entrance (flat-white)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://www.openstreetmap.org/node/1839614174"
+     ]
+    },
+    "6": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "New Bridge Road",
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 96 m, then escalators and stairs up 12.6 m to an outdoor entrance (saucer)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://commons.wikimedia.org/wiki/File:EW16_NE3_TE17_Outram_Park_MRT_Exit_6_20230113_101437.jpg",
+      "https://www.openstreetmap.org/node/1839614175"
+     ]
+    },
+    "8": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": null,
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 119 m, then escalators and stairs up 6.2 m to an outdoor entrance (white-box)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://commons.wikimedia.org/wiki/File:EW16_NE3_TE17_Outram_Park_MRT_Exit_8_20230113_102631.jpg",
+      "https://www.openstreetmap.org/node/9662684251"
+     ]
+    },
+    "7": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Singapore General Hospital campus",
+     "street": null,
+     "faces": null,
+     "detached": true,
+     "access": null,
+     "model": "passage of 31 m, then escalators and stairs up 10.2 m to an outdoor entrance (white-box)",
+     "verdict": "minor",
+     "fix": "The same building also has a way out at L2 onto the hospital campus; add a door on the upper floor.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/outram-park-station/",
+      "https://commons.wikimedia.org/wiki/File:Outram_Park_MRT_station_-_Exit_7.jpg",
+      "https://www.openstreetmap.org/node/1839614176"
+     ]
+    }
+   }
+  },
+  "tiong-bahru": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Jalan Membina",
+     "faces": null,
+     "detached": true,
+     "access": "step-free (lift), broad steps in front",
+     "model": "passage of 15 m, then escalators and stairs up 8.3 m to an outdoor entrance (portal)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tiong-bahru-station/",
+      "https://commons.wikimedia.org/wiki/File:EW17_Tiong_Bahru_MRT_Exit_A_20200918_145900.jpg",
+      "https://www.openstreetmap.org/node/5924056482"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "L1",
+     "into": "Tiong Bahru Plaza front",
+     "street": "Tiong Bahru Road",
+     "faces": null,
+     "detached": false,
+     "access": "escalators, not step-free",
+     "model": "passage of 25 m, then escalators and stairs up 6.4 m to an outdoor entrance (portal)",
+     "verdict": "minor",
+     "fix": "The escalators come up under the front of Tiong Bahru Plaza, beside its shops, not in a portal of their own. Add the escalators to the plaza basement.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tiong-bahru-station/",
+      "https://commons.wikimedia.org/wiki/File:EW17_Tiong_Bahru_MRT_Exit_B_20200918_150211.jpg",
+      "https://www.openstreetmap.org/node/1839626489"
+     ]
+    }
+   }
+  },
+  "redhill": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Tiong Bahru Road",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "level covered walk of 6 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/redhill-station/",
+      "https://www.openstreetmap.org/node/13718542404"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Alexandra View",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "level covered walk of 16 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/redhill-station/",
+      "https://www.openstreetmap.org/node/10197243265"
+     ]
+    }
+   }
+  },
+  "queenstown": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Commonwealth Avenue",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 24 m from the level 2 hall, then escalator and stairs down 5.4 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/queenstown-station/",
+      "https://www.openstreetmap.org/way/480890250"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Commonwealth Avenue",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 5 m from the level 2 hall, then escalator and stairs down 6.0 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/queenstown-station/",
+      "https://www.openstreetmap.org/way/480890250"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Commonwealth Avenue",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 16 m from the level 2 hall, then escalator and stairs down 7.8 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/queenstown-station/",
+      "https://www.openstreetmap.org/way/201928523"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Commonwealth Avenue",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 21 m from the level 2 hall, then escalator and stairs down 7.6 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/queenstown-station/",
+      "https://www.openstreetmap.org/way/201928523"
+     ]
+    }
+   }
+  },
+  "commonwealth": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Commonwealth Avenue",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 24 m from the level 2 hall, then escalator and stairs down 6.3 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/commonwealth-station/",
+      "https://www.openstreetmap.org/way/681430242"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Commonwealth Avenue",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 5 m from the level 2 hall, then escalator and stairs down 6.8 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/commonwealth-station/",
+      "https://www.openstreetmap.org/way/681430242"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Commonwealth Avenue",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 5 m from the level 2 hall, then escalator and stairs down 7.1 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/commonwealth-station/",
+      "https://www.openstreetmap.org/way/886586886"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Commonwealth Avenue",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 6 m from the level 2 hall, then escalator and stairs down 6.8 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/commonwealth-station/",
+      "https://www.openstreetmap.org/way/886586886"
+     ]
+    }
+   }
+  },
+  "dover": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Commonwealth Avenue West, Singapore Polytechnic side",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 39 m from the level 2 hall, then escalator and stairs down 6.4 m to the street",
+     "verdict": "minor",
+     "fix": "OpenStreetMap puts this exit 33 m from the point used here (LTA file); check the place against a street map. The bridge also runs on into Singapore Polytechnic, without an exit letter; add that end.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/dover-station/",
+      "https://www.openstreetmap.org/way/933824825",
+      "https://www.openstreetmap.org/node/12389884512"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Commonwealth Avenue West",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 5 m from the level 2 hall, then escalator and stairs down 8.5 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/dover-station/",
+      "https://www.openstreetmap.org/way/681279737",
+      "https://www.openstreetmap.org/node/12389884513"
+     ]
+    }
+   }
+  },
+  "chinese-garden": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Boon Lay Way, westbound",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "level covered walk of 8 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/chinese-garden-station/",
+      "https://commons.wikimedia.org/wiki/File:Chinese_Garden_Station_Exit_A_10-11-2023.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": "path into Jurong Lake Gardens",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "steps, ramp",
+     "model": "level covered walk of 17 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "The hall floor stands about a metre above the pavement here: put broad steps with handrails (and the ramp) across the whole opening instead of a level walk.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/chinese-garden-station/",
+      "https://commons.wikimedia.org/wiki/File:Chinese_Garden_MRT_Exit_B_18_Nov_26.jpg"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Boon Lay Way, eastbound",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "level covered walk of 97 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/chinese-garden-station/",
+      "https://commons.wikimedia.org/wiki/File:Chinese_Garden_Station_Exit_C_04-12-2024.jpg"
+     ]
+    }
+   }
+  },
+  "lakeside": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Boon Lay Way",
+     "faces": null,
+     "detached": false,
+     "access": "steps, ramp",
+     "model": "level covered walk of 11 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "The hall floor stands about a metre above the pavement here: put broad steps with handrails (and the ramp) across the whole opening instead of a level walk.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/lakeside-station/",
+      "https://commons.wikimedia.org/wiki/File:EW26_Lakeside_MRT_Exit_A_20230214_101832.jpg",
+      "https://www.openstreetmap.org/node/1270155448"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Boon Lay Way",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "level covered walk of 17 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/lakeside-station/",
+      "https://www.openstreetmap.org/node/5254900998"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Yuan Ching Road",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "level covered walk of 79 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/lakeside-station/",
+      "https://commons.wikimedia.org/wiki/File:Lakeside_Station_Exit_C_10-11-2023.jpg"
+     ]
+    }
+   }
+  },
+  "boon-lay": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Jurong West Street 64",
+     "faces": null,
+     "detached": false,
+     "access": "steps",
+     "model": "level covered walk of 28 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "The hall floor stands about a metre above the pavement here: put broad steps with handrails (and the ramp) across the whole opening instead of a level walk. A round pillar stands in front of the walk; move it.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/boon-lay-station/",
+      "https://commons.wikimedia.org/wiki/File:EW27_Boon_Lay_MRT_Exit_A.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Boon Lay Way",
+     "faces": null,
+     "detached": false,
+     "access": "step-free",
+     "model": "level covered walk of 13 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/boon-lay-station/"
+     ]
+    },
+    "C": {
+     "exists": "closed 5 October 2026 to 31 August 2027",
+     "kind": "mall",
+     "level": "L1",
+     "into": "Jurong Point",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "not built",
+     "verdict": "ok",
+     "fix": "Leave it out, or show a hoarded opening.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/boon-lay-station/"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": "Jurong Point side",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "steps, not step-free",
+     "model": "level covered walk of 51 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "Broad steps, and gates here let people out only.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/boon-lay-station/",
+      "https://commons.wikimedia.org/wiki/File:EW27_Boon_Lay_MRT_Exit_D_20210120_171136.jpg"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": "Jurong Point and bus interchange side",
+     "street": "Jurong West Street 64",
+     "faces": null,
+     "detached": false,
+     "access": "step-free",
+     "model": "level covered walk of 83 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/boon-lay-station/"
+     ]
+    },
+    "F": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Jurong West Street 64, SAFRA side",
+     "faces": null,
+     "detached": false,
+     "access": "not step-free",
+     "model": "level covered walk of 15 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/boon-lay-station/"
+     ]
+    }
+   }
+  },
+  "pioneer": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Jurong West Street 63",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 19 m from the level 2 hall, then escalator and stairs down 6.4 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/pioneer-station/",
+      "https://commons.wikimedia.org/wiki/File:EW28_Pioneer_MRT_Exit_A_20260114_080134.jpg",
+      "https://www.openstreetmap.org/node/14129316114"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Jurong West Street 63",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 17 m from the level 2 hall, then escalator and stairs down 7.1 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/pioneer-station/",
+      "https://www.openstreetmap.org/node/14129316112"
+     ]
+    }
+   }
+  },
+  "joo-koon": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Joo Koon Circle",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 53 m from the level 2 hall, then escalator and stairs down 7.6 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/joo-koon-station/",
+      "https://commons.wikimedia.org/wiki/File:Joo_Koon_MRT_Station_Exit_A.JPG",
+      "https://www.openstreetmap.org/node/8393289198"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Benoi Road side",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 36 m from the level 2 hall, then escalator and stairs down 6.6 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/joo-koon-station/",
+      "https://commons.wikimedia.org/wiki/File:Joo_Koon_MRT_Station_Exit_B.JPG",
+      "https://www.openstreetmap.org/node/6184440594"
+     ]
+    },
+    "C": {
+     "exists": "open since November 2015",
+     "kind": "mall",
+     "level": "L2",
+     "into": "FairPrice Hub, and through it the bus interchange",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "level",
+     "model": "not built",
+     "verdict": "missing",
+     "fix": "Add it: a covered level bridge from the L2 hall into FairPrice Hub, with the exit board at its mouth.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/joo-koon-station/",
+      "https://commons.wikimedia.org/wiki/File:Joo_Koon_MRT_Station_Exit_C_(via_Linkway)_towards_FairPrice_Hub.JPG",
+      "data/facts/EW.json"
+     ]
+    }
+   }
+  },
+  "gul-circle": {
+   "station": [
+    {
+     "what": "The ticket hall stands on the ground.",
+     "should": "Move it to L2, under the two platform levels, with a bridge at each side.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/gul-circle-station/",
+      "data/facts/EW.json",
+      "https://www.openstreetmap.org/way/812631304"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Tuas Road and Gul Circle",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "level covered walk of 31 m from the ground hall to a sign at street level",
+     "verdict": "wrong-level",
+     "fix": "Leave the hall on L2 by a covered bridge and come down by stairs, escalator and lift under a dark blue ribbed barrel roof at the pavement.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/gul-circle-station/",
+      "https://www.openstreetmap.org/way/812631304",
+      "https://commons.wikimedia.org/wiki/File:EW30_Gul_Circle_MRT_Exit_A_20210120_163831.jpg",
+      "https://www.openstreetmap.org/node/7590199533"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Tuas Avenue 3, pick-up point",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "level covered walk of 105 m from the ground hall to a sign at street level",
+     "verdict": "wrong-level",
+     "fix": "Leave the hall on L2 by a covered bridge and come down by stairs, escalator and lift under a dark blue ribbed barrel roof at the pavement.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/gul-circle-station/",
+      "https://www.openstreetmap.org/way/812631304",
+      "https://commons.wikimedia.org/wiki/File:EW30_Gul_Circle_MRT_Exit_B_20210120_164124.jpg",
+      "https://www.openstreetmap.org/node/6184440170"
+     ]
+    }
+   }
+  },
+  "tuas-crescent": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Pioneer Road",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 70 m from the level 2 hall, then escalator and stairs down 11.1 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tuas-crescent-station/",
+      "https://commons.wikimedia.org/wiki/File:EW31_Tuas_Crescent_MRT_Exit_A_linkbridge_20210120_162439.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Pioneer Road, eastbound",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 22 m from the level 2 hall, then escalator and stairs down 11.3 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tuas-crescent-station/",
+      "https://commons.wikimedia.org/wiki/File:EW31_Tuas_Crescent_MRT_Exit_B_20210120_162632.jpg"
+     ]
+    }
+   }
+  },
+  "tuas-west-road": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Pioneer Road, westbound",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 54 m from the level 2 hall, then escalator and stairs down 10.1 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tuas-west-road-station/",
+      "https://commons.wikimedia.org/wiki/File:EW32_Tuas_West_Road_MRT_exterior_Exit_A.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L2",
+     "into": null,
+     "street": "Pioneer Road, eastbound",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 14 m from the level 2 hall, then escalator and stairs down 10.1 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tuas-west-road-station/",
+      "https://commons.wikimedia.org/wiki/File:EW32_Tuas_West_Road_MRT_Exit_B_20210120_155815.jpg"
+     ]
+    }
+   }
+  },
+  "tuas-link": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L3",
+     "into": null,
+     "street": "Tuas West Drive, southbound",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 5 m from the level 2 hall, then escalator and stairs down 15.8 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tuas-link-station/",
+      "https://commons.wikimedia.org/wiki/File:Tuas_Link_Station_Exit_A_17-05-2024.jpg"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "bridge",
+     "level": "L3",
+     "into": null,
+     "street": "Tuas West Drive, northbound",
+     "faces": null,
+     "detached": false,
+     "access": "stairs, escalators, lift",
+     "model": "bridge of 7 m from the level 2 hall, then escalator and stairs down 16.0 m to the street",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/tuas-link-station/",
+      "https://commons.wikimedia.org/wiki/File:Tuas_Link_Station_Exit_B_17-05-2024.jpg"
+     ]
+    }
+   }
+  },
+  "expo": {
+   "station": "ok",
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": "Singapore Expo halls",
+     "street": "Expo Drive",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "level covered walk of 15 m from the ground hall to a sign at street level",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/expo-station/",
+      "https://www.openstreetmap.org/node/5168796839"
+     ]
+    },
+    "A-2": {
+     "exists": "second doorway signed A",
+     "kind": "hall",
+     "level": "L1",
+     "into": "Singapore Expo halls",
+     "street": "Expo Drive",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "level covered walk of 3 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "Both the East West and the Downtown doors are signed A. Give this second one to the Downtown hall, a few metres away, or drop it.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/expo-station/",
+      "data/facts/EW.json"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "hall",
+     "level": "L1",
+     "into": null,
+     "street": "Changi South Avenue 1",
+     "faces": null,
+     "detached": false,
+     "access": null,
+     "model": "level covered walk of 3 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "OpenStreetMap puts this exit 107 m from the point used here (LTA file); check the place against a street map.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/expo-station/",
+      "https://www.openstreetmap.org/node/10964899937"
+     ]
+    },
+    "C": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Expo Drive",
+     "faces": null,
+     "detached": true,
+     "access": "step-free (lift)",
+     "model": "passage of 110 m, then escalators and stairs up 7.2 m to an outdoor entrance (terracotta)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/expo-station/",
+      "https://www.openstreetmap.org/node/5168796827"
+     ]
+    },
+    "D": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": "Changi Business Park plaza",
+     "street": "Changi Business Park Central",
+     "faces": null,
+     "detached": true,
+     "access": "step-free (lift)",
+     "model": "passage of 36 m, then escalators and stairs up 6.2 m to an outdoor entrance (terracotta)",
+     "verdict": "ok",
+     "fix": null,
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/expo-station/",
+      "https://www.openstreetmap.org/node/5923716361"
+     ]
+    },
+    "E": {
+     "exists": "open",
+     "kind": "street",
+     "level": "L1",
+     "into": null,
+     "street": "Changi South Avenue 1",
+     "faces": null,
+     "detached": true,
+     "access": "step-free (lift)",
+     "model": "level covered walk of 55 m from the ground hall to a sign at street level",
+     "verdict": "minor",
+     "fix": "OpenStreetMap puts this exit 42 m from the point used here (LTA file); check the place against a street map.",
+     "sure": "guess",
+     "sources": [
+      "https://landtransportguru.net/expo-station/",
+      "https://www.openstreetmap.org/node/10964877363"
+     ]
+    },
+    "F": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B1",
+     "into": "Changi City Point, basement 1",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "step-free (lift)",
+     "model": "passage of 29 m, then escalators and stairs up 6.2 m to an outdoor entrance (terracotta)",
+     "verdict": "wrong-level",
+     "fix": "Remove the outdoor flight. Stay on B1 and end at the doors of Changi City Point.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/expo-station/",
+      "https://www.sbstransit.com.sg/Uploads/spaceforlease/DTL%20Expo.pdf",
+      "https://www.openstreetmap.org/node/10964877362"
+     ]
+    },
+    "G": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "B1",
+     "into": "ESR BizPark @ Changi, basement 1",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "step-free (lift)",
+     "model": "passage of 32 m, then escalators and stairs up 6.2 m to an outdoor entrance (terracotta)",
+     "verdict": "wrong-level",
+     "fix": "Remove the outdoor flight. Stay on B1 and end at the doors of ESR BizPark.",
+     "sure": "sure",
+     "sources": [
+      "https://landtransportguru.net/expo-station/",
+      "data/facts/DT.json",
+      "https://www.openstreetmap.org/node/10964877361"
+     ]
+    }
+   }
+  },
+  "changi-airport": {
+   "station": [
+    {
+     "what": "A ticket hall floor hangs above the platform.",
+     "should": "Put a hall with gates at each end on the platform level, one for Terminal 2 and one for Terminal 3, with tall glass voids. Above the platform there is only the glass link bridge.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/changi-airport-station/",
+      "data/facts/EW.json",
+      "https://commons.wikimedia.org/wiki/File:Changi_Airport_Station_Terminal_3_exit_06-12-2024.jpg"
+     ]
+    }
+   ],
+   "exits": {
+    "A": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "P (platform level), then up to arrivals and departures",
+     "into": "Changi Airport Terminal 2",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "escalators, lifts",
+     "model": "passage of 97 m, then escalators and stairs up 6.8 m to an outdoor entrance (terminal)",
+     "verdict": "wrong-level",
+     "fix": "Start from the hall at the platform end, gates on the same floor, then long escalators and lifts up inside the glass hall into Terminal 2. The board overhead says Terminal 2.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/changi-airport-station/",
+      "https://www.lta.gov.sg/map/mrt/EWL/CG2.html",
+      "https://commons.wikimedia.org/wiki/File:Changi_Airport_MRT_Station_(EWL_-_Changi_Branch)_-_Exit_A.jpg",
+      "data/facts/EW.json"
+     ]
+    },
+    "B": {
+     "exists": "open",
+     "kind": "mall",
+     "level": "P (platform level), then up to arrivals and departures",
+     "into": "Changi Airport Terminal 3 and Crowne Plaza",
+     "street": null,
+     "faces": null,
+     "detached": false,
+     "access": "escalators, lifts",
+     "model": "passage of 93 m, then escalators and stairs up 9.1 m to an outdoor entrance (terminal)",
+     "verdict": "wrong-level",
+     "fix": "Start from the hall at the platform end, gates on the same floor, then long escalators and lifts up inside the glass hall into Terminal 3 and Crowne Plaza. The board overhead says Terminal 3.",
+     "sure": "likely",
+     "sources": [
+      "https://landtransportguru.net/changi-airport-station/",
+      "https://www.lta.gov.sg/map/mrt/EWL/CG2.html",
+      "https://commons.wikimedia.org/wiki/File:Changi_Airport_MRT_Station_(EWL_-_Changi_Branch)_-_Exit_B.jpg",
+      "data/facts/EW.json"
+     ]
+    }
+   }
+  }
+ }
+}

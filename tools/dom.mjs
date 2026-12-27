@@ -1,0 +1,7 @@
+// a make-believe page, enough for the kit to draw its signs into nothing
+import { readFileSync as R } from 'node:fs';
+const ctx = () => new Proxy({ measureText: s => ({ width: String(s).length*8, actualBoundingBoxAscent: 8, actualBoundingBoxDescent: 2, actualBoundingBoxLeft: 0, actualBoundingBoxRight: String(s).length*8 }), getImageData: (x, y, w, h) => ({ data: new Uint8ClampedArray(w*h*4), width: w, height: h }), createImageData: (w, h) => ({ data: new Uint8ClampedArray(w*h*4), width: w, height: h }), createLinearGradient: () => ({ addColorStop() {} }), createRadialGradient: () => ({ addColorStop() {} }), createPattern: () => null }, { get: (o, k) => k in o ? o[k] : () => {}, set: () => true });
+class C { constructor(w = 1, h = 1) { this.width = w; this.height = h; } getContext() { return this.g ||= ctx(); } addEventListener() {} setAttribute() {} }
+globalThis.OffscreenCanvas = C; globalThis.Path2D = class { moveTo() {} lineTo() {} closePath() {} addPath() {} arc() {} rect() {} bezierCurveTo() {} quadraticCurveTo() {} ellipse() {} };
+globalThis.document = { createElement: () => new C(), createElementNS: () => new C(), fonts: { add() {}, ready: Promise.resolve(), load: async () => [] }, addEventListener() {}, body: {} }; globalThis.FontFace = class { async load() { return this; } };
+globalThis.requestAnimationFrame = f => setTimeout(f, 0); const F = globalThis.fetch; globalThis.fetch = async u => { u = String(u); return u.startsWith('file:') ? new Response(R(new URL(u))) : F(u); };

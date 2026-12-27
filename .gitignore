@@ -1,0 +1,40 @@
+.DS_Store
+__pycache__/
+node_modules/
+.venv/
+.env*
+.vercel
+
+# made by tools/publish.py
+site/
+# downloaded by tools/fetch.py, 470 MB
+data/raw/
+# other people's photos, films and maps: for looking only, never in the repo
+ref/
+film/
+data/audit/maps.json
+tools/map_fit.py
+tools/map_check.mjs
+
+# docs: only what helps somebody who works on the model
+docs/*
+!docs/KNOWN-GAPS.md
+!docs/KIT.md
+!docs/PARTS.md
+!docs/notes/
+docs/notes/*
+!docs/notes/stations.md
+!docs/notes/exits.md
+!docs/notes/line-recipe.md
+!docs/notes/network-format.md
+!docs/notes/island-format.md
+!docs/notes/credits.md
+!docs/notes/fittings.md
+!docs/notes/trains.md
+!docs/notes/world.md
+!docs/notes/signage.md
+!docs/notes/signs-built.md
+!docs/notes/people-sound.md
+!docs/notes/DT-TE-look.md
+!docs/notes/NE-CC-LRT-look.md
+!docs/notes/NS-EW-look.md

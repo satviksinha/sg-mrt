@@ -1,0 +1,9 @@
+# only for rebuilding the map data: python tools/fetch.py, then the build_*.py and extract*.py tools
+numpy
+scipy
+shapely
+osmium
+osqp
+pillow
+tifffile
+imagecodecs

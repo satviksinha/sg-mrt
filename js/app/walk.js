@@ -1,0 +1,25 @@
+// Walking: stand on floors, climb stairs, ride escalators, stop at walls.
+import { inRing, clamp } from '../core/math.js';
+export class Walker {
+  constructor() { this.eyeH = 1.62; this.r = .26; this.x = this.y = this.z = 0; this.vy = 0; this.zone = null; this.carry = null; }
+  load(kit, frame) { this.kit = kit; this.f = frame; this.c = Math.cos(frame.yaw); this.s = Math.sin(frame.yaw); const G = this.grid = new Map(), add = (k, o, x0, z0, x1, z1) => { for (let i = Math.floor(x0/8); i <= Math.floor(x1/8); i++) for (let j = Math.floor(z0/8); j <= Math.floor(z1/8); j++) { const q = i*4096+j; let c = G.get(q); if (!c) G.set(q, c = { f: [], s: [] }); c[k].push(o); } }; for (const f of kit.floors) { let a = 1e9, b = 1e9, c = -1e9, d = -1e9; for (const p of f.ring) { a = Math.min(a, p[0]); b = Math.min(b, p[1]); c = Math.max(c, p[0]); d = Math.max(d, p[1]); } add('f', f, a, b, c, d); } for (const s of kit.solids) { const R = Math.hypot(s.w, s.d)/2+.4; add('s', s, s.x-R, s.z-R, s.x+R, s.z+R); } }
+  local(x, z) { const a = x-this.f.x, b = z-this.f.z; return [this.c*a+this.s*b, -this.s*a+this.c*b]; }
+  world(s, t) { return [this.f.x+this.c*s-this.s*t, this.f.z+this.s*s+this.c*t]; }
+  cell(s, t) { return this.grid?.get(Math.floor(s/8)*4096+Math.floor(t/8)); }
+  // highest floor under these feet. y is height above the station's ground
+  floorAt(s, t, y, up = .55) { let best = null, by = -1e9; const c = this.cell(s, t); if (c) for (const f of c.f) { if (f.off || !inRing(f.ring, s, t)) continue; let h = f.y; if (f.to) { const dx = f.to[0]-f.from[0], dz = f.to[2]-f.from[2], q = clamp(((s-f.from[0])*dx+(t-f.from[2])*dz)/(dx*dx+dz*dz), 0, 1); h = f.from[1]+(f.to[1]-f.from[1])*q; } if (h <= y+up && h > by) { by = h; best = f; } } return best ? { y: by, f: best } : null; }
+  push(s, t, y) { const c = this.cell(s, t); if (!c) return [s, t]; for (let k = 0; k < 2; k++) for (const b of c.s) { if (b.off || b.y1 < y+.35 || b.y0 > y+1.7) continue; const cs = Math.cos(b.yaw), sn = Math.sin(b.yaw), dx = s-b.x, dz = t-b.z, u = cs*dx+sn*dz, v = -sn*dx+cs*dz, a = b.w/2+this.r, d = b.d/2+this.r; if (Math.abs(u) >= a || Math.abs(v) >= d) continue; let nu = u, nv = v; const cu = clamp(u, -b.w/2, b.w/2), cv = clamp(v, -b.d/2, b.d/2), gu = u-cu, gv = v-cv, g = Math.hypot(gu, gv);
+      if (g > 1e-6) { if (g >= this.r) continue; nu = cu+gu/g*this.r; nv = cv+gv/g*this.r; } else if (a-Math.abs(u) < d-Math.abs(v)) nu = Math.sign(u || 1)*a; else nv = Math.sign(v || 1)*d; // round the corners, so you slide past them
+      s = b.x+cs*nu-sn*nv; t = b.z+sn*nu+cs*nv; } return [s, t]; }
+  // would the body be inside a floor here: a ramp, a landing or the underside of stairs between the knees and the head
+  low(s, t, y) { const h = this.floorAt(s, t, y, 1.6); return !!h && h.y > y+.56; }
+  // is there room for the body at a height it steps up to: not under the rising side of an escalator
+  fits(s, t, y) { const [a, b] = this.push(s, t, y); return Math.hypot(a-s, b-t) < .02; }
+  // move by a wish vector in world metres; ground(x,z) is the open-air height or null where there is none
+  step(dx, dz, dt, ground) {
+    let [s, t] = this.local(this.x, this.z), y = this.y-this.f.y; const ds = this.c*dx+this.s*dz, dn = -this.s*dx+this.c*dz, n = Math.max(1, Math.ceil(Math.hypot(ds, dn)/.12)); const stand = (a, b) => { const q = this.floorAt(a, b, y), g = ground ? ground(...this.world(a, b)) : null, gy = g == null ? null : g-this.f.y; if (q && (gy == null || q.y >= gy-.4 || y < gy-1.2)) return q; if (gy != null && gy <= y+.6 && y > gy-1.2) return { y: gy, f: null }; return q; };
+    const cr = this.carry; if (cr) { const L = Math.hypot(cr.to[0]-cr.from[0], cr.to[2]-cr.from[2]) || 1, v = (cr.carry || 0)*dt*(cr.rev ? -1 : 1); s += (cr.to[0]-cr.from[0])/L*v; t += (cr.to[2]-cr.from[2])/L*v; }
+    const len = Math.hypot(ds, dn), ux = len && ds/len, uz = len && dn/len, far = Math.max(len/n*1.2, .12); for (let i = 0; i < n; i++) { const s0 = s, t0 = t, go = (a, b) => { const [p, q] = this.push(a, b, y), h = stand(p, q); if (h && h.y > y-1.3 && (!this.low(p, q, h.y) || this.low(s, t, y)) && (h.y <= y || this.fits(p, q, h.y) || !this.fits(s, t, y))) { s = p; t = q; y += clamp(h.y-y, -.5, .5); this.on = h.f; return true; } return false; }; if (!go(s+ds/n, t+dn/n) && !go(s+ux*far, t+uz*far) /* over a hairline between two floors, as far on a fast screen as on a slow one */ && !go(s+ds/n, t) && !go(s, t+dn/n)) { const [p, q] = this.push(s, t, y); if (stand(p, q)) { s = p; t = q; } }
+      if (len > 1e-4 && (s-s0)*ux+(t-t0)*uz < len/n*.2) side: for (const e of [.08, .16, .24, .32, .4]) for (const d of [1, -1]) { const a = s+ux*.1-uz*d*e, b = t+uz*.1+ux*d*e, [p, q] = this.push(a, b, y); if (Math.hypot(p-a, q-b) > .01 || !stand(a, b)) continue; go(s-uz*d*len/n, t+ux*d*len/n); break side; } } // head on against the end of a handrail or a post: step round it
+    const h = stand(s, t); if (h) { this.vy = 0; y += (h.y-y)*Math.min(1, dt*14); this.on = h.f; } this.carry = this.on?.carry ? this.on : null; this.zone = this.on?.zone || 'out'; [this.x, this.z] = this.world(s, t); this.y = y+this.f.y; this.s1 = s; this.t1 = t; }
+}

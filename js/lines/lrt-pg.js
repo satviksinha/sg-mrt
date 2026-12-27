@@ -1,0 +1,26 @@
+// Punggol LRT. Fifteen stations on two loops; thirteen share the plan of the Sengkang line in other colours, Sam Kee stands beside the road, Punggol itself is the end of both loops.
+import { tools } from './kit.js';
+import { fan } from './lrt-kit.js';
+import { loopOptions, loopOverride, loopHall, loopPlatform, gateFrame, link, mouth, loopBoards } from './lrt-loops.js';
+const STD = ['cove', 'meridian', 'coral-edge', 'riviera', 'kadaloor', 'oasis', 'damai', 'teck-lee', 'punggol-point', 'samudera', 'nibong', 'sumang', 'soo-teck'];
+const GREEN = '#4a726d', LOOK = { walls: 'cream plaster', wallHex: '#cdc8bb', accentHex: GREEN, floor: 'cream tiles', floorHex: '#b3aa9a', band: false, stepHex: '#ab9f8a', hall: { ceiling: 'pale metal strips', ceilingHex: '#c6cbcb', lights: 'bars' }, plat: { floor: 'white tiles', floorHex: '#b6b6b0' } };
+const LINK = { oasis: ['A', 'Oasis Terraces'], samudera: ['A', 'Northshore Plaza'] }; // bridges into the buildings beside the road
+export const options = {}, overrides = {}, extras = {};
+// a black wave between cream and dark red tiles, on the side of the hall that people come in by
+export function wave(k, plan, C, line = 'PG') { const T = tools(k, plan, C), { M, mat } = C, F = gateFrame(plan, line), R = T.room(line), black = mat(M.tile, '#33302f', { size: [.3, .3] }), red = mat(M.tile, '#5e4a43', { size: [.3, .3] }), a = z => -1.7+.75*Math.sin(z*.62+.6), b = z => a(z)-1.5-.55*Math.sin(z*.9-.8), n = Math.round((F.z1-F.z0)/.45);
+  for (let i = 0; i < n; i++) { const z = F.z0+(F.z1-F.z0)*i/n, w = F.z0+(F.z1-F.z0)*(i+1)/n; T.cutInlay(R, [F.out(b(z), z), F.out(a(z), z), F.out(a(w), w), F.out(b(w), w)], black); T.cutInlay(R, [F.out(F.x0, z), F.out(b(z), z), F.out(b(w), w), F.out(F.x0, w)], red); } }
+for (const s of STD) { options[s] = loopOptions('PG', LOOK); overrides[s] = plan => mouth(loopOverride('PG')(plan), LINK[s]?.[0]);
+  extras[s] = (k, plan, C) => { if (LINK[s]) link(k, plan, C, LINK[s][0], LINK[s][1], { color: '#467c75', roof: '#648a7e' }); wave(k, plan, C); edges(k, plan, C); loopHall(k, plan, C, 'PG', { frame: GREEN, seam: '#15211f' }); loopPlatform(k, plan, C, 'PG', { col: '#467c75' }); }; }
+// brown strips along both edges of the platform
+function edges(k, plan, C) { const T = tools(k, plan, C), { M, mat } = C, brown = mat(M.tile, '#7d5a4b', { size: [.3, .3], rough: .82 }); for (const p of plan.platforms) for (const s of [-1, 1]) T.inlay(p.level, [[-p.length/2, s > 0 ? p.width/2-1.35 : -p.width/2+1.05], [p.length/2, s > 0 ? p.width/2-1.35 : -p.width/2+1.05], [p.length/2, s > 0 ? p.width/2-1.05 : -p.width/2+1.35], [-p.length/2, s > 0 ? p.width/2-1.05 : -p.width/2+1.35]], brown, .002); }
+
+// Sam Kee: beside the road, with its gates at street level in a hall of glass between sea-green frames
+options['sam-kee'] = { hall: { PG: { gates: 4, booth: false } }, banks: { PG: { half: { gate: { side: '+t', count: 6, closed: true } } } }, exits: { A: { width: 3.2 }, B: { width: 3.2 } }, look: { PG: { ...LOOK, glass: true, columns: 'square green panels', columnHex: GREEN } } };
+overrides['sam-kee'] = plan => { const go = loopOverride('PG'); go(plan); delete plan.levels.find(l => l.id == 'PG').rails; return plan; };
+extras['sam-kee'] = (k, plan, C) => { wave(k, plan, C); edges(k, plan, C); loopHall(k, plan, C, 'PG', { frame: GREEN, seam: '#15211f' }); loopPlatform(k, plan, C, 'PG', { col: '#467c75' }); };
+
+// Punggol: the platform of the LRT only. A very wide floor under one silver tube, a row of white posts that branch like trees
+options.punggol = { look: { PG: { floor: 'pale grey stone', floorHex: '#a9a7a0', plat: { floorHex: '#a5a4a0' } } } };
+extras.punggol = (k, plan, C) => { const { M, mat, Z, lv } = C, p = plan.platforms.find(q => q.line == 'PG'); Z(lv(p.level)); const w = mat(M.gloss, '#c9cac5', { rough: .5 }), busy = trees(plan, p); k.push(p.s, p.y, p.t, p.yaw); for (const [x, z] of busy) { k.cyl(x, z, 0, .12, .5, .5, mat(M.graniteDark, '#5d5b57'), { n: 24, cap: true }); k.cyl(x, z, .1, 5, .42, .42, w, { n: 28 }); k.cyl(x, z, 5, 5.3, .42, .52, w, { n: 28, cap: true }); k.solid(x, z, .85, .85, 0, 4.4); for (let i = 0; i < 6; i++) { const a = i*Math.PI/3+.26, R = 3.8; k.tube([[x, 4.8, z], [x+Math.cos(a)*R, 4.2+(Math.sqrt(1-((z+Math.sin(a)*R)/18.8)**2)-.16)*4.4, z+Math.sin(a)*R]], .11, w, { n: 8 }); } }
+  for (const x of [-8, 0, 8]) for (const z of [-7.5, 7.5]) fan(k, C, x, 3.6, z, 2.6, 1.5); k.pop(); loopBoards(k, plan, C, 'PG', p.width/2-2.2, { code: 'PTC' }); };
+const trees = (plan, p) => { const loc = (s, t) => { const c = Math.cos(p.yaw), n = Math.sin(p.yaw), a = s-p.s, b = t-p.t; return [c*a+n*b, -n*a+c*b]; }, M = plan.moves.filter(m => m.lvl1 == p.level).map(m => { const a = loc(m.from[0], m.from[2]), e = a[0]+(m.run || 0)*Math.cos(m.yaw-p.yaw), h = (m.box || 1.5)/2+1; return [Math.min(a[0], e)-1.8, a[1]-h, Math.max(a[0], e)+1.8, a[1]+h]; }), S = plan.stuff.filter(f => f.level == p.level).map(f => loc(f.s, f.t)), out = []; for (const z of [-5.2, 5.2]) for (const x of [-8.5, 0, 8.5]) { const q = [0, 1.2, -1.2, 2.4, -2.4].map(d => [x+d, z]).find(([a, b]) => !M.some(r => a > r[0] && a < r[2] && b > r[1] && b < r[3]) && !S.some(f => Math.hypot(f[0]-a, f[1]-b) < 1.8)); if (q) out.push(q); } return out; };

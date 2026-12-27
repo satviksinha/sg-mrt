@@ -1,0 +1,2036 @@
+{
+ "harbourfront": {
+  "name": "HarbourFront",
+  "zh": "港湾",
+  "ta": "ஹார்பர்ஃபிரண்ட்",
+  "ms": null,
+  "code": "NE1",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -16.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "Terminus. Depth is a guess from the level count; no published figure found."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances"
+   },
+   {
+    "id": "B1",
+    "what": "NEL concourse and CCL concourse, joined by a paid link"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform A/B; separate CCL island platform A/B"
+   }
+  ],
+  "look": {
+   "walls": "Brushed steel at platform level, curved cream plaster soffits above, mirror-polished wavy steel balustrade panels round the void",
+   "wallHex": "#D8D2C4",
+   "accentHex": "#1F3F93",
+   "floor": "Pale cream granite with a broad charcoal granite stripe down the middle and short black and ochre dashes at the edges",
+   "floorHex": "#D9D3C4",
+   "ceiling": "Dark charcoal slatted ceiling with small downlights over a boat-shaped void; cream curved bulkheads along both sides",
+   "ceilingHex": "#2E2C2A",
+   "columns": "none in the middle of the platform hall; steel-clad piers at the sides",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Wide glazed hall with dark strip ceiling and stone steps (Exit A); Exit E opens from VivoCity Basement 2"
+  },
+  "feature": "The platform hall is shaped like a ship hull: two long curved balconies meet in a point above the escalators.",
+  "art": {
+   "title": "Enigmatic Appearances",
+   "artist": "Ian Woo",
+   "where": "walls at concourse and platform ends",
+   "what": "60 blue enamel panels with minimal white line drawings of sea creatures, ships and clouds, broken into fragments spread through the station; footprints on the end walls of the platforms mark the end of the line"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "HarbourFront Bus Interchange",
+     "Seah Im Food Centre",
+     "Telok Blangah Road"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Former HarbourFront Centre",
+     "Bank of America HarbourFront",
+     "Cable Car",
+     "HarbourFront Towers 1 & 2",
+     "Keppel Bay Tower",
+     "Singapore Cruise Centre",
+     "Telok Blangah Road"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Telok Blangah Road (Westbound)",
+     "Masjid Temenggong Daeng Ibrahim",
+     "St. James Power Station"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Telok Blangah Road (Eastbound)",
+     "Mount Faber Park via Marang Trail",
+     "Travelodge HarbourFront"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "VivoCity (Basement 2)",
+     "Sentosa Express monorail (at Level 3)"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/HarbourFront_MRT_station",
+   "https://landtransportguru.net/harbourfront-station/",
+   "https://commons.wikimedia.org/wiki/File:HarbourFront_Station_concourse_11-08-2025(1).jpg",
+   "https://commons.wikimedia.org/wiki/File:HarbourFront_Station_Exit_A_11-08-2025.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE1_HarbourFront_MRT_Platforms_(new_signage)_20260824_174929.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE1_HarbourFront_MRT_Platforms_(new_signage)_20260824_175815.jpg"
+  ]
+ },
+ "outram-park": {
+  "name": "Outram Park",
+  "zh": "欧南园",
+  "ta": "ஊட்ரம் பார்க்",
+  "ms": null,
+  "code": "NE3",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B4",
+   "depth": -27.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "27 m deep is published. Platforms C and D."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances 1 to 8"
+   },
+   {
+    "id": "B1",
+    "what": "EWL concourse, NEL subway, TEL concourse"
+   },
+   {
+    "id": "B2",
+    "what": "EWL island platform A/B; TEL island platform E/F; NEL subway"
+   },
+   {
+    "id": "B3",
+    "what": "NEL concourse and paid link with travellators to EWL"
+   },
+   {
+    "id": "BM",
+    "what": "paid link between TEL and NEL"
+   },
+   {
+    "id": "B4",
+    "what": "NEL island platform C/D"
+   }
+  ],
+  "look": {
+   "walls": "Large cream-white panels with black joints, stepped into tall white piers",
+   "wallHex": "#EAE6DC",
+   "accentHex": "#3A2F2B",
+   "floor": "Pale cream granite with dark brown cross stripes",
+   "floorHex": "#D8D2C6",
+   "ceiling": "High flat white ceiling over a double-height hall, perforated panels at the sides",
+   "ceilingHex": "#EDEBE6",
+   "columns": "big square piers clad in the same white panels; a free-standing white lift tower mid-platform",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Low flat white canopy on slim white columns over black granite planters (NEL entrance, 2005 photo)"
+  },
+  "feature": "A double-height white hall with a tall white lift tower standing in the middle of the platform.",
+  "art": {
+   "title": "Memories",
+   "artist": "Wang Lu Sheng",
+   "where": "NEL walls",
+   "what": "Bold flat colours, with Chinese opera figures and law and medicine themes, plus nine medallions shaped like human heads holding old photographs. A second work, Commuters by Teo Eng Seng, has 69 engraved human figures set in the walls"
+  },
+  "exits": [
+   {
+    "code": "1",
+    "to": [
+     "Outram Road"
+    ]
+   },
+   {
+    "code": "2",
+    "to": [
+     "Outram Road"
+    ]
+   },
+   {
+    "code": "3",
+    "to": [
+     "Outram Road",
+     "Eu Tong Sen Street"
+    ]
+   },
+   {
+    "code": "4",
+    "to": [
+     "New Bridge Road",
+     "Dorsett Singapore",
+     "Duxton Plain Park",
+     "Kreta Ayer Community Centre",
+     "Oriental Plaza"
+    ]
+   },
+   {
+    "code": "5",
+    "to": [
+     "Police Cantonment Complex",
+     "Cantonment Primary School",
+     "Cantonment Road",
+     "New Bridge Road"
+    ]
+   },
+   {
+    "code": "6",
+    "to": [
+     "Eu Tong Sen Street",
+     "Singapore General Hospital",
+     "Outram Community Hospital",
+     "National Heart Centre Singapore",
+     "National Dental Centre Singapore",
+     "Health Promotion Board"
+    ]
+   },
+   {
+    "code": "7",
+    "to": [
+     "Outram Road",
+     "Second Hospital Avenue",
+     "Singapore General Hospital",
+     "National Cancer Centre Singapore",
+     "Health Sciences Authority"
+    ]
+   },
+   {
+    "code": "8",
+    "to": [
+     "Outram Road",
+     "Outram Park",
+     "Pearl's Hill City Park"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Outram_Park_MRT_station",
+   "https://landtransportguru.net/outram-park-station/",
+   "https://commons.wikimedia.org/wiki/File:Outram_Park_NEL_Interchange,_Entrance,_Dec_05.JPG",
+   "https://commons.wikimedia.org/wiki/File:NE3_Outram_Park_MRT_platforms_20241130_164417.jpg"
+  ]
+ },
+ "chinatown": {
+  "name": "Chinatown",
+  "zh": "牛车水",
+  "ta": "சைனாடவுன்",
+  "ms": null,
+  "code": "NE4",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -25.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "25 m deep and a 281 m station box are published. The NEL box is under Eu Tong Sen Street and New Bridge Road."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances; Exit A opens in the middle of Pagoda Street"
+   },
+   {
+    "id": "B1",
+    "what": "NEL concourse; DTL concourse one floor up from the NEL one is linked by escalators"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform A/B; DTL side platforms are in a separate box at about the NEL concourse level"
+   }
+  ],
+  "look": {
+   "walls": "White enamel panels between white piers, brushed steel fascia",
+   "wallHex": "#E8E6E0",
+   "accentHex": "#C1272D",
+   "floor": "Warm tan granite with a black-green granite strip carrying giant white Chinese calligraphy",
+   "floorHex": "#BFA277",
+   "ceiling": "Dark grey open egg-crate grid, deep square cells, strip lights set in it",
+   "ceilingHex": "#4A4845",
+   "columns": "white panel-clad square piers along the door line",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Exit A is a long arched glass canopy on white posts running down Pagoda Street between shophouses"
+  },
+  "feature": "Calligraphy inlaid down the platform floor, and the glass vault of Exit A between the Pagoda Street shophouses.",
+  "art": {
+   "title": "The Phoenix's-Eye Domain",
+   "artist": "Tan Swie Hian",
+   "where": "concourse mural and floor",
+   "what": "A colourful mural of a soaring phoenix in several forms at the NEL concourse; the matching poem of three rhyming couplets runs in white brush script along dark granite strips in the platform and concourse floors"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Pagoda Street",
+     "Buddha Tooth Relic Temple & Museum",
+     "Chinatown Complex (Market & Food Centre)",
+     "Chinatown Heritage Centre",
+     "Chinatown Visitor Centre",
+     "Kreta Ayer Community Club",
+     "Kreta Ayer People’s Theatre",
+     "Lucky Chinatown"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "People’s Park Complex",
+     "OG Building",
+     "Pearl’s Hill City Park",
+     "The Majestic",
+     "Yue Hwa Building Lift to Street"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "People’s Park Centre",
+     "Family Justice Courts",
+     "Furama City Centre & Shopping Centre",
+     "Ministry of Manpower Building",
+     "State Courts"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "Chinatown Point",
+     "Fook Hai Building",
+     "Hong Lim Complex",
+     "Counselling & Care Centre"
+    ]
+   },
+   {
+    "code": "F",
+    "to": [
+     "Hong Lim Complex",
+     "Buddha Tooth Relic Temple & Museum",
+     "Chinatown Point",
+     "China Square Central",
+     "Chinatown Complex (Market & Food Centre)",
+     "Chinatown Heritage Centre",
+     "Fook Hai Building",
+     "Great Eastern Centre"
+    ]
+   },
+   {
+    "code": "G",
+    "to": [
+     "Chinatown Point (Basement 1)",
+     "Chinatown Point"
+    ]
+   },
+   {
+    "code": "H",
+    "to": [
+     "ICON Link@ClubStreet"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chinatown_MRT_station",
+   "https://landtransportguru.net/chinatown-station/",
+   "https://commons.wikimedia.org/wiki/File:Chinatown_Station_concourse_16-05-2024(1).jpg",
+   "https://commons.wikimedia.org/wiki/File:Chinatown_Station_Exit_A_09-11-2023.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE4_Chinatown_MRT_Platforms_20240923_144724.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE4_Chinatown_MRT_Platforms_20240923_144836.jpg"
+  ]
+ },
+ "clarke-quay": {
+  "name": "Clarke Quay",
+  "zh": "克拉码头",
+  "ta": "கிளார்க் கீ",
+  "ms": null,
+  "code": "NE5",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -20.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "Excavation of 22.2 m is published; rail level is inferred from it."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances"
+   },
+   {
+    "id": "M",
+    "what": "underpass between Exits A and B"
+   },
+   {
+    "id": "B1",
+    "what": "ticket concourse, curved balcony over the platform"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform A/B"
+   }
+  ],
+  "look": {
+   "walls": "Light grey-white metal panels with black joints, brushed steel escalator sides",
+   "wallHex": "#D9D8D4",
+   "accentHex": "#1E7A6E",
+   "floor": "Mottled grey-beige granite",
+   "floorHex": "#A9A294",
+   "ceiling": "Black open metal grid with grey panels and round downlights",
+   "ceilingHex": "#3B3A39",
+   "columns": "large round and square columns clad in grey-white panels",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Curved teal and maroon roof that lifts like a wave on slim posts, beside planting (Exit A)"
+  },
+  "feature": "A 60 m black ink-brush river scene runs along the wall above the platform.",
+  "art": {
+   "title": "The Reflections",
+   "artist": "Chua Ek Kay",
+   "where": "wall above the platform and concourse",
+   "what": "A 60 m mural of black Chinese brush strokes on white: boats, houses and people of the old river. Also a 20 m etched brass mural that suggests light on water, and floor tiles with painted boat eyes"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "New Bridge Road / North Canal Road",
+     "Chinatown Point",
+     "Hong Lim Park",
+     "Kreta Ayer NPP",
+     "Parkroyal on Pickering",
+     "Speakers’ Corner",
+     "Telok Ayer Hong Lim Green CC"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Merchant Road / Eu Tong Sen Street",
+     "Central Square",
+     "Furama City Centre",
+     "Havelock 2",
+     "Masjid Omar Kg Melaka",
+     "Ministry of Manpower Building",
+     "Old Thong Chai Medical Institution",
+     "Park Regis Singapore"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Clarke Quay",
+     "Boat Quay",
+     "Swissotel Merchant Court Singapore",
+     "Read Bridge"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "The Central / Eu Tong Sen Street",
+     "Boat Quay",
+     "Clarke Quay",
+     "Employment Pass Services Centre at The Riverwalk",
+     "Fort Canning Park",
+     "Novotel Singapore Clarke Quay",
+     "Ministry of Culture",
+     "Community and Youth"
+    ]
+   },
+   {
+    "code": "F",
+    "to": [
+     "The Central (Basement 1)",
+     "The Central"
+    ]
+   },
+   {
+    "code": "G",
+    "to": [
+     "Boat Quay / The Central",
+     "Boat Quay",
+     "The Central"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clarke_Quay_MRT_station",
+   "https://landtransportguru.net/clarke-quay-station/",
+   "https://commons.wikimedia.org/wiki/File:NE5_Clarke_Quay_MRT_concourse_20240506_174543.jpg",
+   "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Clarke_Quay_MRT_Station_Exit_A_2026-02-17.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE5_Clarke_Quay_MRT_Platforms_20260824_175929.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE5_Clarke_Quay_MRT_Platforms_20260824_175959.jpg"
+  ]
+ },
+ "dhoby-ghaut": {
+  "name": "Dhoby Ghaut",
+  "zh": "多美歌",
+  "ta": "டோபி காட்",
+  "ms": null,
+  "code": "NE6",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B5",
+   "depth": -28.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "28 m deep is published. The platform hall is two storeys high."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances"
+   },
+   {
+    "id": "B1",
+    "what": "shops and unpaid link"
+   },
+   {
+    "id": "B2",
+    "what": "NSL concourse and NEL concourse"
+   },
+   {
+    "id": "B3",
+    "what": "NSL island platform; NEL transfer hall; CCL transfer level with no faregates"
+   },
+   {
+    "id": "B4",
+    "what": "CCL island platform"
+   },
+   {
+    "id": "B5",
+    "what": "NEL island platform"
+   }
+  ],
+  "look": {
+   "walls": "White panels with tall upper walls carrying large advertising panels, brushed steel escalators",
+   "wallHex": "#E6E3DB",
+   "accentHex": "#8C2F7E",
+   "floor": "Pale grey-cream granite with dark dashes and stripes",
+   "floorHex": "#CFC9BD",
+   "ceiling": "High flat grid of white perforated panels",
+   "ceilingHex": "#D9D6D0",
+   "columns": "white panel-clad piers along the door line",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Glazed drum lobby inside The Atrium@Orchard (Exit E); other exits in Plaza Singapura and Dhoby Ghaut Green"
+  },
+  "feature": "The long travellator link and the wall of broken-tile mosaic between the lines; five basement levels with the NEL at the bottom.",
+  "art": {
+   "title": "Interchange",
+   "artist": "Milenko and Delia Prvacki",
+   "where": "transfer link walls and pillars",
+   "what": "A long wall of thousands of small earthy mosaic tiles in cream and brown that turn into blocks of blue, orange, white and black swirls in glazed ceramic; four pillars and a floor mosaic match it. A second work, Universal Language by Sun Yu-Li, has 180 floor tiles with cave-painting style hunters, dancers and animals"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Handy Road",
+     "The Cathay",
+     "School of the Arts",
+     "YMCA",
+     "National Museum of Singapore",
+     "Rendezvous Hotel"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Penang Road",
+     "Dhoby Ghaut Green",
+     "Fort Canning Park",
+     "Istana Park",
+     "MacDonald House",
+     "Concorde Hotel"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Istana Park",
+     "Istana",
+     "Plaza Singapura",
+     "House of Tan Yeok Nee",
+     "Fort Canning Park"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Plaza Singapura (Basement 2)"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "The Atrium@Orchard",
+     "MacDonald House",
+     "Orchard Road",
+     "School of the Arts",
+     "The Cathay"
+    ]
+   },
+   {
+    "code": "F",
+    "to": [
+     "The Atrium@Orchard",
+     "Orchard Road"
+    ]
+   },
+   {
+    "code": "G",
+    "to": [
+     "Lift access for Exits E and F"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dhoby_Ghaut_MRT_station",
+   "https://landtransportguru.net/dhoby-ghaut-station/",
+   "https://commons.wikimedia.org/wiki/File:NE6_Dhoby_Ghaut_Art_in_Transit.jpg",
+   "https://commons.wikimedia.org/wiki/File:Dhoby_Ghaut_Station_interchange_concourse_04-12-2024(1).jpg",
+   "https://commons.wikimedia.org/wiki/File:Dhoby_Ghaut_Station_Exit_E_09-08-2025.jpg",
+   "https://commons.wikimedia.org/wiki/File:NS24_NE6_CC1_Dhoby_Ghaut_MRT_linkway_20210925_125210.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE6_Dhoby_Ghaut_MRT_Platforms_(new_signage)_20240920_150511.jpg"
+  ]
+ },
+ "little-india": {
+  "name": "Little India",
+  "zh": "小印度",
+  "ta": "லிட்டில் இந்தியா",
+  "ms": null,
+  "code": "NE7",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -16.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "Depth is a guess from the level count; no published figure found."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances"
+   },
+   {
+    "id": "B1",
+    "what": "NEL concourse"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform; DTL concourse"
+   },
+   {
+    "id": "B3",
+    "what": "DTL island platform"
+   }
+  ],
+  "look": {
+   "walls": "Cream-white panels in large sheets, leaf-pattern metal grilles",
+   "wallHex": "#E6E1D6",
+   "accentHex": "#8A5A2B",
+   "floor": "Pale granite with dark kolam-pattern granite and bronze insets and dark dashes",
+   "floorHex": "#CCC6BA",
+   "ceiling": "High pitched ceiling of square perforated white metal panels with small spots",
+   "ceilingHex": "#C9C9C7",
+   "columns": "white tiled square piers rising through the void",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Low brown stone and steel-rail portico with broad pink granite steps (Exit A)"
+  },
+  "feature": "Kolam floor patterns under the map stands and grilles cut with leaf shapes like prayer-room doors.",
+  "art": {
+   "title": "Memoirs of the Past",
+   "artist": "S. Chandrasekaran",
+   "where": "platform floor and walls above the platform",
+   "what": "Bronze and granite kolam-like patterns in diamond and square frames set in the floor, and sepia stylised animals on the walls that recall the old buffalo stables"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bukit Timah Road",
+     "Mackenzie Car Mall",
+     "Mackenzie Regency",
+     "Mackenzie Road",
+     "Rex Cinema",
+     "Selegie Centre"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Bukit Timah Road",
+     "Tekka Market"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Tekka Centre",
+     "Tekka Market",
+     "The Verge"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Race Course Road",
+     "Foochow Methodist Church",
+     "Grand Imperial Hotel",
+     "Kerbau Hotel",
+     "Land Transport Authority Headquarters",
+     "Shree Lakshminarayan Temple",
+     "Tekka Centre",
+     "Tekka Market"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "Buffalo Road",
+     "Gholia’s Village",
+     "Grand Imperial Hotel",
+     "Shree Lakshmi Narayan Temple",
+     "Sri Veerama Kaliamman Temple"
+    ]
+   },
+   {
+    "code": "F",
+    "to": [
+     "Bukit Timah Road",
+     "Farrer Park Swimming Complex",
+     "Farrer Park Tennis Centre",
+     "Kampong Java Park",
+     "KK Woman’s & Children’s Hospital",
+     "Land Transport Authority Headquarters",
+     "Tanglin Police Division Headquarters"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Little_India_MRT_station",
+   "https://landtransportguru.net/little-india-station/",
+   "https://commons.wikimedia.org/wiki/File:Little_India_Station_concourse_07-08-2025(1).jpg",
+   "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Little_India_MRT_Station_Exit_A_2024-04-20.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE7_Little_India_MRT_platforms_(new_signage)_20240923_143014.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE7_Little_India_MRT_platforms_(new_signage)_20240923_143035.jpg"
+  ]
+ },
+ "farrer-park": {
+  "name": "Farrer Park",
+  "zh": "花拉公园",
+  "ta": "ஃபேரர் பார்க்",
+  "ms": null,
+  "code": "NE8",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -16.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "Depth is a guess from the level count; no published figure found."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances"
+   },
+   {
+    "id": "B1",
+    "what": "ticket concourse, wrapped round openings that look down on the platform"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform, A towards HarbourFront and B towards Punggol Coast"
+   }
+  ],
+  "look": {
+   "walls": "Cream panels with black skirting, curved cream bulkheads",
+   "wallHex": "#E3DAC4",
+   "accentHex": "#3F4A47",
+   "floor": "Beige speckled granite with dark diamond insets",
+   "floorHex": "#C3BAA9",
+   "ceiling": "Broad white curved ceiling fins between black slots over the void; perforated panels at the sides",
+   "ceilingHex": "#E2DED4",
+   "columns": "round-ended cream piers at the door line",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Rough grey granite walls under a dark green metal roof edge (Exit G)"
+  },
+  "feature": "Enamel murals of footballers, swimmers and runners, for the old sports fields above.",
+  "art": {
+   "title": "Rhythmic Exuberance",
+   "artist": "Poh Siew Wah",
+   "where": "platform and concourse walls",
+   "what": "Five sets of enamel murals of football, swimming, athletics and other sports, partly real and partly abstract; one near an entrance, Aeroplane, shows the first aeroplane to land in Singapore in 1911"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Rangoon Road",
+     "Farrer Square Medical Suites",
+     "Mustafa Centre",
+     "Park Hotel Farrer Park",
+     "Parkroyal on Kitchener Road"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Tessensohn Road",
+     "Sing Joo Avenue",
+     "R66 Apartments",
+     "Rangoon 88",
+     "Urban Lofts",
+     "Rangoon Court",
+     "8 Farrer Suites",
+     "Jool Suites"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Race Course Road",
+     "Farrer Park Hospital",
+     "Farrer Park Medical Centre",
+     "One Farrer Hotel & Spa"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Gloucester Road",
+     "Owen Road",
+     "Farrer Park Gardens",
+     "Cairnhill Neighbourhood Police Post",
+     "Farrer Park Suites",
+     "Owen 88",
+     "ABC Premium Hostel",
+     "Suites @ Owen"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "Northumberland Road",
+     "Farrer Park View",
+     "Farrer Park Primary School",
+     "Farrer Park Tennis Centre",
+     "Farrer Park Fields",
+     "Pek Kio Community Centre",
+     "Dorset Road"
+    ]
+   },
+   {
+    "code": "F",
+    "to": [
+     "Roberts Lane",
+     "Farrer Park View",
+     "Farrer Park Primary School",
+     "Farrer Park Tennis Centre",
+     "Farrer Park Fields",
+     "Pek Kio Community Centre",
+     "Dorset Road"
+    ]
+   },
+   {
+    "code": "G",
+    "to": [
+     "Serangoon Road",
+     "Perumal Road",
+     "Sri Srinivasa Perumal Temple",
+     "Hindu Endowments Board"
+    ]
+   },
+   {
+    "code": "H",
+    "to": [
+     "City Green",
+     "Singapore Indian Development Association",
+     "Umar Pulavar Tamil Language Centre",
+     "Serangoon Plaza",
+     "Mustafa Centre",
+     "Parkroyal on Kitchener Road"
+    ]
+   },
+   {
+    "code": "I",
+    "to": [
+     "City Square Mall (Basement 1)",
+     "City Square Mall"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Farrer_Park_MRT_station",
+   "https://landtransportguru.net/farrer-park-station/",
+   "https://commons.wikimedia.org/wiki/File:Farrer_Park_Station_concourse_11-11-2023(1).jpg",
+   "https://commons.wikimedia.org/wiki/File:Farrer_Park_Station_Exit_G_11-11-2023(1).jpg",
+   "https://commons.wikimedia.org/wiki/File:NE8_Farrer_Park_MRT_Platforms_20240923_143530.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE8_Farrer_Park_MRT_Platforms_20240923_143608.jpg"
+  ]
+ },
+ "boon-keng": {
+  "name": "Boon Keng",
+  "zh": "文庆",
+  "ta": "பூன் கெங்",
+  "ms": null,
+  "code": "NE9",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -16.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "Depth is a guess from the level count; no published figure found."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances"
+   },
+   {
+    "id": "B1",
+    "what": "ticket concourse, wrapped round openings that look down on the platform"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform, A towards HarbourFront and B towards Punggol Coast"
+   }
+  ],
+  "look": {
+   "walls": "Cream-white panels with dark joints and a brushed-steel ribbed bulkhead above the doors",
+   "wallHex": "#E4DFD3",
+   "accentHex": "#8C2F7E",
+   "floor": "Cream granite centre with wide polished black granite along both edges",
+   "floorHex": "#CFC8BA",
+   "ceiling": "White perforated panel strips with bright slots",
+   "ceilingHex": "#D6D3CC",
+   "columns": "large round columns clad in cream panels with black rings",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "White tubular steel space-frame canopy with blue-green glass, curving to the road (Exit A)"
+  },
+  "feature": "Fat round cream columns with black rings on a black and cream floor.",
+  "art": {
+   "title": "Metamorphosis",
+   "artist": "Lim Poh Teck",
+   "where": "concourse, inside the paid area",
+   "what": "Two big bright childlike paintings: one of the past with boats, trams and fishermen, one of today with tall flats and aircraft. Small motifs such as a cat, a double-decker bus and a spaceship repeat along the walls"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Serangoon Road",
+     "Towner Road",
+     "Towner Heights",
+     "McNair Towers",
+     "St. George’s Estate",
+     "Central Sikh Temple",
+     "Kwong Wai Shiu Hospital and Nursing Home",
+     "McNair Lodge"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Bendemeer Shopping Mall",
+     "Bendemeer Ville",
+     "Blk 29 Market & Hawker Centre",
+     "Kallang Community Centre",
+     "Kallang Bahru Industrial Estate"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Boon Keng Road",
+     "City View @ Boon Keng",
+     "Bendemeer Light",
+     "Towner Crest",
+     "Kempas Residences",
+     "Kallang Bahru Industrial Estate"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boon_Keng_MRT_station",
+   "https://landtransportguru.net/boon-keng-station/",
+   "https://commons.wikimedia.org/wiki/File:NE9_Boon_Keng_MRT_Concourse_20260406_181652.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE9_Boon_Keng_MRT_Exit_A_20260406_181911.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE9_Boon_Keng_MRT_Platforms_20260406_181513.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE9_Boon_Keng_MRT_Platforms_20220222_081127.jpg"
+  ]
+ },
+ "potong-pasir": {
+  "name": "Potong Pasir",
+  "zh": "波东巴西",
+  "ta": "பொத்தோங் பாசிர்",
+  "ms": null,
+  "code": "NE10",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -16.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "Depth is a guess from the level count; no published figure found."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances"
+   },
+   {
+    "id": "B1",
+    "what": "ticket concourse, wrapped round openings that look down on the platform"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform, A towards HarbourFront and B towards Punggol Coast"
+   }
+  ],
+  "look": {
+   "walls": "Light grey aluminium panels with deep blue mesh panels round the upper void",
+   "wallHex": "#D3D2CE",
+   "accentHex": "#27408F",
+   "floor": "Cream granite with a black centre bay and thin black lines",
+   "floorHex": "#CBC5B7",
+   "ceiling": "Flat white panels with rows of square downlights",
+   "ceilingHex": "#DAD8D2",
+   "columns": "large round white-clad columns in pairs",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "White plaster portico, ribbed white wall and broad steps; paving in black, cream and blue wave shapes (Exit B)"
+  },
+  "feature": "Blue mesh walls high above a black floor, and picture strips that only line up when you stand in the right spot.",
+  "art": {
+   "title": "Point of View",
+   "artist": "Matthew Ngui",
+   "where": "corridor walls, concourse and platform",
+   "what": "Seven stretched images that join up only from a marked spot on the floor, among them housing blocks, a tree, a bus stop and four clocks. In the corridor the blocks show as a long thin black and white strip"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Potong Pasir Avenue 1",
+     "Potong Pasir Estate"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Upper Serangoon Road (Southbound)",
+     "Darul Ihsan Orphanage",
+     "St. John’s Home for the Aged",
+     "Cedar Primary School",
+     "Cedar Girls’ Secondary School",
+     "Ministry of Manpower (MOM) Services Centre"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Upper Serangoon Road (Northbound)",
+     "Potong Pasir Community Centre",
+     "Potong Pasir Town Council",
+     "Potong Pasir NPP",
+     "St. Andrew’s Junior Sch",
+     "St. Andrew’s Secondary School",
+     "The Poiz Centre"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Potong_Pasir_MRT_station",
+   "https://landtransportguru.net/potong-pasir-station/",
+   "https://commons.wikimedia.org/wiki/File:NE10_Potong_Pasir_MRT_Art-in-Transit_20201026_162158.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE10_Potong_Pasir_MRT_concourse_with_security_facilities_20220223_184613.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE10_Potong_Pasir_MRT_Exit_B_20220215_081358.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE10_Potong_Pasir_MRT_platforms_20200830_170152.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE10_Potong_Pasir_MRT_platforms_20201201_162036.jpg"
+  ]
+ },
+ "woodleigh": {
+  "name": "Woodleigh",
+  "zh": "兀里",
+  "ta": "உட்லீ",
+  "ms": null,
+  "code": "NE11",
+  "opened": "2011-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -16.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "Built in 2003, opened eight years later. Depth is a guess from the level count; no published figure found."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances"
+   },
+   {
+    "id": "B1",
+    "what": "ticket concourse, wrapped round openings that look down on the platform"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform, A towards HarbourFront and B towards Punggol Coast"
+   }
+  ],
+  "look": {
+   "walls": "Pale mint-green glass-like panels, and a long quilted bulkhead of curved white-grey panels above the doors",
+   "wallHex": "#C9DDD6",
+   "accentHex": "#8FB9AF",
+   "floor": "Pinkish beige granite scattered with black triangles",
+   "floorHex": "#CDB9A6",
+   "ceiling": "Dark radiating metal slats, with a cream oval edge round the void",
+   "ceilingHex": "#5C534C",
+   "columns": "mint-clad round drums at concourse",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "White portal with a curved zinc and louvre canopy (Exits A and B); Exits C and E lead into Woodleigh Village and Woodleigh Mall"
+  },
+  "feature": "Black triangles scattered across the floor and a frieze of life-size grey commuters above the platform.",
+  "art": {
+   "title": "Slow Motion",
+   "artist": "April Ng",
+   "where": "wall of the concourse void",
+   "what": "30 zinc panels in one long row with grey photo-etched figures of ordinary commuters walking and waiting"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Upper Serangoon Road (Southbound)",
+     "Alkaff Lake",
+     "Bidadari Park / Bidadari Park Connector",
+     "Bidadari Community Club",
+     "The Woodleigh Mall",
+     "Woodleigh NPC",
+     "Upper Aljunied Road"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Upper Serangoon Road (Northbound)",
+     "Stamford American International School"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Woodleigh Link",
+     "Bidadari Park / Bidadari Park Connector",
+     "Woodleigh Bus Interchange",
+     "Heritage Walk",
+     "Upper Serangoon Road",
+     "Woodleigh Lane"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Woodleigh_MRT_station",
+   "https://landtransportguru.net/woodleigh-station/",
+   "https://commons.wikimedia.org/wiki/File:NE11_Woodleigh_MRT_Art_in_Transit_20220301_081358.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE11_Woodleigh_MRT_security_check_equipment_at_concourse_20211118_125508.jpg",
+   "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Woodleigh_MRT_Station_Exit_B_2024-02-03.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE11_Woodleigh_MRT_Platforms_20261202_180040.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE11_Woodleigh_MRT_Platforms_20261202_180326.jpg"
+  ]
+ },
+ "serangoon": {
+  "name": "Serangoon",
+  "zh": "实龙岗",
+  "ta": "சிராங்கூன்",
+  "ms": null,
+  "code": "NE12",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -14.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "NEL box sits above the deeper CCL box. Depth is a guess from the level count; no published figure found."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances"
+   },
+   {
+    "id": "B1",
+    "what": "NEL concourse, CCL concourse and the 73 m travellator link between them"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform A/B; CCL island platform in its own deeper box"
+   }
+  ],
+  "look": {
+   "walls": "Cream enamel panels with a cream curved bulkhead",
+   "wallHex": "#E2D8C3",
+   "accentHex": "#C2286B",
+   "floor": "Warm beige-grey granite",
+   "floorHex": "#BFB1A0",
+   "ceiling": "Dark brown-grey metal baffles between cream panels",
+   "ceilingHex": "#5B4B43",
+   "columns": "cream-clad piers with woodcut prints",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "White concrete wedge with a glazed slope, caught in a big open cube frame painted yellow (Exit C) or red (Exit B); Exit E is a white tree-column canopy at NEX"
+  },
+  "feature": "The bright red and yellow cube frames over the street entrances.",
+  "art": {
+   "title": "Memories of Childhood",
+   "artist": "Eng Joo Heng",
+   "where": "platform pillars",
+   "what": "Woodcut-style prints of children at play with dragonflies and puppies, on enamel panels and pillars"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Upper Serangoon Road (Southbound)",
+     "Serangoon Central (Blks 401 – 414)",
+     "Sunshine Terrace",
+     "Saint Gabriel’s Secondary School",
+     "Serangoon Avenue 1"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Serangoon Central (Northbound)",
+     "Serangoon Avenue 2",
+     "Serangoon Town Centre",
+     "Serangoon Bus Interchange"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Serangoon Central (Southbound)",
+     "Serangoon Central (Blks 201 – 210)",
+     "Paya Lebar Methodist Church"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Lew Lian Gardens",
+     "Serangoon Central (Blks 415 – 427)",
+     "Lorong Liew Lian (Blks 1 – 8)",
+     "Upper Serangoon Road (Southbound)",
+     "Apartment Blocks 415 – 427",
+     "St. Gabriel’s Secondary School",
+     "Gabriel Villas",
+     "Ardisia Gardens",
+     "Jade Residences"
+    ]
+   },
+   {
+    "code": "E",
+    "to": [
+     "NEX Serangoon Central / Serangoon Avenue 2",
+     "Braddell Heights Community Hub",
+     "Marine Parade Town Council (Serangoon Office)",
+     "Serangoon Central Post Office",
+     "Serangoon Stadium / Swimming Complex",
+     "Serangoon Community Park",
+     "NEX"
+    ]
+   },
+   {
+    "code": "F",
+    "to": [
+     "Serangoon Central / Serangoon Avenue 2",
+     "Braddell Heights Community Centre",
+     "Serangoon Neighbourhood Police Centre",
+     "Apartment Blocks 231 to 245",
+     "301 to 335",
+     "Yangzheng Primary School",
+     "Zhonghua Secondary School",
+     "Serangoon Bus Interchange"
+    ]
+   },
+   {
+    "code": "G",
+    "to": [
+     "NEX (Basement 2)",
+     "NEX Mall",
+     "Serangoon Bus Interchange"
+    ]
+   },
+   {
+    "code": "H",
+    "to": [
+     "NEX (Basement 2)",
+     "NEX Mall",
+     "Serangoon Bus Interchange"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Serangoon_MRT_station",
+   "https://landtransportguru.net/serangoon-station/",
+   "https://commons.wikimedia.org/wiki/File:NE12_CC13_Serangoon_MRT_Exit_E_20261107_071921.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE12_CC13_Serangoon_MRT_Exit_B_20211228_100212.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE12_CC13_Serangoon_MRT_Exit_C_20210908_154533.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE12_Serangoon_MRT_Platforms_20241011_101432.jpg"
+  ]
+ },
+ "kovan": {
+  "name": "Kovan",
+  "zh": "高文",
+  "ta": "கோவன்",
+  "ms": null,
+  "code": "NE13",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -16.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "Depth is a guess from the level count; no published figure found."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances"
+   },
+   {
+    "id": "B1",
+    "what": "ticket concourse, wrapped round openings that look down on the platform"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform, A towards HarbourFront and B towards Punggol Coast"
+   }
+  ],
+  "look": {
+   "walls": "Tall curved off-white panels leaning over the platform, dotted with small lit slots",
+   "wallHex": "#D4D0C6",
+   "accentHex": "#A32A2F",
+   "floor": "Cream granite with a huge street map in black, dark red-brown and grey water-jet cut stone",
+   "floorHex": "#D0C8B7",
+   "ceiling": "High arched grey metal ceiling with a big curved duct down the middle and black grids",
+   "ceilingHex": "#7C7A77",
+   "columns": "no columns on the platform; one stone-clad lift tower",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Curved aluminium roof on round steel columns above wide steps (Exit C)"
+  },
+  "feature": "You walk across a giant map of the old and new Kovan streets set in the platform floor, in a hall with no columns.",
+  "art": {
+   "title": "The Trade-off",
+   "artist": "Eng Tow",
+   "where": "platform floor",
+   "what": "Two giant floor maps in cut granite. The old one has curving lanes and natural areas, dark red-brown line on cream; the present one has only new roads and building land, cream line on near-black. Ochre, black, dark green, red and grey stone"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Lowland Road",
+     "Flower Road",
+     "Kovan Road",
+     "Kovan Melody",
+     "Champagnat House",
+     "Simon Plaza",
+     "Dimensions International College (Main Campus)"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Upper Serangoon Road (Northbound)",
+     "Simon Road",
+     "Kovan Residences"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Upper Serangoon Road (Southbound)",
+     "Heartland Mall",
+     "Kovan Market and Food Court",
+     "Kovan City",
+     "Kovan Sports Centre",
+     "Paya Lebar Kovan Community Centre"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kovan_MRT_station",
+   "https://landtransportguru.net/kovan-station/",
+   "https://commons.wikimedia.org/wiki/File:NE13_Kovan_MRT_concourse_20201003_221115.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE13_Kovan_MRT_Exit_C_20261106_175521.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE13_Kovan_MRT_Platforms_20261106_175742.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE13_Kovan_MRT_Platforms_20261106_175914.jpg"
+  ]
+ },
+ "hougang": {
+  "name": "Hougang",
+  "zh": "后港",
+  "ta": "ஹவ்காங்",
+  "ms": null,
+  "code": "NE14",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -16.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "The 45 m depth on Wikipedia is for the future CRL station. Depth is a guess from the level count; no published figure found."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances"
+   },
+   {
+    "id": "B1",
+    "what": "ticket concourse, wrapped round openings that look down on the platform"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform, A towards HarbourFront and B towards Punggol Coast"
+   }
+  ],
+  "look": {
+   "walls": "Curved white panels leaning over the platform with small lit slots, white cast panels with handprints",
+   "wallHex": "#DCDAD3",
+   "accentHex": "#C98B7A",
+   "floor": "Grey mottled granite with broad dark and pale stripes at concourse",
+   "floorHex": "#A9A6A0",
+   "ceiling": "Pitched ceiling with grey metal slats and rows of warm downlights",
+   "ceilingHex": "#8E8780",
+   "columns": "none on the platform",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Round disc roof like a flying saucer, on a mound with a wide flight of steps (Exit A)"
+  },
+  "feature": "Thousands of residents’ handprints pressed into the white walls.",
+  "art": {
+   "title": "Hands Up For Hougang",
+   "artist": "Seck Yok Ying",
+   "where": "white wall panels at the platform",
+   "what": "3,000 real handprints of residents, staff and builders pressed in rows into off-white cast panels, no colour, only shadow"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Bus Interchange",
+     "Hougang Central Bus Interchange",
+     "Hougang Polyclinic",
+     "Hougang Sports Hall",
+     "Hougang Swimming Complex",
+     "Hougang Stadium",
+     "Holy Innocents Primary School"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Hougang Central",
+     "Hougang Mall",
+     "Aljunied-Hougang Town Council (Main Office)",
+     "Punggol Park",
+     "Holy Innocents’ High School"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Hougang Avenue 10",
+     "Punggol Community Club",
+     "Hougang Polyclinic",
+     "Hougang Sports Hall",
+     "Hougang Swimming Complex",
+     "Hougang Stadium",
+     "Montfort Junior & Secondary School"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hougang_MRT_station",
+   "https://landtransportguru.net/hougang-station/",
+   "https://commons.wikimedia.org/wiki/File:Hands_Up_For_Hougang.jpg",
+   "https://commons.wikimedia.org/wiki/File:Hougang_Station_concourse_03-12-2024(1).jpg",
+   "https://commons.wikimedia.org/wiki/File:NE14_Hougang_MRT_Exit_A_20230514_133351.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE14_Hougang_MRT_platforms_20210821_130531.jpg"
+  ]
+ },
+ "buangkok": {
+  "name": "Buangkok",
+  "zh": "万国",
+  "ta": "புவாங்கோக்",
+  "ms": null,
+  "code": "NE15",
+  "opened": "2006-01-15",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -16.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "Built in 2003, opened in 2006. Depth is a guess from the level count; no published figure found."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street entrances"
+   },
+   {
+    "id": "B1",
+    "what": "ticket concourse, wrapped round openings that look down on the platform"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform, A towards HarbourFront and B towards Punggol Coast"
+   }
+  ],
+  "look": {
+   "walls": "White panels under two long picture strips",
+   "wallHex": "#E8E5DE",
+   "accentHex": "#D9512C",
+   "floor": "Pale cream polished granite with tan dashes",
+   "floorHex": "#D9D2C5",
+   "ceiling": "Shallow white perforated vault down the centre with side slats",
+   "ceilingHex": "#E1DED6",
+   "columns": "white piers along the door line",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "White Teflon tent canopies stretched on a steel frame with fat white columns; the white humps show above the road"
+  },
+  "feature": "The white tent roofs at street level. This is also the station of the 2005 white elephant cut-outs, put up when it was built but kept shut.",
+  "art": {
+   "title": "Water, Nature & Contemporary",
+   "artist": "Vincent Leow",
+   "where": "both long walls above the platform",
+   "what": "Two film strips of square pictures across the stair voids: black and white photographs beside flat blocks of blue, orange, red, yellow and green with dots, bands, fishes and red clouds"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Sengkang Central (Northbound)",
+     "Buangkok Bus Interchange",
+     "Buangkok Community Club",
+     "Buangkok Hawker Centre",
+     "Compassvale Ancilla Park",
+     "Masjid Al-Mawaddah",
+     "Palm View Primary School",
+     "Sengkang Grand Mall"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Sengkang Central (Southbound)",
+     "Compassvale Bow",
+     "Fu Hui Link (Grace Lodge)",
+     "North Vista Primary School",
+     "Pu Ti Buddhist Temple",
+     "Sengkang Town Council",
+     "The Church of Jesus Christ of Latter-Day Saints"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Sengkang Grand Mall",
+     "Buangkok Community Club",
+     "Buangkok Hawker Centre",
+     "Compassvale Bow",
+     "Masjid Al-Mawaddah",
+     "Palm View Primary School",
+     "Sengkang Central",
+     "Sengkang Grand Residences"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Buangkok_MRT_station",
+   "https://landtransportguru.net/buangkok-station/",
+   "https://commons.wikimedia.org/wiki/File:NE15_Buangkok_Concourse_20200830_192133.jpg",
+   "https://commons.wikimedia.org/wiki/File:Buangkok_MRT_exit_A,_1_August_2026.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE15_Buangkok_MRT_Platforms_20210827_132626.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE15_Buangkok_station_platforms_20200830_112758.jpg"
+  ]
+ },
+ "sengkang": {
+  "name": "Sengkang",
+  "zh": "盛港",
+  "ta": "செங்காங்",
+  "ms": null,
+  "code": "NE16",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B1",
+   "depth": -9.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "One of the shallowest underground platforms on the network, just below the ground-level concourse. Depth is a guess from the level count; no published figure found."
+  },
+  "levels": [
+   {
+    "id": "L3",
+    "what": "LRT island platform"
+   },
+   {
+    "id": "L2",
+    "what": "upper concourse with links to Compass One and footbridges"
+   },
+   {
+    "id": "L1",
+    "what": "shared ticket concourse at street level"
+   },
+   {
+    "id": "B1",
+    "what": "NEL island platform A/B"
+   }
+  ],
+  "look": {
+   "walls": "Pale grey-white panels with tall bottle-green cylinders and glass",
+   "wallHex": "#DAD8CF",
+   "accentHex": "#1F5A3C",
+   "floor": "Mottled brown-black and orange-tan granite",
+   "floorHex": "#7A5B3E",
+   "ceiling": "White curved ribs opening to a glazed atrium",
+   "ceilingHex": "#DDDBD3",
+   "columns": "very large round columns clad in dark green metal",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Glazed station hall at street level inside the Compass One block, under the LRT viaduct"
+  },
+  "feature": "Fat dark green columns and daylight pouring down to the NEL platform; the LRT runs on the roof.",
+  "art": {
+   "title": "T.R.A.N.S.I.T.I.O.N.S.",
+   "artist": "Koh Bee Liang",
+   "where": "curved end walls at the mezzanine",
+   "what": "Two stained-glass walls at the two ends: the old village in warm nostalgic colour, and the new town of tall blocks in black and white. The photographed end glows blue, green and yellow"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Compass One",
+     "Sengkang Public Library",
+     "Sengkang Community Centre",
+     "Sengkang Neighbourhood Police Centre",
+     "Sengkang Polyclinic",
+     "Thong Chai Medical Institution – Sengkang",
+     "Kopitiam Square",
+     "Nan Chiau Primary School"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Bus Interchanges",
+     "Sengkang Bus Interchange",
+     "Compass Heights",
+     "Sengkang Primary School",
+     "Fu Hui Link",
+     "HDB Compasvale Plains",
+     "HDB Compassvale Vista"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Sengkang Square",
+     "The Luxurie",
+     "La Fiesta",
+     "HDB Compassvale Mast",
+     "HDB Compassvale South Gate"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Sengkang East Way",
+     "Compassvale Primary School",
+     "Sengkang Sculpture Park",
+     "HDB Compassvale Gardens",
+     "HDB Compassvale North Gate",
+     "HDB Compassvale Lodge"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sengkang_MRT_station",
+   "https://landtransportguru.net/sengkang-station/",
+   "https://commons.wikimedia.org/wiki/File:NE16_STC_Sengkang_Art_In_Transit.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE16_STC_Sengkang_MRT_LRT_Passenger_Service_Centre.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE16_Sengkang_MRT_platforms_20210827_132922.jpg"
+  ]
+ },
+ "punggol": {
+  "name": "Punggol",
+  "zh": "榜鹅",
+  "ta": "பொங்கோல்",
+  "ms": null,
+  "code": "NE17",
+  "opened": "2003-06-20",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B2",
+   "depth": -14.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "The whole station is 320 m long, the longest on the line. Depth is a guess from the level count; no published figure found."
+  },
+  "levels": [
+   {
+    "id": "L2",
+    "what": "LRT island platform under the long curved roof"
+   },
+   {
+    "id": "L1",
+    "what": "two ticket concourses, north and south of Punggol Central"
+   },
+   {
+    "id": "B1",
+    "what": "service level, former underpass (closed since February 2024)"
+   },
+   {
+    "id": "B2",
+    "what": "NEL island platform A/B"
+   }
+  ],
+  "look": {
+   "walls": "White and pale steel panels, curved polished steel at concourse",
+   "wallHex": "#DEDCD6",
+   "accentHex": "#8FA3AD",
+   "floor": "Pale beige-grey granite, brick-red pavers outside",
+   "floorHex": "#CFC7BA",
+   "ceiling": "White radiating slats, low vault",
+   "ceilingHex": "#C9C5BC",
+   "columns": "none on the platform centre; steel-clad piers",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Glass and stainless steel sliding doors in a fully glazed front under a silver roof"
+  },
+  "feature": "A 320 m silver tube of a building that bridges Punggol Central.",
+  "art": {
+   "title": "Water, Landscape & Future",
+   "artist": "Goh Beng Kwan",
+   "where": "walls of the escalator void",
+   "what": "Nine glass paintings of 3 by 2 m round the concourse, for water, seaside, kampongs and trees, in deep blue-green, brown and green with bits of material set in the glass"
+  },
+  "exits": [
+   {
+    "code": "A",
+    "to": [
+     "Waterway Point",
+     "Punggol Walk",
+     "Punggol Watertown Condo",
+     "Punggol Waterway Park",
+     "HDB Waterway Terraces 1",
+     "HDB Waterway Terraces 2"
+    ]
+   },
+   {
+    "code": "B",
+    "to": [
+     "Punggol Central",
+     "Punggol Place",
+     "Punggol View Primary School",
+     "Fo Guang Shan Singapore",
+     "HDB Treelodge@Punggol",
+     "HDB Coralinus"
+    ]
+   },
+   {
+    "code": "C",
+    "to": [
+     "Bus Interchange",
+     "Punggol Bus Interchange",
+     "Punggol Place",
+     "Edgefield Primary School",
+     "Masjid Al-Islah",
+     "HDB Punggol Regalia",
+     "HDB Punggol Sails",
+     "HDB Punggol Crest"
+    ]
+   },
+   {
+    "code": "D",
+    "to": [
+     "Punggol Walk",
+     "Punggol Green Primary School",
+     "A Treasure Trove condo",
+     "Twin Waterfalls condo",
+     "HDB Punggol Residences",
+     "HDB Punggol Sapphire",
+     "HDB Punggol Ripples",
+     "HDB Punggol Waves"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_MRT_station",
+   "https://landtransportguru.net/punggol-station/",
+   "https://commons.wikimedia.org/wiki/File:NE17_Punggol_MRT_concourse_artwork_20201223_132448.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE17_PTC_Punggol_MRT_Exit_A_20201223_131052.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE17_PTC_Punggol_MRT_Exterior_20201223_130630.jpg",
+   "https://commons.wikimedia.org/wiki/File:NE17_Punggol_MRT_Platforms_(new_signage)_20241130_170203.jpg"
+  ]
+ },
+ "punggol-coast": {
+  "name": "Punggol Coast",
+  "zh": "榜鹅海岸",
+  "ta": "பொங்கோல் கோஸ்ட்",
+  "ms": null,
+  "code": "NE18",
+  "opened": "2024-12-10",
+  "structure": "underground",
+  "platform": {
+   "layout": "island",
+   "level": "B3",
+   "depth": -20.0,
+   "doors": "full",
+   "cars": 6,
+   "note": "Terminus; platforms sit below a tall concourse hall. Depth is a guess from the level count; no published figure found."
+  },
+  "levels": [
+   {
+    "id": "L1",
+    "what": "street, NEXUS building, Punggol Coast Mall, bus interchange"
+   },
+   {
+    "id": "B1",
+    "what": "civic commons and Exit 2"
+   },
+   {
+    "id": "B2",
+    "what": "ticket concourse"
+   },
+   {
+    "id": "B3",
+    "what": "NEL island platform A/B"
+   }
+  ],
+  "look": {
+   "walls": "Grey-white panels, dark glass and grey metal",
+   "wallHex": "#BDBDBA",
+   "accentHex": "#8B3FB0",
+   "floor": "Speckled grey granite with near-black bands",
+   "floorHex": "#6F6D69",
+   "ceiling": "Dark ceiling with long white light lines, open beams",
+   "ceilingHex": "#3E3D3C",
+   "columns": "11 large concourse columns that split into beams like mangrove roots",
+   "roof": null,
+   "roofHex": null,
+   "entrance": "Two glazed openings inside the NEXUS building; angled beige and grey paving (Exit 1)"
+  },
+  "feature": "Columns that branch into the ceiling like mangrove roots, and large fans on the platform.",
+  "art": {
+   "title": "Trajectories",
+   "artist": "Zul Othman (ZERO)",
+   "where": "end walls above the platform",
+   "what": "The part photographed above the platform is three round pictures stacked one on another on a cream wall, ringed in teal, with thin map-like lines spreading out. The theme is a memory map of Punggol past, present and future"
+  },
+  "exits": [
+   {
+    "code": "1",
+    "to": [
+     "Punggol Digital District",
+     "Heritage Trail",
+     "Punggol Way",
+     "Sentul Walk",
+     "Punggol Coast Bus Interchange"
+    ]
+   },
+   {
+    "code": "2",
+    "to": [
+     "New Punggol Road",
+     "Coney Island Park",
+     "Punggol Coast Road",
+     "Punggol Digital District",
+     "Singapore Institute of Technology (SIT)"
+    ]
+   }
+  ],
+  "evidence": {
+   "platform": "found",
+   "levels": "found",
+   "look": "photo",
+   "exits": "found"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punggol_Coast_MRT_station",
+   "https://landtransportguru.net/punggol-coast-station/",
+   "https://commons.wikimedia.org/wiki/File:Punggol_Coast_Station_concourse_07-08-2025(1).jpg",
+   "https://commons.wikimedia.org/wiki/File:Punggol_Coast_Station_Exit_1_07-08-2025.jpg",
+   "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Punggol_Coast_MRT_Station_Platforms_2024-12-19_-_1.jpg",
+   "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Punggol_Coast_MRT_Station_Platforms_2024-12-19_-_2.jpg"
+  ]
+ }
+}
