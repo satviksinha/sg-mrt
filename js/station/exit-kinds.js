@@ -17,6 +17,7 @@ export const HAND = {
   'dhoby-ghaut': { B: { spot: [2861.5, 5880.2] }, F: { spot: [2872.5, 5833] }, G: { kind: 'lift', level: 'L1', add: [2884, 5789] }, C: { spot: [2754, 5769.9] }, 'C-2': { code: 'C', twin: true, add: [2721.2, 5825.5, 8.84] } },
   // the sign at the door hangs facing Fusionopolis One: straight on for C, B and D to the left, A to the right; two escalators rise behind the door (film)
   'one-north': { C: { up: 5.4 } },
+  siglap: { 1: { spot: [12128.2, 4748.8] } }, // the head of the escalators: they start 9 m north of the way through the house, which the map has as a path (films)
   // Kent Ridge, from OpenStreetMap, two photos of exit A and the walk as a daily passenger described it (docs/notes/exits.md, "Kent Ridge"). Out of the gates, right: C, the food shops of the
   // Medical Centre. Straight on: A, level into an open forecourt; there left up the steps to the hospital, right to the underpass below Lower Kent Ridge Road, and before it left up the slope
   // to the bus stop. The far end of the underpass has a slope of its own to the other bus stop. The [x, z, height, ground] of the ways: our ground, metres above sea level

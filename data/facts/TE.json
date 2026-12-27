@@ -2876,13 +2876,13 @@
    "columns": null,
    "roof": "Broad white tiled slab roof",
    "roofHex": "#DCDDDA",
-   "entrance": "Exits 1 to 4 on Marine Parade Road and by Siglap Canal: white square-tiled boxes with long cantilevered roof slabs on grey block walls"
+   "entrance": "Low houses of speckled grey granite and white square panels with white-framed windows. Exit 1 is entered from the side, by a way through the house; Exit 2 opens at its end beside a bus stop under a broad white roof"
   },
   "feature": "Pixel-blue wall with black torn metal shapes hanging on it",
   "art": {
    "title": "The Darkness which Reveals",
    "artist": "Melissa Tan",
-   "where": "Blue void wall above Platform A",
+   "where": "Blue void wall above Platform B, on the south side",
    "what": "Three groups of torn, layered dark steel sheets with cut patterns, like fragments of moon craters, mounted against the blue tiles. A separate glass mosaic by Brian Gothong Tan is also in the station"
   },
   "exits": [

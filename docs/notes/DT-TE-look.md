@@ -161,3 +161,14 @@ Also checked against LTA's own film of the three stations. No frame of it is in 
 Still estimates: the length and bends of the walks between gates and exits, the exact climbs, the width of the Downtown Line platform at Sungei Bedok, the glazed entrances 1 and 2 at Xilin. Not built: the bicycle park at Sungei Bedok, the painted film posters at Bedok South.
 
 The three carry a "New" mark on the map, in the search and in their panel for half a year (js/app/new.js).
+
+### Siglap, rebuilt (27 December 2026)
+
+Source: films and photographs of 2024 and 2025, only looked at. No frame of them is in the project.
+
+- The public corridor runs along the south side, past the gates at both ends and beside the opening, with a solid white parapet. The paid gallery is on the north side. Black slats, bars of light and a teal edge in the corridor ceiling, pairs of white strips on the walls.
+- The blue tile wall with the torn metal is on the south side, above Platform B. It was above Platform A here, which was wrong.
+- Exit 1 stands along Siglap Link. One goes in from the side, by a way through the house: three steps, then six more to two escalators, or a ramp to the lift. The foot is at the west end of the corridor, beside a glass mosaic. Ours is a pattern of our own in its colours.
+- Exit 2 opens at its end, with a broad white roof over the bus stop. The houses are in js/parts/siglap.js.
+
+Estimates: Exits 3 and 4 inside, the back of Exit 3's house, the end of the hall at the east gates, exact heights of the steps at Exit 1.
