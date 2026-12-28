@@ -38,7 +38,7 @@ Benches: `lab.html?part=exits` shows every entrance in a row. `&style=timber` sh
 | `curve` | Kovan C | curved aluminium roof on fat round steel columns over wide steps | 1.05 |
 | `stone-eaves` | Farrer Park G | rough grey granite walls under a dark green metal roof edge | 0.75 |
 | `flat-white` | Outram Park (2003), Paya Lebar (Circle Line) | flat white slab on slim columns over black granite | 0.75 |
-| `portico` | Little India A, Potong Pasir B | low portico over broad steps, ribbed side walls | 0.9 |
+| `portico` | Little India A | low portico over broad steps, ribbed side walls | 0.9 |
 | `saucer` | Hougang A | round disc roof like a flying saucer over a wide flight of steps | 1.2 |
 | `tents` | Buangkok A | white fabric humps stretched on steel, fat white columns | 0.75 |
 | `cube` | Serangoon A to D | white concrete wedge caught in a big open cube frame, yellow or red | 0.75 |

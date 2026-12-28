@@ -107,3 +107,12 @@ Specials
 - No source gave column spacing, ceiling heights or most depths. All are guesses.
 - The CCL depths at Serangoon and Caldecott are relative guesses: Serangoon CCL runs below the NEL box.
 - Artworks are described from article text. These were also seen in photographs: Dhoby Ghaut (both), Clarke Quay, Woodleigh, Potong Pasir, Kovan, Hougang, Buangkok, Sengkang, Punggol, Punggol Coast, Chinatown floor, Esplanade, Promenade, Nicoll Highway, MacPherson, Tai Seng, Bartley, Botanic Gardens, Farrer Road, Holland Village, Buona Vista, one-north, Haw Par Villa, HarbourFront CCL, Cantonment, Prince Edward Road.
+
+### Potong Pasir, rebuilt (28 December 2026)
+From five films and five photographs taken in December 2026 by a visitor, and older photographs on Wikimedia Commons and Land Transport Guru (looked at, not copied).
+- Hall: a public aisle crosses it between two openings over the platform. The gates stand on both sides of the southern opening, four lanes each, the service centre at the western row. Two escalators go down north from between the gates; an escalator and a stair go down from the southern part.
+- Thick round columns in white panels stand in pairs through both floors. Two rows of blue mesh in bronze frames line the openings.
+- Floors: speckled grey fields with black bars, cream borders, black fields with thin white lines along the walls. Platform: a black strip along the middle, short black bars to both sides. Rooms fill the middle of its north end.
+- Exits A and C share a corridor on the west side: coming from the hall, C is to the left, A to the right. B lies across the hall.
+- The three houses are in js/parts/potong-pasir.js: one flat metal roof with round skylights, pale concrete, a floor with lily pads. C and B stand six steps above the pavement, A is level with it.
+- The floor by the artist and the panel in the passage are own, simpler pictures in the same places. Shops have made-up names.
