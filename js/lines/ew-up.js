@@ -1,7 +1,7 @@
 // East West Line, the stations above the ground: Pasir Ris to Kallang, Redhill to Tuas Link, and Expo.
 // Roofs, columns and beams of the platforms are in js/parts/shells.js. Here: the halls, floors, walls round the stairs, artworks.
 import { tools, openSide } from './kit.js';
-import { back } from '../station/geo.js';
+import { back } from '../station/geo.js'; import * as pasirRis from './ew-pasir-ris.js';
 import { EW, lit, box, hallOf, murals, raised, clerestory, parapet, teeth, mixed, course, pictures as PIC } from './ew-kit.js';
 const PI = Math.PI, white = '#e9e7e1', cream = { walls: 'Cream painted walls', wallHex: '#e8e1d0', band: false }, plain = { ceiling: 'White square metal panels', ceilingHex: '#ebe8e0' };
 const domed = (floorHex, accentHex, floor = 'Brown-grey granite tiles', o = {}) => ({ look: EW({ hall: { ...cream, ...plain, lights: 'round', accentHex, columns: 'round cream', columnHex: '#ddd5c4', ...o }, floor, floorHex, accentHex }) });
@@ -9,7 +9,10 @@ const painted = (wallHex, accentHex, o = {}) => ({ look: EW({ floor: 'Brown-grey
 const tuas = (accentHex, floor, floorHex, o = {}) => ({ look: EW({ accentHex, hall: { walls: 'Pale concrete panels', wallHex: '#d6d4ce', ceiling: 'White panels', ceilingHex: '#eceae5', lights: 'slot', band: false, columns: 'round concrete', columnHex: '#bcbab3', ...o }, floor, floorHex }) });
 
 export const options = {
-  'pasir-ris': domed('#958a80', '#c98a80', 'Brown-grey granite tiles'), tampines: domed('#a08672', '#8e3f2c', 'Polished brown granite tiles'), simei: domed('#918a82', '#a98660', 'Grey-brown granite tiles'), bedok: domed('#aaa49b', '#d96f58', 'Pale grey granite tiles'), kembangan: domed('#92897e', '#2e9c80'), aljunied: domed('#b09a7c', '#1d4e86', 'Beige-brown granite tiles'), kallang: domed('#968c7f', '#e0a021'),
+  'pasir-ris': { ...domed('#7d746a', '#c98a80', 'Small brown-grey tiles', { walls: 'Pale grey metal panels', wallHex: '#cfcdca' }), // from two films of 2022 and 2026: docs/notes/exits.md, "Pasir Ris"
+    banks: { EW: { sets: [['E', 'S'], ['E', 'S']], at: [[0, -1, -24.5, true], [1, 1, 24.5, true]], lift: 0, mirror: ['0,-1'] } },
+    hall: { EW: { known: { gate: 17, paid: [[-9.5, -11.4, 17, 9.8], [-24.7, -2.15, -9.5, 2.15]], pub: [[[17, -11.4, 36, 9.8], ['-t', '+t']]], lines: [[-11.2, 1.9, 5, 'hi'], [1.9, 9.6, 4, null]] } } },
+    exits: { A: { width: 7.6, ground: 7.25, walk: [[24.4, -10.9], [24.4, -16.2]] }, B: { width: 7.6, walk: [[24.4, 9.3], [24.4, 14.6]] } } }, tampines: domed('#a08672', '#8e3f2c', 'Polished brown granite tiles'), simei: domed('#918a82', '#a98660', 'Grey-brown granite tiles'), bedok: domed('#aaa49b', '#d96f58', 'Pale grey granite tiles'), kembangan: domed('#92897e', '#2e9c80'), aljunied: domed('#b09a7c', '#1d4e86', 'Beige-brown granite tiles'), kallang: domed('#968c7f', '#e0a021'),
   'paya-lebar': domed('#b5a588', '#3f86b5', 'Beige granite tiles'),
   'tanah-merah': { look: EW({ hall: { ...cream, ceiling: 'White metal strips', ceilingHex: '#ebe8e0', lights: 'slot', columns: 'round cream', columnHex: '#ddd6c6' }, floor: 'Beige-brown granite tiles', floorHex: '#b3a28c', plat: { floor: 'Cream-grey granite tiles', floorHex: '#aba499' }, accentHex: '#b02a2a' }) },
   eunos: { look: EW({ hall: { walls: 'White walls', wallHex: '#e8e4da', ceiling: 'White panels', ceilingHex: white, lights: 'slot', columns: 'square white', columnHex: '#e6e2d8', band: false }, floor: 'Beige speckled granite tiles', floorHex: '#b3a48e', accentHex: '#1f3f86' }) },
@@ -26,7 +29,7 @@ export const options = {
   expo: { look: EW({ accentHex: '#c9cdcf', hall: { walls: 'Raw concrete', wallHex: '#b5b3ad', ceiling: 'Grey bare concrete', ceilingHex: '#a9a7a1', columns: 'round concrete', columnHex: '#b0aea7', lights: 'slot', band: false, floor: 'Grey-brown stone', floorHex: '#8f8a83' }, plat: { floor: 'Dark grey stone tiles', floorHex: '#77787a' } }) } };
 
 export const overrides = {
-  'pasir-ris': murals('EW', 9), bedok: murals('EW', 9), kembangan: murals('EW', 7, 7), eunos: murals('EW', 7, 7), clementi: murals('EW', 8), lakeside: murals('EW', 8), 'boon-lay': murals('EW', 8), 'chinese-garden': murals('EW', 5.6),
+  'pasir-ris': pasirRis.override, bedok: murals('EW', 9), kembangan: murals('EW', 7, 7), eunos: murals('EW', 7, 7), clementi: murals('EW', 8), lakeside: murals('EW', 8), 'boon-lay': murals('EW', 8), 'chinese-garden': murals('EW', 5.6),
   'tuas-link': p => { p.levels.find(l => l.id == 'EW').ceilings = []; return openSide(p, 'EW', [[p.bodies[0].hall[0], 0]]); }, // beyond the gates one looks out under the vault
   'tuas-crescent': p => openSide(p, 'EW', [[0, p.bodies[0].hall[1]]]), 'tuas-west-road': p => openSide(p, 'EW', [[0, p.bodies[0].hall[1]]]) }; // photographs: daylight and a railing behind the escalators // the hall is open to the vault above it
 
@@ -45,7 +48,7 @@ const saw = (o) => (k, plan, c) => { const T = D(k, plan, c), { M, mat } = T, b 
   mixed(T, b.id, b.hall, [o.dark], { w: 2.4, d: 2.4, part: .16, seed: 5 }); if (o.fn) o.fn(T, plan, b); };
 
 export const extras = {
-  'pasir-ris': dome('#d0b3ad', { art: pic('mural', 'pasirRis') }), tampines: dome('#93786c', { cove: '#8595a4' }), simei: dome('#ab9880'), bedok: dome('#b48f7e', { art: pic('mural', 'bedok') }), kembangan: dome('#6c8a7e', { frame: '#2e8a72', art: both(pic('mural', 'church'), pic('mural1', 'mosque')) }), 'paya-lebar': dome('#9dbfd2', { frame: '#4a7fa6' }), aljunied: dome('#5c7280', { frame: '#33608f' }),
+  'pasir-ris': pasirRis.extra, tampines: dome('#93786c', { cove: '#8595a4' }), simei: dome('#ab9880'), bedok: dome('#b48f7e', { art: pic('mural', 'bedok') }), kembangan: dome('#6c8a7e', { frame: '#2e8a72', art: both(pic('mural', 'church'), pic('mural1', 'mosque')) }), 'paya-lebar': dome('#9dbfd2', { frame: '#4a7fa6' }), aljunied: dome('#5c7280', { frame: '#33608f' }),
   kallang: dome('#d2b87f', { art: (T, plan) => { const { M, mat } = T, g = plan.gates[0], f = hallOf(plan).f, [s, t] = back(f, [g.s, g.t]); course(T, 'EW', mat(M.enamel, '#d6b66e', { size: [1.2, 2.4] }), { y1: 2.75, test: w => { const q = back(f, [(w.a[0]+w.b[0])/2, (w.a[1]+w.b[1])/2]); return q[0] < -33 && w.len > 3; } }); } }),
   'tanah-merah': (k, plan, c) => { const T = D(k, plan, c), { M, mat } = T, b = hallOf(plan), stone = mat(M.granite, '#a08c78', { size: [.9, .6] }); clerestory(T, b.id, { frame: '#8f979a', y0: 3.1, y1: 4.5, step: 1.5 }); course(T, b.id, mat(M.enamel, '#9c2f30'), { y0: 2.8, y1: 2.95 }); for (const p of plan.platforms) parapet(T, plan, p.level, stone); const n = plan.platforms.find(p => p.id == 'P:EW-1'); T.inlay(n.level, box(-n.length/2, -n.width/2+.9, n.length/2, n.width/2-.9), mat(M.granite, '#5f6661', { size: [.9, .9] })); }, // the 2025 platform has a dark floor
   eunos: (k, plan, c) => { const T = D(k, plan, c), { M, mat } = T, blue = mat(M.gloss, '#43598c', { rough: .45 }), b = hallOf(plan); parapet(T, plan, 'P:EW', mat(M.steelPanel, '#8f9496', { size: [1.2, 1.2] })); course(T, 'EW', blue, { y0: 2.72, y1: 2.84 }); for (const s of [b.paid[0], b.paid[2]]) T.beam('EW', [s, b.hall[1]+.2], [s, b.hall[3]-.2], .5, .7, blue); T.art('mural', PIC.eunos, { h: 2.1, y: 1.65 }); T.art('mural1', PIC.katong, { h: 2.1, y: 1.65 }); },

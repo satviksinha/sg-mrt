@@ -36,6 +36,7 @@ Many other stations have at least one exit whose first turn is a guess. `data/au
 - **Bedok North (DT29):** the covered hall in front of B (roof height, columns, paving), and the outside of A and C.
 - **Yishun C (NS13):** length and width of the terrace and the ramp to the left of the steps.
 - **Potong Pasir (NE10):** the depth is worked out from the time the escalators take on film (about 12 m to the hall, 17.5 m to the platform). The place of the lift, the southern escalator and stair, the south end of the hall and the way down at Exit B are estimates. The lifts to the street are not built.
+- **Pasir Ris (EW1):** Exit B and the front of Pasir Ris Mall are shown as an estimate: the link to the mall and Town Square opened in June 2026, after the films used here. The far end of the hall past the ticket machines, the back and the road side of White Sands, and the place of each machine on the two building sites are estimates too.
 - **Siglap 3 and 4 (TE28):** the walk between the gates and the street is an estimate, and the house over Exit 3 is a guess after Exit 4's.
 - **Xilin 1 and 2 (DT36):** the entrances are partly guessed.
 - **Bukit Panjang A1 (DT1):** built with stairs only.

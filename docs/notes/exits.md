@@ -447,3 +447,13 @@ OpenStreetMap has the station floor by floor (ways 1347519795 to 1347519897, hou
 ## Bukit Panjang
 
 A1 and A2 stand in one long building beside the square: a flat canopy, leaning grey bars with blue and clear panes, five steps with a ramp on their left at A1, a level door at A2, a brown stone block with the station's mark and a roof over the bridge to the LRT (js/parts/bukit-panjang.js). B and C share the panes under a tilted canopy. From photographs of 2022 to 2025 and the outlines in OpenStreetMap. The two exits called C and D of the Downtown Line are `DTL-C` and `DTL-D` in the data, because the LRT has a C and a D as well; every board shows the letter alone. The way inside is in stations.md, "Bukit Panjang, Downtown Line".
+
+## Pasir Ris
+
+Rebuilt on 28 December 2026 from two walk films (2022 and 10 March 2026), photographs, and the outlines in OpenStreetMap.
+
+- **Hall.** Exits A and B face each other across the public hall, past the gates. Coming down from the platform one meets the first stairs, the lift, the second stairs, then the gates with the service centre between them. The first stairs climb between granite walls behind the hall. The hall, the finishes and the fans are in `js/lines/ew-pasir-ris.js`.
+- **Exits.** Both have a landing, granite steps and a ramp along the station wall, on the side towards Tampines. `js/parts/pasir-ris.js` draws them, together with the square, the covered passage to White Sands, the front of White Sands and the ground floor of Pasir Ris Mall. The level `own: true` in the plan tells `build.js` to leave the steps to that file; `ownFront` does the same for the doors in `shells.js`.
+- **Street.** `js/world/around.js` holds corrections round single stations: paving, level ground, building sites, hoardings, barriers. The two sites at Pasir Ris are mapped as construction land; the silos, the cranes, the netted frame and the barriers along Pasir Ris Central are in the film and the photographs. Where each machine stands inside the sites is not known.
+- **Shops** have made-up names. White Sands and Pasir Ris Mall are written in plain letters.
+- `tools/signs.mjs` reports the board of Exit A as partly covered. White Sands stands 4 m in front of it, so those eye points lie inside the mall.
