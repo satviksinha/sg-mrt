@@ -33,7 +33,7 @@ Many other stations have at least one exit whose first turn is a guess. `data/au
 - **Joo Koon B (EW29):** steps in each part of the stair. Built as 6, 18 and 16. Also where the path to the left of the stairs ends.
 - **Haw Par Villa A (CC25):** the long stair inside.
 - **Botanic Gardens B (CC19, DT9):** which of the two entrances is the main one.
-- **Bedok North (DT29):** the covered hall in front of B (roof height, columns, paving), and the outside of A and C.
+- **Bedok North (DT29):** the covered hall in front of B (roof height, columns, paving), and the measured roof, side-door positions and lifts at A and C (the brown-louvred pavilion appearance is now based on photographs).
 - **Yishun C (NS13):** length and width of the terrace and the ramp to the left of the steps.
 - **Potong Pasir (NE10):** the depth is worked out from the time the escalators take on film (about 12 m to the hall, 17.5 m to the platform). The place of the lift, the southern escalator and stair, the south end of the hall and the way down at Exit B are estimates. The lifts to the street are not built.
 - **Pasir Ris (EW1):** Exit B and the front of Pasir Ris Mall are shown as an estimate: the link to the mall and Town Square opened in June 2026, after the films used here. The far end of the hall past the ticket machines, the back and the road side of White Sands, and the place of each machine on the two building sites are estimates too.

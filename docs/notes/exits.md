@@ -457,3 +457,20 @@ Rebuilt on 28 December 2026 from two walk films (2022 and 10 March 2026), photog
 - **Street.** `js/world/around.js` holds corrections round single stations: paving, level ground, building sites, hoardings, barriers. The two sites at Pasir Ris are mapped as construction land; the silos, the cranes, the netted frame and the barriers along Pasir Ris Central are in the film and the photographs. Where each machine stands inside the sites is not known.
 - **Shops** have made-up names. White Sands and Pasir Ris Mall are written in plain letters.
 - `tools/signs.mjs` reports the board of Exit A as partly covered. White Sands stands 4 m in front of it, so those eye points lie inside the mall.
+
+
+## Bedok North (DT29) — reference pass, 28 December 2026
+
+## Observations and scope
+- [Land Transport Guru](https://landtransportguru.net/bedok-north-station/) confirms Exit A (northbound Bedok North Road), B (southbound), C (estate), the B2 ticket hall and B4 island platform. Both train directions use the same platform level. These match the existing plan.
+- [Architect ONG&ONG's 2017 project gallery](https://www.ong-ong.com/projects/civic/dtl-bedok-north-mrt-singapore/) shows the brown horizontal louvres above clear glazing on the street pavilion, the folded silver-grey roof, and the tall station interior: broad pale/grey-green angular wall panels opposite protruding brown panels with olive-green infill; a glass lift; granite block seats and dark floor lines.
+- [Exit A, 28 February 2021](https://commons.wikimedia.org/wiki/File:DT29_Bedok_North_MRT_Exit_A_20210228_161206.jpg) shows the low long raking roof, broad white canopy, lower glazing, and side entrance/ramp.
+- [Exit C, 28 February 2021](https://commons.wikimedia.org/wiki/File:DT29_Bedok_North_MRT_Exit_C_20210228_161041.jpg) shows the broad stepped approach, seven visible risers (modelled at 0.15 m per riser), stainless central handrail, glass at the two outside rails, white round post and suspended sign.
+- [Concourse photo](https://commons.wikimedia.org/wiki/File:DT29_Bedok_North_MRT_concourse_20210228_161409.jpg) and [platform photo](https://commons.wikimedia.org/wiki/File:DT29_Bedok_North_MRT_platforms_20210228_161703.jpg) distinguish the lighter grey ticket hall floor from pale pink-beige platform stone.
+- [MetroCheck April 2024 walkthrough](https://www.youtube.com/watch?v=JWWmuFm1RQQ): reviewed visual storyboard frames approximately every five seconds. At 0:05–0:34, street canopy and steps; 0:39–1:04, down escalator alongside stair; 1:04–1:34, corridor and fare gates; 1:43–2:18, long stair and escalators overlooking the void; 2:23–2:52, lift and angular walls; 5:10–5:20, block seating. The outside exit letter is not readable in the sampled frames.
+- [Yes Site, May 2023, platform to Exit C](https://www.youtube.com/watch?v=91mNsSrKjCs): storyboard shows the long escalators up to the gate line, then the corridor, a further escalator beside the stairs, and the Exit C canopy and stair. The storyboard was sampled, not continuous footage.
+
+## Changes
+- Dedicated A/C pavilion style instead of the generic orange terracotta model. Preserve the plotted stair positions, approach directions and exit well from the planner. Add a low folded silver-grey roof, brown horizontal slats, transparent lower glazing, broad open street canopy and white posts. C has seven risers, glass side balustrades and a central handrail.
+- More faithful platform palette: broader light/dark diagonal wall stripes, sparser original leaf motifs, staggered brown projecting panels with visibly olive gaps, pale beige-pink floor and granite block seats. No artist's work or photographs added to the app.
+- Exact roof depth, height, lift positions, door orientation and underground passage bends are not measured; A/C shell is a simplified interpretation of the references, not a survey. Exit B covered forecourt measurements remain estimates. No changes to unverified exact turns, track geometry, other stations or generated map files.

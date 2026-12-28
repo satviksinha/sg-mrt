@@ -80,7 +80,47 @@ function tower(k, e, o = {}) { // glass lift housing beside the steps. The lift 
   k.quad([x+a+.02,h-.3,z+a], [x+a+.02,h-.3,z-a], [x+a+.02,2.55,z-a], [x+a+.02,2.55,z+a], C.frameM, { two: true }) ; k.box(x+a, -P+.0, z, .1, 2.3+P, 1.25, mat(M.gloss, '#aab0b3', { rough: .4 })); k.box(x, h, z, s+.5, .2, s+.5, C.rimM); k.box(x+a+.55, 2.5, z, 1.2, .1, s+.2, C.rimM); if (o.logo !== false) logoBox(k, x+a+.18, h-.75, z, 1.5, 1.1); k.solid(x, z, s, s, -P, h); k.mark('lift-housing', x, -P, z, 0, { code: e.o.code }); }
 
 // ---- each style. e: { w, A outer half width, X0 back, f landing depth, P plinth, run of the steps, C materials }
+// Bedok North A and C: the rear of the metal roof drops towards the grassy
+// slope; the street end is a broad open canopy. See the 2021 exterior
+// photographs and the April 2024 walkthrough, docs/notes/exits.md.
+function bedokNorthPavilion(k, e) {
+  const { A, X0, f, P, C, run } = e, isC = e.o.code === 'C';
+  const rim = mat(M.gloss, '#b5b8b9', { rough: .42 }), brown = mat(M.gloss, '#775443', { rough: .65 }),
+    shadow = mat(M.gloss, '#40332d', { rough: .7 }), H = 3.85;
+  // Keep the stair well and street landing tied to the planner. Interior
+  // elevations are approximate; only the silhouette and finishes are observed.
+  const x0 = X0-.65, x1 = f+1.65, z = A+.7, knee = Math.min(X0+2.5, -.6);
+  const Y = x => x < knee ? lerp(1.35, 3.05, clamp((x-x0)/(knee-x0),0,1))
+    : lerp(3.05, H, clamp((x-knee)/(-knee+.01),0,1));
+  pav(k, e, { H, Y, wf: .7, roof: { kind: 'none' }, walls: 'glass',
+    wallTop: 1.85, wallO: { kerbH: .18, gap: 1.2 }, rear: 'solid',
+    ramp: !isC, cols: { x: [f-.6], z: A-.16, r: .29, m: C.colM },
+    sign: { x: f-.25, y: 2.85, w: A*2-.65, h: .55 },
+    lamps: x => Math.max(2.7, Math.min(Y(x)-.12, 3.4)) });
+  // Fitted folded roof panels, with a deep silver fascia and white underside.
+  for (const [a,b] of [[x0,knee],[knee,0],[0,x1]]) {
+    sheet(k, [[a,-z],[b,-z],[b,z],[a,z]], Y, .28, C.roofM, C.soffitM, rim);
+  }
+  // Horizontal brown slats wrap the glass below the roof. Leave the front
+  // entirely open; the station's large rectangular sign sits below the canopy.
+  for (const side of [-1,1]) {
+    const w = side*(A-.15);
+    for (const [a,b] of [[X0,knee],[knee,.7]]) {
+      if (b <= a) continue;
+      const lo = Math.min(1.82,Y(a)-.03), hi = Math.min(1.82,Y(b)-.03);
+      face(k,[a,lo,w],[b,hi,w],[b,Y(b),w],[a,Y(a),w],shadow,[0,0,side]);
+      for (let y=1.86;y<H;y+=.135) {
+        const aa = Y(a)>y+.08 ? a : Y(b)>y+.08 ? lerp(a,b,(y+.08-Y(a))/(Y(b)-Y(a))) : b;
+        if (b-aa>.06) k.box((aa+b)/2,y,w+side*.065,b-aa,.085,.10,brown,{skip:'top'});
+      }
+    }
+    // The photographed C stair has clear glass along both outside rails.
+    if (isC) railing(k, [[f,0,side*(A-.08)],[f+run,-P,side*(A-.08)]],
+      { bars:'glass', solid:false, h:.92 });
+  }
+}
 const ST = {
+  'bedok-north-a': bedokNorthPavilion, 'bedok-north-c': bedokNorthPavilion,
   wedge(k, e) { const { A, X0, f, C } = e; pav(k, e, { walls: 'solid', wf: 2.2, H: 2.75, tilt: 1.1, roof: { kind: 'none' }, wallO: { inner: mat(M.enamel, '#e8bd3a', { size: [.6,.6] }) }, sign: { x: 2.4, y: 2.75 } }); const x0 = X0-.5, x1 = f+1.5, z = A+.75; const y0 = 2.7, y1 = 3.8; sheet(k, [[x0,-z],[x1,-z],[x1,z],[x0,z]], x => lerp(y0, y1, (x-x0)/(x1-x0)), 1.05, C.roofM, C.soffitM, C.rimM); },
   'panel-pavilion'(k, e) { pav(k, e, { walls: 'solid', wf: 2.2, H: 3.15, roof: { t: .85, side: .5, over: 1 }, sign: { x: 2.35, beam: 1, y: 2.75 } }); },
   well(k, e) { pav(k, e, { walls: 'open', wf: .8, H: 2.7, ramp: false, lamps: false, roof: { kind: 'none' }, wallO: { kerbH: 1.05 }, sign: { x: 1.3, y: 2.55, beam: 1 } }); }, // a walled stairwell under the roof of a larger building
