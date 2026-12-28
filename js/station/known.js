@@ -45,7 +45,7 @@ export const KNOWN = {
   'jurong-east': { yc: { NS_EW: 5.3 }, exits: { A: { at: [-45, 0] } } },
   'gul-circle': { yc: { EW: 7 } }, // the hall is on Level 2, under both platforms, with a bridge on each side (data/audit/EW.json)
   // one hall at street level serves both the North East Line and the light rail
-  sengkang: { share: { SK: 'NE' }, banks: { SK: { sets: [['E', 'S']] } } }, // the lift stands beside the stairs
+  sengkang: { share: { SK: 'NE' }, banks: { NE: { lift: -5.4, liftT: 2.8 }, SK: { hub: { y: 6.1, first: 9.5, t1: 4.5, second: 7.5, t2: -1.0, floor: [-18,-8,15,9], lift: [-5.4,2.8] } } } }, // two paid flights via L2, not one direct flight
   punggol: { share: { PG: 'NE' } },
   serangoon: { hall: { NE: { wings: [-28, -28], long: [-39, 24] } }, linkBy: [[-46, -166], [-35, -140], [-35, -60]], belts: [{ level: 'link-NE-CC', from: [-35, -136.5], to: [-35, -63.5] }], subAt: [2, -30] }, // a film from the transfer walk shows all gates at the far end, and from them B, C, H to the left and A, D to the right. How far the public floor runs beside the paid part is a guess
   // platform A is the old island, walled off from the southbound track beside it; platform B was added outside that track in 2008
@@ -168,7 +168,7 @@ for (const [s, L] of Object.entries(MAPPED)) { const X = (KNOWN[s] ||= {}).exits
 
 // ---- platform letters, from data/facts. Each line letters the edge towards the first place here first
 const FIRST = { NS: ['jurong-east'], EW: ['pasir-ris', 'tanah-merah'], NE: ['harbourfront'], DT: ['bukit-panjang'], TE: ['sungei-bedok'] }, CD = ['C', 'D'], EF = ['E', 'F'];
-const PAIR = { 'marina-bay': { CC: CD, TE: EF }, orchard: { TE: CD }, 'outram-park': { NE: CD, TE: EF }, woodlands: { TE: CD }, caldecott: { TE: CD }, stevens: { TE: CD }, chinatown: { DT: CD }, expo: { DT: CD }, promenade: { DT: CD }, macpherson: { DT: CD }, 'sungei-bedok': { TE: CD }, bayfront: { DT: ['C', 'A'], CC: ['D', 'B'] }, 'city-hall': { NS: ['A', 'C'], EW: ['D', 'B'] }, 'raffles-place': { NS: ['B', 'D'], EW: ['A', 'C'] } };
+const PAIR = { sengkang: { SK: ['2', '1'] }, 'marina-bay': { CC: CD, TE: EF }, orchard: { TE: CD }, 'outram-park': { NE: CD, TE: EF }, woodlands: { TE: CD }, caldecott: { TE: CD }, stevens: { TE: CD }, chinatown: { DT: CD }, expo: { DT: CD }, promenade: { DT: CD }, macpherson: { DT: CD }, 'sungei-bedok': { TE: CD }, bayfront: { DT: ['C', 'A'], CC: ['D', 'B'] }, 'city-hall': { NS: ['A', 'C'], EW: ['D', 'B'] }, 'raffles-place': { NS: ['B', 'D'], EW: ['A', 'C'] } };
 const ACROSS = { 'jurong-east': 'NS', 'tanah-merah': 'EW' }; // three islands side by side, lettered A to F from one side to the other
 export function letterAll(slug, plats) {
   if (ACROSS[slug]) { const f = plats[0], c = Math.cos(f.yaw), n = Math.sin(f.yaw), E = plats.flatMap(p => p.tracks.map(t => { const u = p.width/2*t.side, s = p.s-Math.sin(p.yaw)*u, q = p.t+Math.cos(p.yaw)*u; return { p, t, d: -n*(s-f.s)+c*(q-f.t) }; })).sort((a, b) => a.d-b.d); const last = E.at(-1); if (slug == 'jurong-east' ? E[0].t.line != 'NS' && last.t.line == 'NS' : last.t.end == 'pasir-ris') E.reverse(); const seen = new Set(), abc = slug == 'tanah-merah' ? 'ADEF' : 'ABCDEF'; for (const e of E) { const id = e.p.id+e.t.side; if (seen.has(id)) continue; (e.p.letters ||= {})[e.t.side] = abc[seen.size]; seen.add(id); } }

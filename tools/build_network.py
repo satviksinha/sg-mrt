@@ -437,6 +437,8 @@ out['meta']['services']=[dict(line='CC',name='Loop',legs=[['CC',0]]),dict(line='
  dict(line='CC',name='Dhoby Ghaut - Prince Edward Road (weekday peaks)',legs=[['CE',0],['CC',0,'promenade','prince-edward-road']]),
  dict(line='CC',name='Dhoby Ghaut - Stadium (other times)',legs=[['CE',0],['CC',0,'promenade','stadium']]),
  dict(line='EW',name='Changi Airport branch shuttle',legs=[['CG',0]]),dict(line='BP',name='A',legs=[['BP',0],['BPL',1],['BP',1]]),dict(line='BP',name='B',legs=[['BP',0],['BPL',0],['BP',1]])]
+from sengkang_stops import apply_sengkang_stops
+apply_sengkang_stops(out)
 json.dump(out,open(f'{D}/network.json','w'),separators=(',',':'),ensure_ascii=False)
 print('stations',len(out['stations']),'exits',sum(len(s['exits']) for s in out['stations'].values()),'KB',os.path.getsize(f'{D}/network.json')//1024)
 for p in paths.values(): print(p.id,'moved by smoothing, max m',[round(t['move'],1) for t in p.tr],'gaps',[f"{s['slug']}:{s['gap']:.1f}{s['kind'][0]}" + (f"!{s['dev']:.1f}" if s['dev']>2.5 else '') for s in p.sta])

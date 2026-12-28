@@ -50,3 +50,9 @@ Many other stations have at least one exit whose first turn is a guess. `data/au
 - The bicycle park at Sungei Bedok, and the painted posters at Bedok South.
 
 More detail, station by station: "Known gaps" in [notes/stations.md](notes/stations.md) and the end of [notes/exits.md](notes/exits.md).
+
+- **Sengkang NE16/STC**: Sep 2024 four separate LRT boarding positions and the
+  B1/L1/L2/L3 transfer are now modeled; station dimensions, exact fittings,
+  Exit C's separate lift and full external mall/bus interchange bridge
+  geometry are not verified. Both LRT services are simulated independently;
+  shared-track dispatch/interlocking is not modeled. See [Sengkang evidence](notes/sengkang.md).

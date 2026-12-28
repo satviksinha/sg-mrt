@@ -11,6 +11,12 @@
 //   gone   true: no such exit today        platform  true: opens from the platform itself, with its own gates
 import { AUDIT } from './exit-audit.js'; import { PLACES } from './places.js';
 export const HAND = {
+  // L1 mall and bus doors remain. L2 free mezzanine connects both sides (SBS Transit Level 2 lease plan); positions are fitted to mapped building outline.
+  sengkang: {
+    'A-2': { code: 'A', twin: true, add: [8403.87, -4384.37], kind: 'mall', level: 'L2', mezz: 'SK', name: 'Compass One (Level 2)', route: [[8409.54, -4382.41]], doors: [[8403.87, -4384.37, -161]], width: 5 },
+    'B-2': { code: 'B', twin: true, add: [8436.01, -4373.26], kind: 'building', level: 'L2', mezz: 'SK', name: 'Compass Heights (Level 2)', route: [[8431.28, -4374.9]], doors: [[8436.01, -4373.26, 19]], width: 5 },
+    D: { kind: 'bridge', level: 'L2', mezz: 'SK', also: { way: [], lift: true } }
+  },
   chinatown: { G: { kind: 'mall', level: 'B1', name: 'Chinatown Point', size: [12, 22], route: [[2793.5, 7477.2], [2785, 7472.3], [2768, 7463.3]], doors: [[2770, 7460, -58]] } }, // 4 m from the mapped doors, so that it clears the public walk to the North East Line
   'buona-vista': { B: { spot: [-3187, 4967.3] } }, // across North Buona Vista Road, at the foot of the mapped stairs (way 188868703); its facts name the southbound side of the road, C the northbound one
   // C joins the public underpass between Plaza Singapura and Istana Park; only that has stairs to the pavement, one at each end (OpenStreetMap ways 46521261 and 474743186)

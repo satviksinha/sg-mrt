@@ -1745,16 +1745,16 @@
    "walls": "Pale grey-white panels with tall bottle-green cylinders and glass",
    "wallHex": "#DAD8CF",
    "accentHex": "#1F5A3C",
-   "floor": "Mottled brown-black and orange-tan granite",
-   "floorHex": "#7A5B3E",
-   "ceiling": "White curved ribs opening to a glazed atrium",
-   "ceilingHex": "#DDDBD3",
+   "floor": "Polished dark green-grey speckled stone, with light tan grid inlays",
+   "floorHex": "#454B47",
+   "ceiling": "Dark grey open slats with pale panel borders and a glazed atrium",
+   "ceilingHex": "#444A48",
    "columns": "very large round columns clad in dark green metal",
    "roof": null,
    "roofHex": null,
    "entrance": "Glazed station hall at street level inside the Compass One block, under the LRT viaduct"
   },
-  "feature": "Fat dark green columns and daylight pouring down to the NEL platform; the LRT runs on the roof.",
+  "feature": "Dark green columns and daylight over B1; change to the LRT through L1 and L2. SBS Transit lists the shared B1/L1/L2/L3 lift and external lifts at C and D; public toilets and the ticket office are near Exit D.",
   "art": {
    "title": "T.R.A.N.S.I.T.I.O.N.S.",
    "artist": "Koh Bee Liang",
@@ -1778,10 +1778,10 @@
    {
     "code": "B",
     "to": [
-     "Bus Interchanges",
      "Sengkang Bus Interchange",
+     "Compassvale Bus Interchange",
      "Compass Heights",
-     "Sengkang Primary School",
+     "Seng Kang Primary School",
      "Fu Hui Link",
      "HDB Compasvale Plains",
      "HDB Compassvale Vista"
@@ -1790,6 +1790,8 @@
    {
     "code": "C",
     "to": [
+     "Kopitiam Square",
+     "Nan Chiau Primary School",
      "Sengkang Square",
      "The Luxurie",
      "La Fiesta",
@@ -1802,6 +1804,7 @@
     "to": [
      "Sengkang East Way",
      "Compassvale Primary School",
+     "Sengkang Community Hub",
      "Sengkang Sculpture Park",
      "HDB Compassvale Gardens",
      "HDB Compassvale North Gate",
@@ -1818,6 +1821,9 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Sengkang_MRT_station",
    "https://landtransportguru.net/sengkang-station/",
+   "https://www.sbstransit.com.sg/Service/TrainInformation?Station=SKG&TrainLine=NEL",
+   "https://www.sbstransit.com.sg/Uploads/space%20for%20lease/2022/Sengkang%2002-02%20Floor%20Plan%20New.pdf",
+   "https://www.nlb.gov.sg/main/main/-/media/NLBMedia/Documents/Visit-Us/Libraries/SKPL/Sengkang-Public-Library-Wheel-Chair-Route-MRT-File.pdf",
    "https://commons.wikimedia.org/wiki/File:NE16_STC_Sengkang_Art_In_Transit.jpg",
    "https://commons.wikimedia.org/wiki/File:NE16_STC_Sengkang_MRT_LRT_Passenger_Service_Centre.jpg",
    "https://commons.wikimedia.org/wiki/File:NE16_Sengkang_MRT_platforms_20210827_132922.jpg"
