@@ -92,3 +92,43 @@ inlay; Compass One portal colour and cladding. Updated official exit names.
 All fixtures follow the existing model geometry. Fine measurements remain
 estimates. The official Exit C lift and its precise bridge/landing are not
 represented; no unverified shaft or mall passage was added.
+
+## 29 December 2026: repairs and a new layout
+
+The two refinements above kept the right idea (two flights between the lines, a
+berth for each loop) and broke other things. What was wrong, and what was done:
+
+- **The hole in the tracks.** The viaduct leaves a gap where a station draws its
+  own track. The gap was centred on the place where trains stop. With berths 18 m
+  either side of the middle, 18 m of track was missing at one end and doubled at
+  the other. The gap now sits on the middle of the platform (`middle` in
+  `js/world/trackplan.js`). Only Sengkang moved.
+- **The building stood about 23 m too far south-west.** On OpenStreetMap (way
+  35091650) it runs from s -8 to s 63. The hall, the LRT island (middle at s 27.4)
+  and all flights now lie inside it. Compass One is whole again: the misplaced hall
+  had cut a corner off it.
+- **The hall.** Three escalators or stairs from B1 come up in glass-railed openings
+  in the middle. The two LRT flights stand on either side of the second opening,
+  under a ceiling two floors high. Gates line both long sides. The curved wall at
+  the south-west end carries two bands of blue, yellow and white glass. The pattern
+  is our own.
+- **Level 2** had a bridge wall drawn across both links, the link to Compass One
+  began 1.4 m outside the wall and ended inside the mall, and viaduct beams hung
+  through the room. It is now one lobby with open links on both sides.
+- **The LRT island.** The white and glass core now runs from the head of the
+  escalators to the lift. Boards no longer overlap, and no column stands in the way.
+- **Exit C** follows the mapped covered walk under the viaduct.
+
+Seen for this, not copied: the photographs in the
+[Wikimedia Commons category](https://commons.wikimedia.org/wiki/Category:Sengkang_MRT/LRT_Station)
+and on [Land Transport Guru](https://landtransportguru.net/sengkang-station/).
+
+Still estimates: the number of gates, where exactly the Level 2 links meet the
+buildings, the shops on Level 2, and the length of each flight. The place of
+the first flight from B1 follows from the headroom it needs behind the end wall. The lift at Exit C is not modeled.
+
+Coordinates in this section run along the station, s towards Punggol. The lift is at
+s 30, not at s -5.4 as in the sections above. The check results above are from the
+older layout. Run again on 29 December: directions 48 ways, stuck 17 flights, holes
+817 standing points, ghosts, lifts 14 rides, signs 9 boards, journeys from all six
+entries and one by LRT, all without faults.

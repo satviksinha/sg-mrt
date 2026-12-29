@@ -15,17 +15,20 @@ options.fernvale = { hall: { SK: { gates: 4, booth: false } }, exits: { A: { wid
 overrides.fernvale = plan => { plan.signs = plan.signs.filter(q => !(q.level == 'SK' && q.kind == 'gate') && q.kind != 'trains'); const g = plan.gates.find(q => q.level == 'SK'); plan.columns = plan.columns.filter(c => c.level != 'SK' || c.s > g.s+3); for (const p of plan.platforms) p.view = [-9.2, .2, 1]; return plan; };
 extras.fernvale = (k, plan, C) => { const T = tools(k, plan, C), { M, mat } = C, grey = mat(M.tile, '#6b665f', { size: [.3, .3] }), H = plan.bodies.find(b => b.id == 'SK').hall; T.stripes('SK', H, { step: 3.6, w: .6, mt: grey }); T.stripes('SK', H, { step: 3.6, w: .6, mt: grey, yaw: Math.PI/2, y: .004 }); loopHall(k, plan, C, 'SK', { frame: BLUE }); sidePlatforms(k, plan, C, 'SK', { col: BLUE }); };
 
-// Sengkang Town Centre: West (red) at the north end, East (yellow) at the south end.
+// Sengkang Town Centre: West (red) at the north-east end, East (yellow) at the south-west end. What the pictures show and what is estimated: docs/notes/sengkang.md
 options.sengkang = { look: { SK: { walls: 'white panels and glass', wallHex: '#e6e9e5', accentHex: '#45685b', floor: 'black polished terrazzo', floorHex: '#303332', ceiling: 'dark grey slats', ceilingHex: '#535957', lights: 'round', hall: { ceilingHex: '#535957' }, plat: { floor: 'black polished terrazzo', floorHex: '#303332' } } } };
+const CORE = [11.4, 31]; // along the station: from the head of the escalators to the door of the lift
 overrides.sengkang = plan => {
   const p = plan.platforms.find(q => q.line == 'SK');
   // The two old generic signs stood at the middle of each physical track. Keep the local route boards at their real berths.
   plan.signs = plan.signs.filter(g => !(g.platform == p.id && (g.kind == 'track' || g.kind == 'trains')));
+  // the roof stands on posts outside the tracks; between the escalators and the lift the core of the island takes up the middle
+  plan.columns = plan.columns.filter(q => q.level != p.level); plan.stuff = plan.stuff.filter(q => q.level != p.level || q.s < CORE[0]-3 || q.s > CORE[1]+2.5);
   const c = Math.cos(p.yaw), n = Math.sin(p.yaw), xyz = (x,z) => [p.s+c*x-n*z,p.t+n*x+c*z];
   for (const t of p.tracks) {
     const ti = p.tracks.indexOf(t);
     for (const r of [t, ...p.also.filter(a => a.side == t.side)]) {
-      const [s,q] = xyz(r.stop, t.side*(p.width/2-1.7));
+      const [s,q] = xyz(r.stop+(r.path == 'SW' ? -9 : 9), t.side*(p.width/2-1.7)); // beside the long route board, not in front of it
       plan.signs.push({kind:'track',level:p.level,zone:'platform-'+p.id,s,t:q,y:p.y+2.8,yaw:p.yaw+Math.PI/2,w:2.4,platform:p.id,track:ti,route:r.path});
     }
   }
@@ -44,23 +47,16 @@ extras.sengkang = (k, plan, C) => {
     }
   }
   for(const sd of [-1,1]) k.box(0,3.58,sd*(p.width/2-.6),p.length+4,.42,.45,white);
-  // December 2024 photographs: the escalator well is framed in white steel and full-height
-  // glazing. Fit to the actual hole rather than to arbitrary station coordinates; leave
-  // the top landing completely open, and keep all glass faces against existing well edges.
-  const F=lv(p.level), local=([s,t])=>[(s-p.s)*Math.cos(p.yaw)+(t-p.t)*Math.sin(p.yaw),-(s-p.s)*Math.sin(p.yaw)+(t-p.t)*Math.cos(p.yaw)];
-  const hole=F.holes.map(r=>r.map(local)).sort((a,b)=>Math.abs(b[1][0]-b[0][0])-Math.abs(a[1][0]-a[0][0]))[0];
-  if(hole){
-    const x0=Math.min(...hole.map(q=>q[0])),x1=Math.max(...hole.map(q=>q[0])),z0=Math.min(...hole.map(q=>q[1])),z1=Math.max(...hole.map(q=>q[1])), h=3.05;
-    for(const z of [z0,z1]){
-      const n=Math.ceil((x1-x0)/1.5), panes=Array.from({length:n+1},(_,i)=>x0+(x1-x0)*i/n);
-      for(const x of panes)k.box(x,0,z,.09,h,.09,white);
-      for(let i=0;i<n;i++)k.glass([panes[i]+.05,1.08,z],[panes[i+1]-.05,1.08,z],[panes[i+1]-.05,h-.06,z],[panes[i]+.05,h-.06,z],{color:'#dce6e1',alpha:.13});
-      k.box((x0+x1)/2,h-.12,z,x1-x0+.12,.14,.14,white);
-    }
-    k.box(x0,h-.12,(z0+z1)/2,.14,.14,z1-z0,white);
-    k.box(x1,h-.12,(z0+z1)/2,.18,.16,z1-z0+.12,white);
-    k.box((x0+x1)/2,h-.05,(z0+z1)/2,x1-x0,.1,z1-z0,mat(M.panel,'#cbd1cf',{rough:.6}));
-  }
+  // December 2024 photographs: the core in the middle of the island. White frames with pale green glass, a grid of glass over it, wide open at the head of the escalators, the steel doors of the lift at the other end.
+  const F = lv(p.level), local = ([s, t]) => [(s-p.s)*Math.cos(p.yaw)+(t-p.t)*Math.sin(p.yaw), -(s-p.s)*Math.sin(p.yaw)+(t-p.t)*Math.cos(p.yaw)];
+  const hole = F.holes.map(r => r.map(local)).sort((a, b) => Math.abs(b[1][0]-b[0][0])-Math.abs(a[1][0]-a[0][0]))[0], zs = hole.map(q => q[1]), x0 = Math.min(...hole.map(q => q[0]))-.1, x1 = CORE[1]-p.s, z0 = Math.min(...zs)-.12, z1 = Math.max(...zs)+.12, h = 3.05, lift = local([30, 0]);
+  const panel = (a, b) => { const L = Math.hypot(b[0]-a[0], b[1]-a[1]), n = Math.max(1, Math.round(L/1.5)), at = i => [a[0]+(b[0]-a[0])*i/n, a[1]+(b[1]-a[1])*i/n], along = Math.abs(b[0]-a[0]) > .1; for (let i = 0; i <= n; i++) { const q = at(i); k.box(q[0], 0, q[1], .09, h, .09, white); }
+    for (let i = 0; i < n; i++) { const p = at(i), q = at(i+1); k.glass([p[0], .12, p[1]], [q[0], .12, q[1]], [q[0], h-.1, q[1]], [p[0], h-.1, p[1]], { color: '#cfe6da', alpha: .3 }); } for (const y of [0, 1.05, h-.14]) k.box((a[0]+b[0])/2, y, (a[1]+b[1])/2, along ? L : .08, y ? .09 : .14, along ? .08 : L, white); k.solid((a[0]+b[0])/2, (a[1]+b[1])/2, along ? L : .14, along ? .14 : L, 0, h); };
+  for (const z of [z0, z1]) panel([x0, z], [x1, z]); panel([x1, z0], [x1, lift[1]-1.27]); panel([x1, lift[1]+1.27], [x1, z1]);
+  k.box(x0, h-.14, (z0+z1)/2, .1, .2, z1-z0, white); for (let i = 0, n = Math.round((x1-x0)/1.5); i <= n; i++) k.box(x0+(x1-x0)*i/n, h, (z0+z1)/2, .07, .12, z1-z0, white); for (const f of [.25, .5, .75]) k.box((x0+x1)/2, h, z0+(z1-z0)*f, x1-x0, .1, .06, white);
+  k.glass([x0, h+.13, z0], [x1, h+.13, z0], [x1, h+.13, z1], [x0, h+.13, z1], { color: '#dfe9e4', alpha: .22 });
+  // slanting white tubes outside the tracks, from the deck up to the edge of the roof
+  for (let x = -p.length/2+4; x < p.length/2-3; x += 8) for (const sd of [-1, 1]) for (const d of [-1, 1]) k.tube([[x, -.7, sd*(p.width/2+4.5)], [x+d*2.6, 4, sd*(p.width/2+4.9)]], .09, steel, { n: 8 });
   // Steel tactile strip beside each edge: the 2024 upgrade also introduced a new tactile system.
   const tactile=mat(M.tactileBars,'#b4b6b1',{rough:.35,metal:.45});
   for(const sd of [-1,1]){
@@ -109,5 +105,5 @@ extras.sengkang = (k, plan, C) => {
     k.at(t.stop+4,2.82,z-t.side*.85,yaw,()=>P.trainBoard(k,{line:'SK',path:t.path,at:'sengkang',toward:t.next,letter,ceil:.75,two:true}));
   }
   k.pop();
-  loopBoards(k,plan,C,'SK',p.width/2-1.7,{code:'STC',top:3.6});
+  loopBoards(k,plan,C,'SK',p.width/2-1.7,{code:'STC',top:3.6,at:[-28,0,28]});
 };

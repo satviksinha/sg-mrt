@@ -74,18 +74,15 @@ class Planner {
         const w = K[0], d = b.one || 1, x1 = up ? Math.min(H-1, w.run/2+1)*d : clamp(p.L/2-3.2-(K[1] ? K[1].run*0 : 0), 2, 40)*d; if (outer || K.length < 2 || K[0].set.length > 1) this.addBank(b, p, w, { s: p.bs+x1, dir: d, t: tt(w.width), y0, y1: y0+rise, outer, side, up, lvlP: p.id, lvlC: b.cid }); else { let m = bank([K[0].set[0], K[1].set[0]], rise); if (isl && p.W-m.width < 2.16) m = K[1]; /* two flights side by side would leave no way past them */ this.addBank(b, p, m, { s: p.bs+x1, dir: d, t: tt(m.width), y0, y1: y0+rise, outer, side, up, lvlP: p.id, lvlC: b.cid }); } }
       const mine = b.banks.filter(q => q.p == p), sp = q => { const a = q.s, c = q.s-q.dir*q.k.run; return [Math.min(a, c)-1.3, Math.max(a, c)+1.3]; }, lw = 2.5; let tl = outer ? p.bt+side*(p.W/2+lw/2+.15) : isl ? p.bt : p.bt+side*(p.W/2-lw/2-.1), ls = p.bs+(LIFT ?? 0); if (cfg.liftT) tl += cfg.liftT; const free = x => mine.every(q => { const [a, c] = sp(q); return x+lw/2 < a || x-lw/2 > c; }); let away = null; if (!free(ls)) { let best = null; for (let d = 0; d < p.L/2-2; d += .5) { for (const x of [p.bs+d, p.bs-d]) if (free(x)) { best = x; break; } if (best != null) break; } if (best == null && !outer) away = this.liftAside(b, p, mine, lw); if (away) tl = away.t; ls = best ?? away?.s ?? (outer && mine[0] ? mine[0].s-mine[0].dir*(mine[0].k.run+1.4+lw/2) : p.bs-(b.one || 1)*(p.L/2-1.6)); } // the lift stands in the middle, or in the nearest gap between the stairs
       b.lifts.push({ s: ls, t: tl, w: lw, d: lw, y0, y1: y0+rise, p, over, outer, face: away?.face, side, lvlP: p.id, lvlC: over ? over.id : b.cid }); } }
-  // Sengkang's paid transfer has two separate flights, with a public ticket mezzanine between them.
+  // Sengkang: from the hall one flight climbs on either side of an opening to a floor half way up, and from there one bank turns back over the opening to the platform.
+  // All in the frame of the hall. up: [set, foot, t, way], the flights to that floor; top: [set, foot, t], which climbs the other way; floor: that floor, lift: where the lift stands
   hubBanks(b, o) {
-    const p = b.plats[0], y0 = b.yc, y = o.y, id = b.id+'-half', h = p.y-y-.6;
-    const k1 = bank(['E','S','E'], y-y0), k2 = bank(['E','E','E'], p.y-y);
-    // The second flight starts at the mezzanine, not the ground concourse.
-    this.addBank(b, p, k1, { s: o.first, dir: 1, t: o.t1, y0, y1: y, up: false, snug: true, lvlP: id, lvlC: b.cid });
-    this.addBank(b, p, k2, { s: o.second, dir: 1, t: o.t2, y0: y, y1: p.y, up: false, over: { id }, hLow: h, side: 0, lvlP: p.id, lvlC: id });
-    const r = o.floor, [ls,lt] = back(b.f,fwd(b.share.f,o.lift));
-    b.mids = [{ id, y, h, rs: [r] }];
-    b.landing = { id, rs: [null, r], d: 1, gate: { side: '+s', count: 5, at: 1.7, deep: 20, wide: [4,4], closed: true } };
-    // A single through lift serves L1, L2 and L3; its continuation from B1 is aligned in the NEL bank options.
-    b.lifts.push({ s: ls, t: lt, w: 2.5, d: 2.5, y0, y1: p.y, p, side: 0, face: 1, lvlP: p.id, lvlC: b.cid, midStop: id });
+    const p = b.plats[0], y0 = b.yc, y = o.y, id = b.id+'-half', h = o.h ?? p.y-y-.6, at = (s, t) => back(b.f, fwd(b.share.f, [s, t]));
+    for (const [set, foot, t, way] of o.up) { const k = bank(set, y-y0), [s, u] = at(foot+k.run, t); this.addBank(b, p, k, { s, dir: 1, t: u, y0, y1: y, up: false, snug: true, lvlP: id, lvlC: b.cid, way }); }
+    const [set, foot, t] = o.top, k = bank(set, p.y-y), [s, u] = at(foot-k.run, t); this.addBank(b, p, k, { s, dir: -1, t: u, y0: y, y1: p.y, up: false, over: { id }, hLow: h, side: 0, lvlP: p.id, lvlC: id });
+    const a = at(o.floor[0], o.floor[1]), c = at(o.floor[2], o.floor[3]), r = [...a, ...c], [ls, lt] = at(...o.lift);
+    b.mids = [{ id, y, h, rs: [r] }]; b.landing = { id, rs: [null, r], d: 1, gate: { side: '+s', count: 5, at: 1.7, deep: 22, wide: [4, 4], closed: true } };
+    b.lifts.push({ s: ls, t: lt, w: 2.5, d: 2.5, y0, y1: p.y, p, side: 0, face: 1, lvlP: p.id, lvlC: b.cid, midStop: id }); // one lift for all four floors, in line with that of the lower platform
   }
   // the stairs take up the whole length of a short platform: the lift stands beside them when the platform is wide enough, or else against its end
   liftAside(b, p, mine, lw) {
@@ -128,12 +125,9 @@ const L = { s: o.lift, t: p.bt, w: 2.5, d: 2.5, p, side: 0 }; b.lifts.push({ ...
     else { let a, c; if (sd < 0) { a = Math.max(T0+stripW, Math.min(kt0-pad, T0+stripW)); a = Math.min(T0+stripW, kt0-pad); T0 = Math.min(T0, a-stripW); T0 = Math.min(T0, a-stripW); P = [m0, a, m1, T1]; const l = small ? 1 : 3, E = kind == 'ends'; un.push({ r: [m0-(E ? lobL : l), T0, m1+(E ? lobR : l), a], free: ['-t', ...(kind == 'ends' ? [] : ['-s', '+s'])] }); } else { a = Math.max(T1-stripW, kt1+pad); T1 = Math.max(T1, a+stripW); P = [m0, T0, m1, a]; const l = small ? 1 : 3, E = kind == 'ends'; un.push({ r: [m0-(E ? lobL : l), a, m1+(E ? lobR : l), T1], free: ['+t', ...(kind == 'ends' ? [] : ['-s', '+s'])] }); }
       if (kind == 'ends') { const [c, d] = sd < 0 ? [un[0].r[3], Tf[1]] : [Tf[0], un[0].r[1]]; un[0].free = [sd < 0 ? '-t' : '+t', '-s', '+s']; un.push({ r: [m0-lobL, c, m0, d], free: ['-s', sd < 0 ? '+t' : '-t'] }, { r: [m1, c, m1+lobR, d], free: ['+s', sd < 0 ? '+t' : '-t'] }); } }
     const KN = o.known; if (KN) { kind = 'one'; one = 1; const R = KN.paid; P = [Math.min(...R.map(r => r[0])), Math.min(...R.map(r => r[1])), KN.gate, Math.max(...R.map(r => r[3]))]; T0 = P[1]; T1 = P[3]; un.splice(0, 9, ...KN.pub.map(([r, free]) => ({ r, free }))); } // known: a hall whose floor is known piece by piece. paid: its rectangles inside the gates, pub: [rectangle, the sides a passage may leave by] outside, gate: how far along s the gates stand (public floor on the + side), lines: [t0, t1, gates, service centre: 'lo', 'hi' or null], one for each row
-    // At Sengkang the public aisles go down both sides of the paid atrium, connecting the mall and bus interchange.
-    if (o.hubSides) {
-      kind = 'side'; sd = -1; P = o.hubSides.paid.slice(); T0=P[1]; T1=P[3];
-      const [a,c,e,g] = P, [lo,lt,hi,ht] = o.hubSides.outer;
-      un.splice(0,un.length, {r:[lo,lt,hi,c],free:['-t','-s','+s']}, {r:[lo,g,hi,ht],free:['+t','-s','+s']}, {r:[lo,c,a,g],free:['-s']}, {r:[e,c,hi,g],free:['+s']});
-    }
+    if (o.hubSides) { // Sengkang: public aisles run along both sides of the paid hall and meet at its + end; its other end is a wall
+      kind = 'side'; sd = -1; P = o.hubSides.paid.slice(); T0 = P[1]; T1 = P[3]; const [, c, e, g] = P, [lo, lt, hi, ht] = o.hubSides.outer;
+      un.splice(0, un.length, { r: [lo, lt, hi, c], free: ['-t', '-s', '+s'] }, { r: [lo, g, hi, ht], free: ['+t', '-s', '+s'] }, { r: [e, c, hi, g], free: ['+s'] }); }
     if (o.wings) { const [e0, e1] = [Math.min(P[0], ...un.map(u => u.r[0])), Math.max(P[2], ...un.map(u => u.r[2]))]; b.wings = o.wings; for (const [i, g] of [[0, -1], [1, 1]]) if (o.wings[i] != null) { const v = o.wings[i], e = g < 0 ? P[1] : P[3], r = [one > 0 ? v : e0, g < 0 ? e-5 : e, one > 0 ? e1 : v, g < 0 ? e : e+5]; for (const u of un) u.free = u.free.filter(f => f != (g < 0 ? '-t' : '+t')); un.push({ r, free: [g < 0 ? '-t' : '+t'] }); if (g < 0) T0 = Math.min(T0, e-5); else T1 = Math.max(T1, e+5); } } // wings [a, b], for kind one: public floor beside the paid part as well, on the - and + side of t, from the gated end as far as s = a or b
     for (const u of [...un]) { const lb = u.r[0] >= m1-.01 ? '-s' : u.r[2] <= m0+.01 ? '+s' : null; if (!lb || KN) continue; if (!o.front && P[1] > u.r[1]+3) un.push({ r: [u.r[0], u.r[1], u.r[2], P[1]], free: [lb], ghost: true }); if (!o.front && P[3] < u.r[3]-3) un.push({ r: [u.r[0], P[3], u.r[2], u.r[3]], free: [lb], ghost: true }); }
     if (kind == 'two' && o.apart) { b.canyon = o.apart == 'canyon'; if (b.canyon) { const c = (ks0+ks1)/2; b.gap = [c, c]; } else { const I = keep.map(k => [Math.min(k[0], k[2]), Math.max(k[0], k[2])]).sort((p, q) => p[0]-q[0]); if (Array.isArray(o.apart)) b.gap = o.apart.slice(); let e = I[0][1], g = null; for (const i of I) { if (i[0]-e > (g ? g[1]-g[0] : 3.2)) g = [e, i[0]]; e = Math.max(e, i[1]); } if (g) b.gap ||= [g[0]+.6, g[1]-.6]; } } // two ticket halls, one at each end, with solid ground or open air between them
@@ -145,14 +139,7 @@ const L = { s: o.lift, t: p.bt, w: 2.5, d: 2.5, p, side: 0 }; b.lifts.push({ ...
     const old = /^(NS|EW|CG)/.test(b.id), odd = () => (seed(this.slug)+this.gates.length)%2 == 0, gate = (q, pose, w, n, spot, psc) => { if (q == 'r') psc && this.rooms.push({ kind: 'psc', level: b.id, ...pose, w: psc-.3, d: small ? 2 : 3 }); else { this.gates.push({ level: b.id, id: `${b.id}-${this.gates.length}`, ...pose, count: n, wide: 1, w, room: psc }); (b.gateSpots ||= []).push({ ...spot, w }); } };
     const line = (s, t0, t1, dir) => { const full = t1-t0, psc = (Array.isArray(o.booth) ? o.booth[dir < 0 ? 0 : 1] : o.booth) === false ? 0 : small ? 2.4 : 3.6, n = Math.min(o.row /* how many gates in the line, where it is known */ || (small ? o.gates || 3 : old ? 10 : 9), Math.max(2, Math.floor((full-psc-2.2-.6)/.88))), yaw = dir > 0 ? Math.PI : 0; row(full, n, psc, !o.desk && !small && n >= (old ? 6 : 9), o.desk ? o.desk == 'lo' : odd(), /* desk 'lo' or 'hi': the service centre at that end of the line, seen along t */ (q, x, w, c) => gate(q, this.pose(b, s, t0+x, yaw), w, c, { s, t: t0+x, dir, axis: 't' }, psc)); };
     const side = (t, s0, s1, dir) => { const full = s1-s0, psc = 3.6, n = this.o.hall?.[b.id]?.gates || Math.min(10, Math.max(3, Math.floor((Math.min(full, 17)-psc-2)/.88))), yaw = dir > 0 ? -Math.PI/2 : Math.PI/2; row(full, n, psc, old && n >= 6, odd(), (q, x, w, c) => gate(q, this.pose(b, s0+x, t, yaw), w, c, { s: s0+x, t, dir, axis: 's' }, psc)); };
-    if (o.hubSides) {
-      // Parallel rows across the two side aisles; a single passenger service desk near the north bank.
-      for (const d of [-1,1]) for (const x of [-27,29]) {
-        const t = d<0 ? P[1] : P[3], n = 8, w=gateW(n,b), yaw=d<0?Math.PI/2:-Math.PI/2;
-        gate('g',this.pose(b,x,t,yaw),w,n,{s:x,t,dir:d,axis:'s'},0);
-      }
-      this.rooms.push({kind:'psc',level:b.id,...this.pose(b,15,P[3],-Math.PI/2),w:3.4,d:2.8});
-    }
+    if (o.hubSides) { for (const d of [-1, 1]) for (const x of o.hubSides.rows) { const t = d < 0 ? P[1] : P[3], n = o.hubSides.gates || 6; gate('g', this.pose(b, x, t, -d*Math.PI/2), gateW(n, b), n, { s: x, t, dir: d, axis: 's' }, 0); } this.rooms.push({ kind: 'psc', level: b.id, ...this.pose(b, o.hubSides.desk, P[3], -Math.PI/2), w: 3.4, d: 2.8 }); }
     else if (KN) for (const [t0, t1, n, desk] of KN.lines) { const psc = desk ? 3.6 : 0; row(t1-t0, n, psc, false, desk == 'lo', (q, x, w, c) => gate(q, this.pose(b, KN.gate, t0+x, Math.PI), w, c, { s: KN.gate, t: t0+x, dir: 1, axis: 't' }, psc)); }
     else if (kind == 'paid') { } else if (kind == 'one') line(one > 0 ? m1 : m0, Math.max(T0, o.front?.[0] ?? T0), Math.min(T1, o.front?.[1] ?? T1), one); else if (kind == 'ends' || kind == 'two') { const L = [() => line(m0, P[1], P[3], -1), () => line(m1, P[1], P[3], 1)]; if (Array.isArray(o.booth) && !o.booth[0]) L.reverse(); L.forEach(f => f()); } /* the older hall comes first, visitors start there */ else { const h = Math.max(9, (this.o.hall?.[b.id]?.gates || 0)*.44+3.2), at = v => clamp(v ?? (m0+m1)/2, m0+h, m1-h); if (kind == 'corner') line(one > 0 ? m1 : m0, P[1], P[3], one); { const c = at(o.at); side(sd < 0 ? P[1] : P[3], c-h, c+h, sd); } }
     // openings for the stairs and lifts that come through

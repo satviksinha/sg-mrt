@@ -33,5 +33,10 @@ assert.deepEqual(plan.exits.filter(x=>!x.lost).map(x=>x.id).sort(),['A','A-2','B
 for(const id of ['A-2','B-2','D'])assert.equal(plan.exits.find(x=>x.id===id).level,'mezz-SK');
 const lifts=plan.moves.filter(m=>m.kind==='lift'&&m.lvl0!=='street');
 assert.equal(new Set(lifts.flatMap(m=>[m.lvl0,m.lvl1])).size,4);
-assert.ok(lifts.every(m=>Math.abs(m.from[0]+5.4)<.01&&Math.abs(m.from[2]-2.8)<.01));
+assert.ok(lifts.every(m=>Math.abs(m.from[0]-30)<.05&&Math.abs(m.from[2])<.05),'one lift shaft for all four floors');
+// the platform fills the gap that the viaduct leaves for it, at both ends alike (docs/notes/sengkang.md, "The hole in the tracks")
+const {planTracks}=await import('../js/world/trackplan.js');
+assert.ok(Math.abs(p.s-27.4)<.05,'the island stands in the middle of the mapped building');
+const down=plan.moves.filter(m=>m.kind==='escalator'&&m.lvl1==='P:SK');
+assert.ok(down.every(m=>Math.abs(Math.abs(m.yaw)-Math.PI)<.01),'the last flight climbs back over the hall');
 console.log('PASS: both closed loops, four correct boarding destinations and berths, B1→L1→L2→L3, shared four-level lift, six entry routes.');

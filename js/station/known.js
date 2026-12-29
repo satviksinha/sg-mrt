@@ -45,7 +45,7 @@ export const KNOWN = {
   'jurong-east': { yc: { NS_EW: 5.3 }, exits: { A: { at: [-45, 0] } } },
   'gul-circle': { yc: { EW: 7 } }, // the hall is on Level 2, under both platforms, with a bridge on each side (data/audit/EW.json)
   // one hall at street level serves both the North East Line and the light rail
-  sengkang: { share: { SK: 'NE' }, banks: { NE: { lift: -5.4, liftT: 2.8 }, SK: { hub: { y: 6.1, first: 9.5, t1: 4.5, second: 7.5, t2: -1.0, floor: [-18,-8,15,9], lift: [-5.4,2.8] } } } }, // two paid flights via L2, not one direct flight
+  sengkang: { share: { SK: 'NE' }, banks: { NE: { sets: [['E', 'S', 'E'], ['E', 'E', 'E']], at: [[0, 1, 3.4, true], [1, 1, 20.6, true]], lift: 30 }, SK: { hub: { y: 6.1, h: 3.9, up: [[['S', 'E'], 9, -4.75, 'up'], [['E'], 9, 3.75, 'down']], top: [['E', 'E', 'E'], 24.6, -.3], floor: [-7.4, -7, 36, 7], lift: [30, 0] } } }, exits: { C: { walk: [[-8.1, 9.8], [-13.6, 9.8], [-13.6, .4], [-65.1, .4]], width: 4.6 } } }, // docs/notes/sengkang.md: two flights to the LRT, either side of the opening and back over it
   punggol: { share: { PG: 'NE' } },
   serangoon: { hall: { NE: { wings: [-28, -28], long: [-39, 24] } }, linkBy: [[-46, -166], [-35, -140], [-35, -60]], belts: [{ level: 'link-NE-CC', from: [-35, -136.5], to: [-35, -63.5] }], subAt: [2, -30] }, // a film from the transfer walk shows all gates at the far end, and from them B, C, H to the left and A, D to the right. How far the public floor runs beside the paid part is a guess
   // platform A is the old island, walled off from the southbound track beside it; platform B was added outside that track in 2008

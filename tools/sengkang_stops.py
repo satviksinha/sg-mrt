@@ -10,12 +10,18 @@ import json, math, pathlib
 
 LENGTH = 68.0
 BERTH = {"SE": -18.0, "SW": 18.0}
+# The building of the LRT station (OpenStreetMap way 35091650) reaches from 8 m south-west to 63 m
+# north-east of the middle of the North East Line platform; its island stands in the middle of that.
+MIDDLE = 27.4
 
 def apply_sengkang_stops(net):
     st = net["stations"]["sengkang"]
     for p in st["platforms"]:
         if p["line"] == "SK":
             p["length"] = LENGTH
+            c, n = math.cos(st["yaw"]), math.sin(st["yaw"])
+            across = -n*(p["x"]-st["x"])+c*(p["z"]-st["z"])
+            p["x"], p["z"] = round(st["x"]+c*MIDDLE-n*across, 2), round(st["z"]+n*MIDDLE+c*across, 2)
     for path in net["lines"]["SK"]["paths"]:
         if path["id"] not in BERTH:
             continue
