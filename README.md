@@ -2,7 +2,7 @@
 
 Every MRT and LRT line in Singapore at true scale, in the browser. Fly over the island, walk into any of the 187 stations, tap through the gates and ride the trains.
 
-**Try it: https://sg-mrt-3d.vercel.app**
+**Try it: https://mrt.satviksinha.dev**
 
 ![The network over the island](preview.jpg)
 

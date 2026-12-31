@@ -4,6 +4,7 @@ node_modules/
 .venv/
 .env*
 .vercel
+.wrangler/
 
 # made by tools/publish.py
 site/

@@ -1,0 +1,9 @@
+{
+  // hosting on Cloudflare: plain files only, no server code.
+  // python3 tools/publish.py https://mrt.satviksinha.dev && npx wrangler deploy
+  "name": "sg-mrt-3d",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "mrt.satviksinha.dev", "custom_domain": true }],
+  "assets": { "directory": "./site" }
+}

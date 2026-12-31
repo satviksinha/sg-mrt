@@ -19,3 +19,6 @@ for n in('style.css','preview.jpg'): shutil.copy(os.path.join(R,n),os.path.join(
 open(os.path.join(O,'index.html'),'w').write(open(os.path.join(R,'index.html')).read().replace('SITE/',url+'/'))
 H=lambda *p:[{'key':k,'value':v} for k,v in p]
 json.dump({'$schema':'https://openapi.vercel.sh/vercel.json','headers':[{'source':'/(.*)','headers':H(('X-Content-Type-Options','nosniff'),('Referrer-Policy','strict-origin-when-cross-origin'))},{'source':'/(data|audio)/(.*)','headers':H(('Cache-Control','public, max-age=3600, stale-while-revalidate=86400'))}]},open(os.path.join(O,'vercel.json'),'w'),indent=1)
+# the same rules for Cloudflare, and what must never be uploaded from this folder (.vercel, .env.local and the like)
+open(os.path.join(O,'_headers'),'w').write('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n'+''.join(f'/{d}/*\n  ! Cache-Control\n  Cache-Control: public, max-age=3600, stale-while-revalidate=86400\n' for d in('data','audio')))
+open(os.path.join(O,'.assetsignore'),'w').write('.*\nvercel.json\n')
